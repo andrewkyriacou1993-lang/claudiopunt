@@ -1,233 +1,37 @@
 rid,game,code,tip,player,team,opp,combo,spec,legs,chance,fair_odds,log_chance,hits10,lift,best_book,best_price,sb_price,pb_price,sb_product,pb_product,ev_sb,ev_pb,ev_pct,stake_pct,verdict,min10,games,opp_factor,view
-1,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,59.0,1.7,42,4,1.09,Sportsbet,1.8,1.8,,1.69,,6.2,,6.2,0,Pass,34.7,120,0.99,best
-2,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,88.4,1.13,56,7,1.08,Sportsbet,1.2,1.2,,1.17,,6.1,,6.1,0,Pass,35.7,15,0.99,best
-3,Magic @ Wizards,ORL@WAS,09:10,Franz Wagner,ORL,WAS,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,87.7,1.14,62,9,1.13,Sportsbet,1.2,1.2,,1.17,,5.3,,5.3,0,Pass,37.1,120,1.07,best
-4,Thunder @ Bucks,OKC@MIL,12:10,Shai Gilgeous-Alexander,OKC,MIL,25+ pts & 4+ reb & 4+ ast,P25R4A4,3,51.3,1.95,28,2,0.99,Sportsbet,2.05,2.05,,1.95,,5.2,,5.2,0,Pass,34.1,120,1.03,best
-5,76ers @ Rockets,PHI@HOU,12:40,Alperen Şengün,HOU,PHI,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,77.1,1.3,64,8,1.14,Sportsbet,1.36,1.36,,1.33,,4.8,,4.8,0,Pass,31.2,120,1.00,best
-6,Thunder @ Bucks,OKC@MIL,12:10,Shai Gilgeous-Alexander,OKC,MIL,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,55.7,1.79,30,2,0.98,Sportsbet,1.88,1.88,,1.74,,4.8,,4.8,0,Pass,34.1,120,1.03,best
-7,Magic @ Wizards,ORL@WAS,09:10,Anthony Davis,WAS,ORL,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,60.4,1.65,37,4,1.07,Sportsbet,1.73,1.73,,1.66,,4.6,,4.6,0,Pass,34.6,120,0.99,best
-8,Magic @ Wizards,ORL@WAS,09:10,Anthony Davis,WAS,ORL,15+ pts & 8+ reb & 2+ ast,P15R8A2,3,51.0,1.96,34,4,1.09,Sportsbet,2.05,2.05,,1.96,,4.6,,4.6,0,Pass,34.6,120,0.99,best
-9,76ers @ Rockets,PHI@HOU,12:40,Kevin Durant,HOU,PHI,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,43.9,2.28,37,5,1.16,Sportsbet,2.38,2.38,,2.27,,4.4,,4.4,0,Pass,33.3,120,1.00,best
-10,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,57.8,1.73,28,3,1.02,Sportsbet,1.8,1.8,,1.73,,4.0,,4.0,0,Pass,35.7,15,0.99,best
-11,Magic @ Wizards,ORL@WAS,09:10,Franz Wagner,ORL,WAS,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,63.7,1.57,50,8,1.13,Sportsbet,1.62,1.62,,1.56,,3.3,,3.3,0,Pass,37.1,120,1.07,best
-12,Magic @ Wizards,ORL@WAS,09:10,Anthony Black,ORL,WAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,51.6,1.94,42,6,1.16,Sportsbet,2.0,2.0,,1.94,,3.2,,3.2,0,Pass,34.8,120,1.07,best
-13,Magic @ Wizards,ORL@WAS,09:10,Franz Wagner,ORL,WAS,15+ pts & 4+ reb & 6+ ast,P15R4A6,3,71.5,1.4,54,9,1.12,Sportsbet,1.44,1.44,,1.4,,3.0,,3.0,0,Pass,37.1,120,1.07,best
-14,Nets @ Hornets,BRK@CHO,10:10,Julius Randle,BRK,CHO,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,51.4,1.94,45,6,1.04,Sportsbet,2.0,2.0,,1.95,,2.8,,2.8,0,Pass,32.9,120,0.87,best
-15,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,68.4,1.46,44,5,1.02,Sportsbet,1.5,1.5,,1.48,,2.7,,2.7,0,Pass,35.7,15,0.99,best
-16,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,52.6,1.9,40,5,1.03,Sportsbet,1.95,1.95,,1.91,,2.7,,2.7,0,Pass,35.7,15,0.99,best
-17,Magic @ Wizards,ORL@WAS,09:10,Anthony Black,ORL,WAS,10+ pts & 2+ ast,P10A2,2,79.4,1.26,66,8,1.08,Sportsbet,1.29,1.29,,1.23,,2.5,,2.5,0,Pass,34.8,120,1.07,best
-18,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,46.6,2.15,34,3,1.14,Sportsbet,2.2,2.2,,2.15,,2.4,,2.4,0,Pass,34.5,120,0.88,best
-19,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,2+ ast & 1+ threes,A2T1,2,90.6,1.1,76,9,1.06,Sportsbet,1.13,1.13,,1.09,,2.3,,2.3,0,Pass,34.7,120,0.99,best
-20,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,66.8,1.5,49,6,1.05,Sportsbet,1.53,1.53,,1.51,,2.1,,2.1,0,Pass,35.7,15,0.99,best
-21,Pacers @ Bulls,IND@CHI,12:10,Pascal Siakam,IND,CHI,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,52.2,1.91,30,3,1.15,Sportsbet,1.95,1.95,,1.91,,1.8,,1.8,0,Pass,32.1,120,1.06,best
-22,Thunder @ Bucks,OKC@MIL,12:10,Isaiah Hartenstein,OKC,MIL,6+ reb & 2+ ast,R6A2,2,92.5,1.08,78,10,1.06,Sportsbet,1.1,1.1,,1.07,,1.8,,1.8,0,Pass,26.3,120,1.03,best
-23,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,49.6,2.01,39,5,1.18,Sportsbet,2.05,2.05,,2.04,,1.7,,1.7,0,Pass,27.8,120,1.04,best
-24,Pacers @ Bulls,IND@CHI,12:10,Jalen Smith,CHI,IND,4+ reb & 1+ threes,R4T1,2,86.8,1.15,71,8,1.06,Sportsbet,1.17,1.17,,1.13,,1.6,,1.6,0,Pass,26.2,120,1.03,best
-25,Magic @ Wizards,ORL@WAS,09:10,Jalen Suggs,ORL,WAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,46.1,2.17,32,4,1.14,Sportsbet,2.2,2.2,,2.16,,1.4,,1.4,0,Pass,30.0,120,1.07,best
-26,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,2+ ast & 1+ threes,A2T1,2,89.6,1.12,79,8,1.06,Sportsbet,1.13,1.13,,1.1,,1.3,,1.3,0,Pass,32.0,120,1.04,best
-27,Magic @ Wizards,ORL@WAS,09:10,Trae Young,WAS,ORL,10+ pts & 4+ ast,P10A4,2,84.4,1.19,79,8,1.09,Sportsbet,1.2,1.2,,1.16,,1.2,,1.2,0,Pass,33.4,120,0.99,best
-28,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,4+ reb & 2+ ast,R4A2,2,89.6,1.12,70,8,1.06,Sportsbet,1.13,1.13,,1.1,,1.2,,1.2,0,Pass,35.7,15,0.99,best
-29,76ers @ Rockets,PHI@HOU,12:40,Jabari Smith Jr.,HOU,PHI,4+ reb & 1+ threes,R4T1,2,78.3,1.28,80,9,1.06,Sportsbet,1.29,1.29,,1.24,,1.1,,1.1,0,Pass,31.4,120,1.00,best
-30,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,2+ ast & 2+ threes,A2T2,2,80.8,1.24,71,9,1.08,Sportsbet,1.25,1.25,,1.21,,1.1,,1.1,0,Pass,34.8,120,1.07,best
-31,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,45.8,2.18,38,3,1.09,Sportsbet,2.2,2.2,,2.18,,0.8,,0.8,0,Pass,32.0,120,1.04,best
-32,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,10+ pts & 2+ ast,P10A2,2,91.6,1.09,78,8,1.06,Sportsbet,1.1,1.1,,1.08,,0.7,,0.7,0,Pass,32.0,120,1.04,best
-33,Magic @ Wizards,ORL@WAS,09:10,Franz Wagner,ORL,WAS,15+ pts & 4+ ast,P15A4,2,91.5,1.09,72,9,1.08,Sportsbet,1.1,1.1,,1.08,,0.7,,0.7,0,Pass,37.1,120,1.07,best
-34,76ers @ Rockets,PHI@HOU,12:40,Alperen Şengün,HOU,PHI,15+ pts & 6+ reb,P15R6,2,78.0,1.28,77,9,1.07,Sportsbet,1.29,1.29,,1.25,,0.6,,0.6,0,Pass,31.2,120,1.00,best
-35,Thunder @ Bucks,OKC@MIL,12:10,Shai Gilgeous-Alexander,OKC,MIL,20+ pts & 1+ threes,P20T1,2,89.0,1.12,78,8,1.06,Sportsbet,1.13,1.13,,1.11,,0.6,,0.6,0,Pass,34.1,120,1.03,best
-36,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,47.9,2.09,34,3,1.1,Sportsbet,2.1,2.1,,2.03,,0.6,,0.6,0,Pass,34.8,120,1.07,best
-37,Pacers @ Bulls,IND@CHI,12:10,Pascal Siakam,IND,CHI,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,42.2,2.37,27,3,1.14,Sportsbet,2.38,2.38,,2.36,,0.5,,0.5,0,Pass,32.1,120,1.06,best
-38,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,4+ reb & 1+ threes,R4T1,2,85.9,1.16,61,7,1.07,Sportsbet,1.17,1.17,,1.14,,0.5,,0.5,0,Pass,32.8,120,0.87,best
-39,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,10+ pts & 4+ reb,P10R4,2,88.8,1.13,75,9,1.07,Sportsbet,1.13,1.13,,1.11,,0.3,,0.3,0,Pass,35.7,15,0.99,best
-40,Pacers @ Bulls,IND@CHI,12:10,Pascal Siakam,IND,CHI,15+ pts & 4+ reb,P15R4,2,83.5,1.2,63,6,1.09,Sportsbet,1.2,1.2,,1.18,,0.2,,0.2,0,Pass,32.1,120,1.06,best
-41,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,4+ ast & 1+ threes,A4T1,2,88.7,1.13,73,8,1.06,Sportsbet,1.13,1.13,,1.11,,0.2,,0.2,0,Pass,34.5,120,0.88,best
-42,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,20+ pts & 4+ ast,P20A4,2,80.1,1.25,65,7,1.05,Sportsbet,1.25,1.25,,1.22,,0.2,,0.2,0,Pass,34.5,120,0.88,best
-43,76ers @ Rockets,PHI@HOU,12:40,VJ Edgecombe,PHI,HOU,6+ reb & 1+ threes,R6T1,2,55.7,1.8,50,6,1.12,Sportsbet,1.8,1.8,,1.7,,0.2,,0.2,0,Pass,35.1,94,0.88,best
-44,Thunder @ Bucks,OKC@MIL,12:10,Kyle Kuzma,MIL,OKC,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,43.5,2.3,32,3,1.03,Sportsbet,2.3,2.3,,2.31,,0.2,,0.2,0,Pass,29.0,120,1.04,best
-45,Thunder @ Bucks,OKC@MIL,12:10,Ajay Mitchell,OKC,MIL,10+ pts & 2+ ast,P10A2,2,88.7,1.13,64,8,1.04,Sportsbet,1.13,1.13,,1.11,,0.2,,0.2,0,Pass,29.2,111,1.03,best
-46,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,10+ pts & 2+ ast,P10A2,2,83.4,1.2,77,9,1.06,Sportsbet,1.2,1.2,,1.18,,0.1,,0.1,0,Pass,34.7,120,0.99,best
-47,Pacers @ Bulls,IND@CHI,12:10,Josh Giddey,CHI,IND,4+ reb & 6+ ast,R4A6,2,83.3,1.2,64,7,1.06,Sportsbet,1.2,1.2,,1.18,,-0.1,,-0.1,0,Pass,29.6,120,1.03,best
-48,76ers @ Rockets,PHI@HOU,12:40,VJ Edgecombe,PHI,HOU,4+ reb & 1+ threes,R4T1,2,76.8,1.3,62,7,1.04,Sportsbet,1.3,1.3,,1.27,,-0.1,,-0.1,0,Pass,35.1,94,0.88,best
-49,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,4+ ast & 1+ threes,A4T1,2,85.2,1.17,74,9,1.06,Sportsbet,1.17,1.17,,1.15,,-0.3,,-0.3,0,Pass,32.8,120,1.06,best
-50,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,15+ pts & 4+ ast,P15A4,2,90.6,1.1,78,9,1.06,Sportsbet,1.1,1.1,,1.09,,-0.4,,-0.4,0,Pass,34.5,120,0.88,best
-51,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,44.3,2.26,26,3,1.07,Sportsbet,2.25,2.25,,2.23,,-0.4,,-0.4,0,Pass,35.7,15,0.99,best
-52,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,10+ pts & 2+ ast,P10A2,2,85.1,1.17,76,9,1.08,Sportsbet,1.17,1.17,,1.15,,-0.4,,-0.4,0,Pass,34.8,120,1.07,best
-53,Pacers @ Bulls,IND@CHI,12:10,Matas Buzelis,CHI,IND,4+ reb & 1+ threes,R4T1,2,77.1,1.3,63,7,1.06,Sportsbet,1.29,1.29,,1.26,,-0.5,,-0.5,0,Pass,30.6,120,1.03,best
-54,Thunder @ Bucks,OKC@MIL,12:10,Kyle Kuzma,MIL,OKC,2+ ast & 1+ threes,A2T1,2,61.4,1.63,59,6,1.06,Sportsbet,1.62,1.62,,1.56,,-0.5,,-0.5,0,Pass,29.0,120,1.04,best
-55,76ers @ Rockets,PHI@HOU,12:40,Kevin Durant,HOU,PHI,15+ pts & 4+ reb,P15R4,2,71.0,1.41,65,7,1.09,Sportsbet,1.4,1.4,,1.37,,-0.6,,-0.6,0,Pass,33.3,120,1.00,best
-56,Magic @ Wizards,ORL@WAS,09:10,Trae Young,WAS,ORL,10+ pts & 6+ ast,P10A6,2,74.8,1.34,68,6,1.07,Sportsbet,1.33,1.33,,1.3,,-0.6,,-0.6,0,Pass,33.4,120,0.99,best
-57,Magic @ Wizards,ORL@WAS,09:10,Franz Wagner,ORL,WAS,15+ pts & 4+ reb,P15R4,2,87.8,1.14,78,10,1.08,Sportsbet,1.13,1.13,,1.12,,-0.7,,-0.7,0,Pass,37.1,120,1.07,best
-58,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,2+ ast & 1+ threes,A2T1,2,87.9,1.14,77,9,1.06,Sportsbet,1.13,1.13,,1.12,,-0.7,,-0.7,0,Pass,34.8,120,1.07,best
-59,Thunder @ Bucks,OKC@MIL,12:10,Ajay Mitchell,OKC,MIL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,56.7,1.76,28,3,1.03,Sportsbet,1.75,1.75,,1.74,,-0.8,,-0.8,0,Pass,29.2,111,1.03,best
-60,Magic @ Wizards,ORL@WAS,09:10,Franz Wagner,ORL,WAS,4+ reb & 4+ ast,R4A4,2,87.7,1.14,71,9,1.07,Sportsbet,1.13,1.13,,1.12,,-0.9,,-0.9,0,Pass,37.1,120,1.07,best
-61,Nets @ Hornets,BRK@CHO,10:10,Julius Randle,BRK,CHO,15+ pts & 4+ ast,P15A4,2,55.0,1.82,58,7,1.04,Sportsbet,1.8,1.8,,1.73,,-1.0,,-1.0,0,Pass,32.9,120,0.87,best
-62,Thunder @ Bucks,OKC@MIL,12:10,Isaiah Hartenstein,OKC,MIL,8+ reb & 2+ ast,R8A2,2,82.5,1.21,70,10,1.08,Sportsbet,1.2,1.2,,1.19,,-1.0,,-1.0,0,Pass,26.3,120,1.03,best
-63,Thunder @ Bucks,OKC@MIL,12:10,Shai Gilgeous-Alexander,OKC,MIL,20+ pts & 4+ ast,P20A4,2,81.1,1.23,60,6,1.06,Sportsbet,1.22,1.22,,1.21,,-1.1,,-1.1,0,Pass,34.1,120,1.03,best
-64,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,41.1,2.43,31,3,1.05,Sportsbet,2.4,2.4,,2.44,,-1.3,,-1.3,0,Pass,34.8,120,1.07,best
-65,Magic @ Wizards,ORL@WAS,09:10,Anthony Davis,WAS,ORL,20+ pts & 8+ reb & 2+ ast,P20R8A2,3,41.1,2.43,31,4,1.1,Sportsbet,2.4,2.4,,2.45,,-1.3,,-1.3,0,Pass,34.6,120,0.99,best
-66,76ers @ Rockets,PHI@HOU,12:40,Jabari Smith Jr.,HOU,PHI,4+ reb & 2+ threes,R4T2,2,51.6,1.94,56,5,1.06,Sportsbet,1.91,1.91,,1.82,,-1.4,,-1.4,0,Pass,31.4,120,1.00,best
-67,Thunder @ Bucks,OKC@MIL,12:10,Ryan Rollins,MIL,OKC,2+ ast & 1+ threes,A2T1,2,75.7,1.32,60,5,1.07,Sportsbet,1.3,1.3,,1.28,,-1.6,,-1.6,0,Pass,23.1,120,1.04,best
-68,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,4+ ast & 1+ threes,A4T1,2,58.9,1.7,52,5,1.05,Sportsbet,1.67,1.67,,1.61,,-1.6,,-1.6,0,Pass,32.0,120,1.04,best
-69,76ers @ Rockets,PHI@HOU,12:40,Fred VanVleet,HOU,PHI,4+ ast & 2+ threes,A4T2,2,56.8,1.76,64,7,1.05,Sportsbet,1.73,1.73,,1.68,,-1.7,,-1.7,0,Pass,30.6,120,1.00,best
-70,Nets @ Hornets,BRK@CHO,10:10,Naz Reid,CHO,BRK,4+ reb & 1+ threes,R4T1,2,93.5,1.07,80,10,1.06,Sportsbet,1.05,1.05,,1.06,,-1.8,,-1.8,0,Pass,33.6,120,0.97,best
-71,Magic @ Wizards,ORL@WAS,09:10,Trae Young,WAS,ORL,4+ ast & 1+ threes,A4T1,2,86.9,1.15,76,8,1.09,Sportsbet,1.13,1.13,,1.13,,-1.8,,-1.8,0,Pass,33.4,120,0.99,best
-72,76ers @ Rockets,PHI@HOU,12:40,Kevin Durant,HOU,PHI,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,30.2,3.31,30,4,1.06,Sportsbet,3.25,3.25,,3.32,,-1.9,,-1.9,0,Pass,33.3,120,1.00,best
-73,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,50.2,1.99,39,4,1.12,Sportsbet,1.95,1.95,,1.92,,-2.0,,-2.0,0,Pass,34.5,120,0.88,best
-74,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,20+ pts & 1+ threes,P20T1,2,81.7,1.22,63,7,1.14,Sportsbet,1.2,1.2,,1.21,,-2.0,,-2.0,0,Pass,34.5,120,0.88,best
-75,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,6+ reb & 1+ threes,R6T1,2,60.5,1.65,51,6,1.05,Sportsbet,1.62,1.62,,1.57,,-2.0,,-2.0,0,Pass,32.8,120,0.87,best
-76,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,50.2,1.99,42,3,1.08,Sportsbet,1.95,1.95,,1.9,,-2.0,,-2.0,0,Pass,32.0,120,1.04,best
-77,Nets @ Hornets,BRK@CHO,10:10,Naz Reid,CHO,BRK,6+ reb & 1+ threes,R6T1,2,80.2,1.25,70,9,1.09,Sportsbet,1.22,1.22,,1.22,,-2.2,,-2.2,0,Pass,33.6,120,0.97,best
-78,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,2+ ast & 2+ threes,A2T2,2,71.8,1.39,66,7,1.05,Sportsbet,1.36,1.36,,1.35,,-2.3,,-2.3,0,Pass,32.0,120,1.04,best
-79,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,6+ ast & 1+ threes,A6T1,2,73.4,1.36,63,7,1.05,Sportsbet,1.33,1.33,,1.32,,-2.4,,-2.4,0,Pass,32.8,120,1.06,best
-80,Pacers @ Bulls,IND@CHI,12:10,Jalen Smith,CHI,IND,6+ reb & 1+ threes,R6T1,2,73.3,1.36,56,6,1.04,Sportsbet,1.33,1.33,,1.32,,-2.5,,-2.5,0,Pass,26.2,120,1.03,best
-81,Pacers @ Bulls,IND@CHI,12:10,Josh Giddey,CHI,IND,4+ reb & 1+ threes,R4T1,2,75.0,1.33,54,6,1.06,Sportsbet,1.3,1.3,,1.29,,-2.5,,-2.5,0,Pass,29.6,120,1.03,best
-82,Nets @ Hornets,BRK@CHO,10:10,Julius Randle,BRK,CHO,4+ reb & 4+ ast,R4A4,2,58.4,1.71,57,7,1.03,Sportsbet,1.67,1.67,,1.63,,-2.5,,-2.5,0,Pass,32.9,120,0.87,best
-83,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,10+ pts & 1+ threes,P10T1,2,93.7,1.07,77,8,1.12,Sportsbet,1.04,1.04,,1.06,,-2.5,,-2.5,0,Pass,32.0,120,1.04,best
-84,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,40.6,2.46,30,2,1.18,Sportsbet,2.4,2.4,,2.44,,-2.5,,-2.5,0,Pass,34.7,120,0.99,best
-85,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,10+ pts & 1+ threes,P10T1,2,94.7,1.06,85,10,1.07,Sportsbet,1.03,1.03,,1.05,,-2.5,,-2.5,0,Pass,34.8,120,1.07,best
-86,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,10+ pts & 1+ threes,P10T1,2,83.2,1.2,79,10,1.09,Sportsbet,1.17,1.17,,1.19,,-2.6,,-2.6,0,Pass,34.7,120,0.99,best
-87,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,15+ pts & 2+ ast,P15A2,2,69.6,1.44,71,9,1.08,Sportsbet,1.4,1.4,,1.39,,-2.6,,-2.6,0,Pass,34.8,120,1.07,best
-88,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,15+ pts & 1+ threes,P15T1,2,91.8,1.09,72,8,1.1,Sportsbet,1.06,1.06,,1.08,,-2.7,,-2.7,0,Pass,34.5,120,0.88,best
-89,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,10+ pts & 4+ ast,P10A4,2,60.1,1.67,52,5,1.04,Sportsbet,1.62,1.62,,1.58,,-2.7,,-2.7,0,Pass,32.0,120,1.04,best
-90,76ers @ Rockets,PHI@HOU,12:40,VJ Edgecombe,PHI,HOU,4+ ast & 1+ threes,A4T1,2,64.8,1.54,51,7,1.04,Sportsbet,1.5,1.5,,1.48,,-2.8,,-2.8,0,Pass,35.1,94,0.88,best
-91,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,4+ reb & 1+ threes,R4T1,2,56.2,1.78,57,7,1.06,Sportsbet,1.73,1.73,,1.69,,-2.8,,-2.8,0,Pass,27.8,120,1.04,best
-92,Thunder @ Bucks,OKC@MIL,12:10,Isaiah Hartenstein,OKC,MIL,6+ reb & 4+ ast,R6A4,2,60.0,1.67,56,8,1.07,Sportsbet,1.62,1.62,,1.58,,-2.8,,-2.8,0,Pass,26.3,120,1.03,best
-93,Magic @ Wizards,ORL@WAS,09:10,Anthony Black,ORL,WAS,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,36.0,2.78,31,5,1.19,Sportsbet,2.7,2.7,,2.77,,-2.8,,-2.8,0,Pass,34.8,120,1.07,best
-94,Magic @ Wizards,ORL@WAS,09:10,Anthony Davis,WAS,ORL,15+ pts & 6+ reb,P15R6,2,86.1,1.16,70,8,1.06,Sportsbet,1.13,1.13,,1.14,,-2.8,,-2.8,0,Pass,34.6,120,0.99,best
-95,76ers @ Rockets,PHI@HOU,12:40,Fred VanVleet,HOU,PHI,4+ ast & 1+ threes,A4T1,2,71.4,1.4,68,7,1.05,Sportsbet,1.36,1.36,,1.35,,-2.9,,-2.9,0,Pass,30.6,120,1.00,best
-96,Thunder @ Bucks,OKC@MIL,12:10,Isaiah Hartenstein,OKC,MIL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,48.5,2.06,28,3,0.99,Sportsbet,2.0,2.0,,1.96,,-2.9,,-2.9,0,Pass,26.3,120,1.03,best
-97,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,15+ pts & 1+ threes,P15T1,2,80.9,1.24,69,7,1.12,Sportsbet,1.2,1.2,,1.22,,-2.9,,-2.9,0,Pass,32.0,120,1.04,best
-98,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,10+ pts & 2+ threes,P10T2,2,75.2,1.33,65,7,1.12,Sportsbet,1.29,1.29,,1.3,,-3.0,,-3.0,0,Pass,32.0,120,1.04,best
-99,Nets @ Hornets,BRK@CHO,10:10,Naz Reid,CHO,BRK,4+ reb & 2+ threes,R4T2,2,72.8,1.37,67,9,1.06,Sportsbet,1.33,1.33,,1.33,,-3.1,,-3.1,0,Pass,33.6,120,0.97,best
-100,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,4+ reb & 2+ ast,R4A2,2,59.8,1.67,58,7,1.07,Sportsbet,1.62,1.62,,1.59,,-3.1,,-3.1,0,Pass,27.8,120,1.04,best
-101,Magic @ Wizards,ORL@WAS,09:10,Anthony Black,ORL,WAS,2+ ast & 1+ threes,A2T1,2,79.4,1.26,71,9,1.08,Sportsbet,1.22,1.22,,1.23,,-3.1,,-3.1,0,Pass,34.8,120,1.07,best
-102,Thunder @ Bucks,OKC@MIL,12:10,Myles Turner,MIL,OKC,4+ reb & 1+ threes,R4T1,2,71.1,1.41,60,6,1.05,Sportsbet,1.36,1.36,,1.36,,-3.3,,-3.3,0,Pass,25.9,120,1.04,best
-103,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,40.3,2.48,27,2,1.04,Sportsbet,2.4,2.4,,2.47,,-3.3,,-3.3,0,Pass,34.7,120,0.99,best
-104,Nets @ Hornets,BRK@CHO,10:10,Brandon Miller,CHO,BRK,15+ pts & 1+ threes,P15T1,2,85.5,1.17,66,7,1.09,Sportsbet,1.13,1.13,,1.15,,-3.4,,-3.4,0,Pass,29.9,120,0.97,best
-105,Thunder @ Bucks,OKC@MIL,12:10,Ajay Mitchell,OKC,MIL,2+ ast & 1+ threes,A2T1,2,67.1,1.49,57,7,1.11,Sportsbet,1.44,1.44,,1.43,,-3.4,,-3.4,0,Pass,29.2,111,1.03,best
-106,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,20+ pts & 2+ ast,P20A2,2,55.8,1.79,56,5,1.03,Sportsbet,1.73,1.73,,1.7,,-3.4,,-3.4,0,Pass,32.0,120,1.04,best
-107,Thunder @ Bucks,OKC@MIL,12:10,Kyle Kuzma,MIL,OKC,10+ pts & 4+ reb,P10R4,2,57.8,1.73,49,6,1.06,Sportsbet,1.67,1.67,,1.66,,-3.4,,-3.4,0,Pass,29.0,120,1.04,best
-108,76ers @ Rockets,PHI@HOU,12:40,Jabari Smith Jr.,HOU,PHI,6+ reb & 1+ threes,R6T1,2,53.6,1.87,49,6,1.03,Sportsbet,1.8,1.8,,1.76,,-3.5,,-3.5,0,Pass,31.4,120,1.00,best
-109,76ers @ Rockets,PHI@HOU,12:40,Amen Thompson,HOU,PHI,15+ pts & 4+ reb,P15R4,2,55.7,1.8,62,7,1.08,Sportsbet,1.73,1.73,,1.71,,-3.6,,-3.6,0,Pass,32.6,120,1.00,best
-110,Nets @ Hornets,BRK@CHO,10:10,Danny Wolf,BRK,CHO,4+ reb & 1+ threes,R4T1,2,48.2,2.08,53,6,1.05,Sportsbet,2.0,2.0,,1.95,,-3.7,,-3.7,0,Pass,25.0,70,0.87,best
-111,Thunder @ Bucks,OKC@MIL,12:10,Ryan Rollins,MIL,OKC,10+ pts & 2+ ast,P10A2,2,55.7,1.8,48,3,1.05,Sportsbet,1.73,1.73,,1.7,,-3.7,,-3.7,0,Pass,23.1,120,1.04,best
-112,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,42.8,2.34,37,4,1.07,Sportsbet,2.25,2.25,,2.29,,-3.7,,-3.7,0,Pass,35.7,15,0.99,best
-113,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,10+ pts & 2+ ast,P10A2,2,64.1,1.56,58,6,1.09,Sportsbet,1.5,1.5,,1.5,,-3.8,,-3.8,0,Pass,27.8,120,1.04,best
-114,Thunder @ Bucks,OKC@MIL,12:10,Bennett Stirtz,OKC,MIL,2+ ast & 1+ threes,A2T1,2,62.9,1.59,53,6,1.07,Sportsbet,1.53,1.53,,1.52,,-3.8,,-3.8,0,Pass,21.8,19,1.03,best
-115,Pacers @ Bulls,IND@CHI,12:10,Pascal Siakam,IND,CHI,15+ pts & 1+ threes,P15T1,2,78.7,1.27,64,8,1.13,Sportsbet,1.22,1.22,,1.25,,-3.9,,-3.9,0,Pass,32.1,120,1.06,best
-116,Nets @ Hornets,BRK@CHO,10:10,Naz Reid,CHO,BRK,6+ reb & 2+ threes,R6T2,2,62.8,1.59,60,8,1.09,Sportsbet,1.53,1.53,,1.52,,-3.9,,-3.9,0,Pass,33.6,120,0.97,best
-117,Thunder @ Bucks,OKC@MIL,12:10,Shai Gilgeous-Alexander,OKC,MIL,25+ pts & 1+ threes,P25T1,2,78.7,1.27,72,8,1.06,Sportsbet,1.22,1.22,,1.25,,-3.9,,-3.9,0,Pass,34.1,120,1.03,best
-118,Thunder @ Bucks,OKC@MIL,12:10,Ryan Rollins,MIL,OKC,4+ reb & 2+ ast,R4A2,2,55.5,1.8,51,5,1.04,Sportsbet,1.73,1.73,,1.7,,-3.9,,-3.9,0,Pass,23.1,120,1.04,best
-119,Thunder @ Bucks,OKC@MIL,12:10,Isaiah Hartenstein,OKC,MIL,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,45.7,2.19,26,3,1.04,Sportsbet,2.1,2.1,,2.17,,-4.0,,-4.0,0,Pass,26.3,120,1.03,best
-120,Thunder @ Bucks,OKC@MIL,12:10,Kyle Kuzma,MIL,OKC,10+ pts & 2+ ast,P10A2,2,53.4,1.87,52,5,1.05,Sportsbet,1.8,1.8,,1.78,,-4.0,,-4.0,0,Pass,29.0,120,1.04,best
-121,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,10+ pts & 2+ threes,P10T2,2,87.3,1.15,79,10,1.09,Sportsbet,1.1,1.1,,1.13,,-4.0,,-4.0,0,Pass,34.8,120,1.07,best
-122,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,15+ pts & 4+ ast,P15A4,2,53.3,1.88,50,5,1.1,Sportsbet,1.8,1.8,,1.76,,-4.1,,-4.1,0,Pass,32.8,120,1.06,best
-123,76ers @ Rockets,PHI@HOU,12:40,Tari Eason,HOU,PHI,4+ reb & 1+ threes,R4T1,2,50.2,1.99,51,6,1.08,Sportsbet,1.91,1.91,,1.87,,-4.1,,-4.1,0,Pass,23.9,120,1.00,best
-124,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,15+ pts & 2+ ast,P15A2,2,78.6,1.27,70,7,1.05,Sportsbet,1.22,1.22,,1.24,,-4.1,,-4.1,0,Pass,32.0,120,1.04,best
-125,Pacers @ Bulls,IND@CHI,12:10,Matas Buzelis,CHI,IND,4+ reb & 2+ threes,R4T2,2,59.1,1.69,53,6,1.03,Sportsbet,1.62,1.62,,1.61,,-4.2,,-4.2,0,Pass,30.6,120,1.03,best
-126,Pacers @ Bulls,IND@CHI,12:10,Jalen Smith,CHI,IND,6+ reb & 2+ threes,R6T2,2,50.2,1.99,40,3,1.0,Sportsbet,1.91,1.91,,1.87,,-4.2,,-4.2,0,Pass,26.2,120,1.03,best
-127,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,2+ ast & 1+ threes,A2T1,2,66.4,1.51,76,9,1.07,Sportsbet,1.44,1.44,,1.45,,-4.4,,-4.4,0,Pass,27.8,120,1.04,best
-128,Pacers @ Bulls,IND@CHI,12:10,Jalen Smith,CHI,IND,4+ reb & 2+ threes,R4T2,2,59.0,1.7,52,5,1.07,Sportsbet,1.62,1.62,,1.61,,-4.5,,-4.5,0,Pass,26.2,120,1.03,best
-129,Pacers @ Bulls,IND@CHI,12:10,Pascal Siakam,IND,CHI,20+ pts & 4+ reb,P20R4,2,66.2,1.51,58,6,1.11,Sportsbet,1.44,1.44,,1.46,,-4.6,,-4.6,0,Pass,32.1,120,1.06,best
-130,76ers @ Rockets,PHI@HOU,12:40,Kevin Durant,HOU,PHI,15+ pts & 1+ threes,P15T1,2,73.4,1.36,74,9,1.1,Sportsbet,1.3,1.3,,1.35,,-4.6,,-4.6,0,Pass,33.3,120,1.00,best
-131,Nets @ Hornets,BRK@CHO,10:10,Julius Randle,BRK,CHO,15+ pts & 4+ reb,P15R4,2,71.7,1.39,66,8,1.05,Sportsbet,1.33,1.33,,1.36,,-4.6,,-4.6,0,Pass,32.9,120,0.87,best
-132,Magic @ Wizards,ORL@WAS,09:10,Jalen Suggs,ORL,WAS,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,35.4,2.83,28,3,1.28,Sportsbet,2.7,2.7,,2.86,,-4.6,,-4.6,0,Pass,30.0,120,1.07,best
-133,Thunder @ Bucks,OKC@MIL,12:10,Alex Caruso,OKC,MIL,2+ ast & 1+ threes,A2T1,2,53.0,1.89,55,7,1.1,Sportsbet,1.8,1.8,,1.79,,-4.7,,-4.7,0,Pass,19.0,120,1.03,best
-134,Pacers @ Bulls,IND@CHI,12:10,Matas Buzelis,CHI,IND,15+ pts & 1+ threes,P15T1,2,71.6,1.4,50,6,1.05,Sportsbet,1.33,1.33,,1.37,,-4.8,,-4.8,0,Pass,30.6,120,1.03,best
-135,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,6+ ast & 2+ threes,A6T2,2,47.6,2.1,49,5,1.01,Sportsbet,2.0,2.0,,1.98,,-4.8,,-4.8,0,Pass,32.8,120,1.06,best
-136,Nets @ Hornets,BRK@CHO,10:10,Brandon Miller,CHO,BRK,4+ reb & 1+ threes,R4T1,2,70.0,1.43,43,4,1.06,Sportsbet,1.36,1.36,,1.37,,-4.8,,-4.8,0,Pass,29.9,120,0.97,best
-137,Magic @ Wizards,ORL@WAS,09:10,Trae Young,WAS,ORL,10+ pts & 1+ threes,P10T1,2,78.0,1.28,73,8,1.12,Sportsbet,1.22,1.22,,1.27,,-4.8,,-4.8,0,Pass,33.4,120,0.99,best
-138,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,2+ ast & 3+ threes,A2T3,2,63.5,1.58,66,9,1.07,Sportsbet,1.5,1.5,,1.51,,-4.8,,-4.8,0,Pass,34.8,120,1.07,best
-139,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,15+ pts & 6+ ast,P15A6,2,46.4,2.15,41,3,1.04,Sportsbet,2.05,2.05,,2.02,,-4.9,,-4.9,0,Pass,32.8,120,1.06,best
-140,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,15+ pts & 4+ reb,P15R4,2,66.0,1.52,50,6,1.08,Sportsbet,1.44,1.44,,1.46,,-5.0,,-5.0,0,Pass,32.8,120,0.87,best
-141,Pacers @ Bulls,IND@CHI,12:10,Buddy Hield,CHI,IND,4+ reb & 1+ threes,R4T1,2,48.6,2.06,40,6,1.11,Sportsbet,1.95,1.95,,1.92,,-5.1,,-5.1,0,Pass,22.0,120,1.03,best
-142,Thunder @ Bucks,OKC@MIL,12:10,Ajay Mitchell,OKC,MIL,10+ pts & 1+ threes,P10T1,2,69.8,1.43,52,6,1.06,Sportsbet,1.36,1.36,,1.39,,-5.1,,-5.1,0,Pass,29.2,111,1.03,best
-143,76ers @ Rockets,PHI@HOU,12:40,Tyrese Maxey,PHI,HOU,25+ pts & 4+ reb & 4+ ast,P25R4A4,3,36.5,2.74,29,3,1.33,Sportsbet,2.6,2.6,,2.76,,-5.2,,-5.2,0,Pass,34.5,120,0.88,best
-144,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,4+ reb & 2+ threes,R4T2,2,67.7,1.48,57,7,1.11,Sportsbet,1.4,1.4,,1.42,,-5.2,,-5.2,0,Pass,32.8,120,0.87,best
-145,Thunder @ Bucks,OKC@MIL,12:10,Kyle Kuzma,MIL,OKC,4+ reb & 1+ threes,R4T1,2,65.8,1.52,55,7,1.04,Sportsbet,1.44,1.44,,1.46,,-5.2,,-5.2,0,Pass,29.0,120,1.04,best
-146,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,4+ ast & 2+ threes,A4T2,2,54.7,1.83,57,7,1.02,Sportsbet,1.73,1.73,,1.72,,-5.4,,-5.4,0,Pass,32.8,120,1.06,best
-147,Pacers @ Bulls,IND@CHI,12:10,Matas Buzelis,CHI,IND,15+ pts & 4+ reb,P15R4,2,61.8,1.62,52,6,1.09,Sportsbet,1.53,1.53,,1.56,,-5.4,,-5.4,0,Pass,30.6,120,1.03,best
-148,Thunder @ Bucks,OKC@MIL,12:10,Jared McCain,OKC,MIL,10+ pts & 1+ threes,P10T1,2,80.9,1.24,58,9,1.11,Sportsbet,1.17,1.17,,1.22,,-5.4,,-5.4,0,Pass,30.2,109,1.03,best
-149,Nets @ Hornets,BRK@CHO,10:10,Brandon Miller,CHO,BRK,15+ pts & 2+ threes,P15T2,2,78.7,1.27,61,7,1.19,Sportsbet,1.2,1.2,,1.25,,-5.5,,-5.5,0,Pass,29.9,120,0.97,best
-150,Nets @ Hornets,BRK@CHO,10:10,Julius Randle,BRK,CHO,15+ pts & 1+ threes,P15T1,2,67.5,1.48,55,7,1.1,Sportsbet,1.4,1.4,,1.46,,-5.5,,-5.5,0,Pass,32.9,120,0.87,best
-151,Nets @ Hornets,BRK@CHO,10:10,Naz Reid,CHO,BRK,15+ pts & 1+ threes,P15T1,2,77.3,1.29,54,7,1.09,Sportsbet,1.22,1.22,,1.27,,-5.7,,-5.7,0,Pass,33.6,120,0.97,best
-152,76ers @ Rockets,PHI@HOU,12:40,VJ Edgecombe,PHI,HOU,6+ reb & 4+ ast,R6A4,2,48.2,2.07,37,5,0.99,Sportsbet,1.95,1.95,,1.94,,-5.9,,-5.9,0,Pass,35.1,94,0.88,best
-153,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,15+ pts & 1+ threes,P15T1,2,77.1,1.3,80,10,1.07,Sportsbet,1.22,1.22,,1.26,,-5.9,,-5.9,0,Pass,34.8,120,1.07,best
-154,Thunder @ Bucks,OKC@MIL,12:10,Myles Turner,MIL,OKC,4+ reb & 2+ ast,R4A2,2,44.8,2.23,50,5,1.05,Sportsbet,2.1,2.1,,2.08,,-6.0,,-6.0,0,Pass,25.9,120,1.04,best
-155,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,6+ reb & 2+ threes,R6T2,2,48.1,2.08,47,6,1.09,Sportsbet,1.95,1.95,,1.95,,-6.2,,-6.2,0,Pass,32.8,120,0.87,best
-156,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,15+ pts & 2+ threes,P15T2,2,72.2,1.39,75,10,1.1,Sportsbet,1.3,1.3,,1.36,,-6.2,,-6.2,0,Pass,34.8,120,1.07,best
-157,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,15+ pts & 1+ threes,P15T1,2,70.4,1.42,57,7,1.11,Sportsbet,1.33,1.33,,1.38,,-6.4,,-6.4,0,Pass,32.8,120,0.87,best
-158,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,20+ pts & 1+ threes,P20T1,2,57.6,1.73,56,5,1.1,Sportsbet,1.62,1.62,,1.66,,-6.6,,-6.6,0,Pass,32.0,120,1.04,best
-159,Pacers @ Bulls,IND@CHI,12:10,Jalen Smith,CHI,IND,15+ pts & 4+ reb,P15R4,2,53.9,1.85,40,5,1.08,Sportsbet,1.73,1.73,,1.75,,-6.7,,-6.7,0,Pass,26.2,120,1.03,best
-160,Nets @ Hornets,BRK@CHO,10:10,Julius Randle,BRK,CHO,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,34.5,2.9,35,4,1.05,Sportsbet,2.7,2.7,,2.9,,-6.8,,-6.8,0,Pass,32.9,120,0.87,best
-161,Thunder @ Bucks,OKC@MIL,12:10,Isaiah Hartenstein,OKC,MIL,8+ reb & 4+ ast,R8A4,2,53.9,1.86,51,8,1.09,Sportsbet,1.73,1.73,,1.75,,-6.8,,-6.8,0,Pass,26.3,120,1.03,best
-162,76ers @ Rockets,PHI@HOU,12:40,VJ Edgecombe,PHI,HOU,4+ reb & 4+ ast,R4A4,2,66.5,1.5,51,8,1.04,Sportsbet,1.4,1.4,,1.44,,-6.9,,-6.9,0,Pass,35.1,94,0.88,best
-163,76ers @ Rockets,PHI@HOU,12:40,Amen Thompson,HOU,PHI,15+ pts & 6+ reb,P15R6,2,44.2,2.26,51,6,1.05,Sportsbet,2.1,2.1,,2.16,,-7.1,,-7.1,0,Pass,32.6,120,1.00,best
-164,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,33.8,2.96,32,2,1.1,Sportsbet,2.75,2.75,,2.98,,-7.1,,-7.1,0,Pass,32.0,120,1.04,best
-165,Pacers @ Bulls,IND@CHI,12:10,Buddy Hield,CHI,IND,4+ reb & 2+ threes,R4T2,2,42.2,2.37,36,6,1.28,Sportsbet,2.2,2.2,,2.2,,-7.2,,-7.2,0,Pass,22.0,120,1.03,best
-166,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,15+ pts & 6+ reb,P15R6,2,47.6,2.1,41,5,1.05,Sportsbet,1.95,1.95,,2.01,,-7.2,,-7.2,0,Pass,32.8,120,0.87,best
-167,Magic @ Wizards,ORL@WAS,09:10,Anthony Black,ORL,WAS,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,32.2,3.1,27,3,1.05,Sportsbet,2.88,2.88,,3.1,,-7.2,,-7.2,0,Pass,34.8,120,1.07,best
-168,Nets @ Hornets,BRK@CHO,10:10,Day'Ron Sharpe,BRK,CHO,4+ reb & 4+ ast,R4A4,2,47.4,2.11,45,7,1.04,Sportsbet,1.95,1.95,,1.97,,-7.5,,-7.5,0,Pass,24.9,120,0.87,best
-169,Nets @ Hornets,BRK@CHO,10:10,Coby White,CHO,BRK,15+ pts & 1+ threes,P15T1,2,66.1,1.51,41,4,1.2,Sportsbet,1.4,1.4,,1.47,,-7.5,,-7.5,0,Pass,21.5,120,0.97,best
-170,Nets @ Hornets,BRK@CHO,10:10,Brandon Miller,CHO,BRK,20+ pts & 1+ threes,P20T1,2,61.3,1.63,47,4,1.06,Sportsbet,1.5,1.5,,1.56,,-8.0,,-8.0,0,Pass,29.9,120,0.97,best
-171,Magic @ Wizards,ORL@WAS,09:10,Anthony Davis,WAS,ORL,15+ pts & 10+ reb & 2+ ast,P15R10A2,3,38.3,2.61,30,4,1.18,Sportsbet,2.4,2.4,,2.58,,-8.1,,-8.1,0,Pass,34.6,120,0.99,best
-172,Nets @ Hornets,BRK@CHO,10:10,Coby White,CHO,BRK,4+ ast & 1+ threes,A4T1,2,55.0,1.82,27,1,0.85,Sportsbet,1.67,1.67,,1.61,,-8.2,,-8.2,0,Pass,21.5,120,0.97,best
-173,Thunder @ Bucks,OKC@MIL,12:10,Shai Gilgeous-Alexander,OKC,MIL,30+ pts & 1+ threes,P30T1,2,60.0,1.67,59,7,1.07,Sportsbet,1.53,1.53,,1.62,,-8.2,,-8.2,0,Pass,34.1,120,1.03,best
-174,76ers @ Rockets,PHI@HOU,12:40,Anfernee Simons,PHI,HOU,15+ pts & 1+ threes,P15T1,2,50.8,1.97,39,5,1.1,Sportsbet,1.8,1.8,,1.86,,-8.5,,-8.5,0,Pass,22.0,120,0.88,best
-175,Pacers @ Bulls,IND@CHI,12:10,Buddy Hield,CHI,IND,15+ pts & 1+ threes,P15T1,2,45.7,2.19,30,4,1.07,Sportsbet,2.0,2.0,,2.05,,-8.6,,-8.6,0,Pass,22.0,120,1.03,best
-176,76ers @ Rockets,PHI@HOU,12:40,Jabari Smith Jr.,HOU,PHI,15+ pts & 4+ reb,P15R4,2,40.6,2.46,37,3,1.03,Sportsbet,2.25,2.25,,2.31,,-8.6,,-8.6,0,Pass,31.4,120,1.00,best
-177,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,10+ pts & 3+ threes,P10T3,2,68.7,1.46,73,10,1.09,Sportsbet,1.33,1.33,,1.41,,-8.6,,-8.6,0,Pass,34.8,120,1.07,best
-178,Pacers @ Bulls,IND@CHI,12:10,Pascal Siakam,IND,CHI,20+ pts & 1+ threes,P20T1,2,63.4,1.58,58,7,1.14,Sportsbet,1.44,1.44,,1.55,,-8.7,,-8.7,0,Pass,32.1,120,1.06,best
-179,Thunder @ Bucks,OKC@MIL,12:10,Kyle Kuzma,MIL,OKC,10+ pts & 1+ threes,P10T1,2,68.6,1.46,62,8,1.09,Sportsbet,1.33,1.33,,1.43,,-8.7,,-8.7,0,Pass,29.0,120,1.04,best
-180,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,36.5,2.74,34,4,1.1,Sportsbet,2.5,2.5,,2.65,,-8.7,,-8.7,0,Pass,35.7,15,0.99,best
-181,Pacers @ Bulls,IND@CHI,12:10,Pascal Siakam,IND,CHI,15+ pts & 2+ threes,P15T2,2,50.3,1.99,56,8,1.12,Sportsbet,1.8,1.8,,1.93,,-9.5,,-9.5,0,Pass,32.1,120,1.06,best
-182,Nets @ Hornets,BRK@CHO,10:10,Day'Ron Sharpe,BRK,CHO,6+ reb & 4+ ast,R6A4,2,40.2,2.49,28,4,1.03,Sportsbet,2.25,2.25,,2.31,,-9.5,,-9.5,0,Pass,24.9,120,0.87,best
-183,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,15+ pts & 2+ threes,P15T2,2,66.4,1.51,62,7,1.18,Sportsbet,1.36,1.36,,1.49,,-9.7,,-9.7,0,Pass,32.0,120,1.04,best
-184,76ers @ Rockets,PHI@HOU,12:40,VJ Edgecombe,PHI,HOU,15+ pts & 1+ threes,P15T1,2,58.9,1.7,36,4,1.08,Sportsbet,1.53,1.53,,1.66,,-9.8,,-9.8,0,Pass,35.1,94,0.88,best
-185,76ers @ Rockets,PHI@HOU,12:40,Fred VanVleet,HOU,PHI,6+ ast & 1+ threes,A6T1,2,36.0,2.77,49,5,1.05,Sportsbet,2.5,2.5,,2.55,,-9.9,,-9.9,0,Pass,30.6,120,1.00,best
-186,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,31.2,3.2,26,2,1.07,Sportsbet,2.88,2.88,,3.19,,-10.1,,-10.1,0,Pass,32.0,120,1.04,best
-187,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,15+ pts & 1+ threes,P15T1,2,49.8,2.01,51,5,1.04,Sportsbet,1.8,1.8,,1.95,,-10.4,,-10.4,0,Pass,32.8,120,1.06,best
-188,Pacers @ Bulls,IND@CHI,12:10,Jalen Smith,CHI,IND,15+ pts & 1+ threes,P15T1,2,51.8,1.93,39,5,1.04,Sportsbet,1.73,1.73,,1.87,,-10.4,,-10.4,0,Pass,26.2,120,1.03,best
-189,Thunder @ Bucks,OKC@MIL,12:10,Ryan Rollins,MIL,OKC,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,37.3,2.68,29,2,1.09,Sportsbet,2.4,2.4,,2.71,,-10.5,,-10.5,0,Pass,23.1,120,1.04,best
-190,76ers @ Rockets,PHI@HOU,12:40,Kevin Durant,HOU,PHI,20+ pts & 1+ threes,P20T1,2,49.7,2.01,68,9,1.14,Sportsbet,1.8,1.8,,1.97,,-10.6,,-10.6,0,Pass,33.3,120,1.00,best
-191,Magic @ Wizards,ORL@WAS,09:10,Tristan Da Silva,ORL,WAS,10+ pts & 1+ threes,P10T1,2,61.8,1.62,68,9,1.09,Sportsbet,1.44,1.44,,1.56,,-11.0,,-11.0,0,Pass,30.9,120,1.07,best
-192,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,33.8,2.96,28,2,1.05,Sportsbet,2.63,2.63,,2.78,,-11.2,,-11.2,0,Pass,32.0,120,1.04,best
-193,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,15+ pts & 2+ ast,P15A2,2,35.5,2.82,49,5,1.08,Sportsbet,2.5,2.5,,2.61,,-11.3,,-11.3,0,Pass,27.8,120,1.04,best
-194,76ers @ Rockets,PHI@HOU,12:40,Fred VanVleet,HOU,PHI,15+ pts & 4+ ast,P15A4,2,30.7,3.26,36,4,0.98,Sportsbet,2.88,2.88,,2.99,,-11.7,,-11.7,0,Pass,30.6,120,1.00,best
-195,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,28.5,3.51,36,5,1.27,Sportsbet,3.1,3.1,,3.55,,-11.7,,-11.7,0,Pass,27.8,120,1.04,best
-196,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,15+ pts & 8+ reb & 2+ ast,P15R8A2,3,33.6,2.98,33,4,1.06,Sportsbet,2.63,2.63,,2.96,,-11.7,,-11.7,0,Pass,35.7,15,0.99,best
-197,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,27.6,3.63,28,4,1.02,Sportsbet,3.2,3.2,,3.49,,-11.8,,-11.8,0,Pass,34.7,120,0.99,best
-198,76ers @ Rockets,PHI@HOU,12:40,Fred VanVleet,HOU,PHI,15+ pts & 1+ threes,P15T1,2,39.2,2.55,46,6,1.05,Sportsbet,2.25,2.25,,2.39,,-11.9,,-11.9,0,Pass,30.6,120,1.00,best
-199,Nets @ Hornets,BRK@CHO,10:10,Brandon Miller,CHO,BRK,20+ pts & 2+ threes,P20T2,2,57.5,1.74,43,4,1.16,Sportsbet,1.53,1.53,,1.69,,-12.1,,-12.1,0,Pass,29.9,120,0.97,best
-200,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,10+ pts & 3+ threes,P10T3,2,50.3,1.99,50,4,1.1,Sportsbet,1.75,1.75,,1.88,,-12.1,,-12.1,0,Pass,32.0,120,1.04,best
-201,Magic @ Wizards,ORL@WAS,09:10,AJ Dybantsa,WAS,ORL,10+ pts & 4+ reb & 6+ ast,P10R4A6,3,25.1,3.98,26,3,1.09,Sportsbet,3.5,3.5,,3.78,,-12.1,,-12.1,0,Pass,35.7,15,0.99,best
-202,76ers @ Rockets,PHI@HOU,12:40,Amen Thompson,HOU,PHI,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,23.4,4.27,36,4,1.21,Sportsbet,3.75,3.75,,4.18,,-12.3,,-12.3,0,Pass,32.6,120,1.00,best
-203,76ers @ Rockets,PHI@HOU,12:40,Fred VanVleet,HOU,PHI,6+ ast & 2+ threes,A6T2,2,29.2,3.42,46,5,1.06,Sportsbet,3.0,3.0,,3.16,,-12.4,,-12.4,0,Pass,30.6,120,1.00,best
-204,Nets @ Hornets,BRK@CHO,10:10,Coby White,CHO,BRK,20+ pts & 1+ threes,P20T1,2,38.1,2.63,27,3,1.15,Sportsbet,2.3,2.3,,2.47,,-12.4,,-12.4,0,Pass,21.5,120,0.97,best
-205,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,10+ pts & 1+ threes,P10T1,2,62.3,1.6,57,6,1.09,Sportsbet,1.4,1.4,,1.59,,-12.8,,-12.8,0,Pass,27.8,120,1.04,best
-206,76ers @ Rockets,PHI@HOU,12:40,Jabari Smith Jr.,HOU,PHI,15+ pts & 1+ threes,P15T1,2,41.4,2.41,40,3,1.02,Sportsbet,2.1,2.1,,2.33,,-13.0,,-13.0,0,Pass,31.4,120,1.00,best
-207,76ers @ Rockets,PHI@HOU,12:40,Anfernee Simons,PHI,HOU,15+ pts & 2+ threes,P15T2,2,45.3,2.21,33,5,1.35,Sportsbet,1.91,1.91,,2.17,,-13.5,,-13.5,0,Pass,22.0,120,0.88,best
-208,76ers @ Rockets,PHI@HOU,12:40,Amen Thompson,HOU,PHI,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,19.2,5.22,29,3,1.18,Sportsbet,4.5,4.5,,5.29,,-13.8,,-13.8,0,Pass,32.6,120,1.00,best
-209,Magic @ Wizards,ORL@WAS,09:10,Anthony Black,ORL,WAS,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,24.4,4.09,31,5,1.25,Sportsbet,3.5,3.5,,3.98,,-14.5,,-14.5,0,Pass,34.8,120,1.07,best
-210,Pacers @ Bulls,IND@CHI,12:10,Matas Buzelis,CHI,IND,15+ pts & 2+ threes,P15T2,2,56.9,1.76,46,6,1.13,Sportsbet,1.5,1.5,,1.74,,-14.6,,-14.6,0,Pass,30.6,120,1.03,best
-211,Magic @ Wizards,ORL@WAS,09:10,Kyshawn George,WAS,ORL,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,20.3,4.94,25,2,1.23,Sportsbet,4.2,4.2,,4.85,,-14.9,,-14.9,0,Pass,34.7,120,0.99,best
-212,Nets @ Hornets,BRK@CHO,10:10,Coby White,CHO,BRK,15+ pts & 2+ threes,P15T2,2,52.3,1.91,34,4,1.36,Sportsbet,1.62,1.62,,1.9,,-15.3,,-15.3,0,Pass,21.5,120,0.97,best
-213,Thunder @ Bucks,OKC@MIL,12:10,Tyler Herro,MIL,OKC,20+ pts & 2+ threes,P20T2,2,48.8,2.05,50,5,1.15,Sportsbet,1.73,1.73,,2.03,,-15.5,,-15.5,0,Pass,32.0,120,1.04,best
-214,76ers @ Rockets,PHI@HOU,12:40,Amen Thompson,HOU,PHI,15+ pts & 4+ ast,P15A4,2,23.4,4.27,43,4,1.15,Sportsbet,3.6,3.6,,3.94,,-15.8,,-15.8,0,Pass,32.6,120,1.00,best
-215,Magic @ Wizards,ORL@WAS,09:10,Desmond Bane,ORL,WAS,15+ pts & 3+ threes,P15T3,2,58.2,1.72,71,10,1.12,Sportsbet,1.44,1.44,,1.7,,-16.1,,-16.1,0,Pass,34.8,120,1.07,best
-216,Nets @ Hornets,BRK@CHO,10:10,Michael Porter Jr.,BRK,CHO,15+ pts & 2+ threes,P15T2,2,57.8,1.73,53,7,1.15,Sportsbet,1.44,1.44,,1.72,,-16.8,,-16.8,0,Pass,32.8,120,0.87,best
-217,Pacers @ Bulls,IND@CHI,12:10,Buddy Hield,CHI,IND,15+ pts & 2+ threes,P15T2,2,41.5,2.41,26,4,1.24,Sportsbet,2.0,2.0,,2.35,,-17.0,,-17.0,0,Pass,22.0,120,1.03,best
-218,76ers @ Rockets,PHI@HOU,12:40,Tari Eason,HOU,PHI,6+ reb & 1+ threes,R6T1,2,28.5,3.5,36,3,0.99,Sportsbet,2.88,2.88,,3.18,,-17.8,,-17.8,0,Pass,23.9,120,1.00,best
-219,Thunder @ Bucks,OKC@MIL,12:10,Jaime Jaquez Jr.,MIL,OKC,15+ pts & 1+ threes,P15T1,2,35.7,2.8,49,5,1.08,Sportsbet,2.3,2.3,,2.77,,-17.9,,-17.9,0,Pass,27.8,120,1.04,best
-220,Magic @ Wizards,ORL@WAS,09:10,Jalen Suggs,ORL,WAS,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,21.8,4.59,25,4,1.18,Sportsbet,3.75,3.75,,4.51,,-18.2,,-18.2,0,Pass,30.0,120,1.07,best
-221,Nets @ Hornets,BRK@CHO,10:10,Sion James,CHO,BRK,4+ reb & 4+ ast,R4A4,2,28.3,3.53,33,5,1.23,Sportsbet,2.88,2.88,,3.23,,-18.4,,-18.4,0,Pass,28.9,99,0.97,best
-222,Nets @ Hornets,BRK@CHO,10:10,Danny Wolf,BRK,CHO,4+ reb & 2+ threes,R4T2,2,25.4,3.93,33,4,1.19,Sportsbet,3.2,3.2,,3.57,,-18.6,,-18.6,0,Pass,25.0,70,0.87,best
-223,Thunder @ Bucks,OKC@MIL,12:10,Kyle Kuzma,MIL,OKC,10+ pts & 2+ threes,P10T2,2,46.8,2.14,49,7,1.2,Sportsbet,1.73,1.73,,2.12,,-19.1,,-19.1,0,Pass,29.0,120,1.04,best
-224,Magic @ Wizards,ORL@WAS,09:10,Alex Sarr,WAS,ORL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,18.7,5.36,26,3,1.3,Sportsbet,4.33,4.33,,5.36,,-19.2,,-19.2,0,Pass,27.2,120,0.99,best
-225,76ers @ Rockets,PHI@HOU,12:40,Tari Eason,HOU,PHI,4+ reb & 2+ threes,R4T2,2,23.2,4.31,30,4,1.07,Sportsbet,3.4,3.4,,3.9,,-21.2,,-21.2,0,Pass,23.9,120,1.00,best
-226,Magic @ Wizards,ORL@WAS,09:10,Anthony Black,ORL,WAS,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,17.5,5.73,25,5,1.43,Sportsbet,4.5,4.5,,5.69,,-21.4,,-21.4,0,Pass,34.8,120,1.07,best
-227,Pacers @ Bulls,IND@CHI,12:10,Jalen Smith,CHI,IND,15+ pts & 2+ threes,P15T2,2,38.3,2.61,31,4,1.14,Sportsbet,2.05,2.05,,2.65,,-21.5,,-21.5,0,Pass,26.2,120,1.03,best
-228,Pacers @ Bulls,IND@CHI,12:10,Andrew Nembhard,IND,CHI,15+ pts & 2+ threes,P15T2,2,35.0,2.86,42,5,1.08,Sportsbet,2.2,2.2,,2.92,,-23.0,,-23.0,0,Pass,32.8,120,1.06,best
-229,Pacers @ Bulls,IND@CHI,12:10,Tre Jones,CHI,IND,15+ pts & 4+ ast,P15A4,2,21.9,4.58,25,3,1.11,Sportsbet,3.5,3.5,,4.2,,-23.5,,-23.5,0,Pass,20.4,120,1.03,best
-230,Nets @ Hornets,BRK@CHO,10:10,Danny Wolf,BRK,CHO,6+ reb & 1+ threes,R6T1,2,21.1,4.73,33,4,1.03,Sportsbet,3.6,3.6,,4.26,,-23.9,,-23.9,0,Pass,25.0,70,0.87,best
-231,76ers @ Rockets,PHI@HOU,12:40,Fred VanVleet,HOU,PHI,15+ pts & 2+ threes,P15T2,2,33.6,2.98,45,6,1.08,Sportsbet,2.25,2.25,,2.97,,-24.5,,-24.5,0,Pass,30.6,120,1.00,best
-232,76ers @ Rockets,PHI@HOU,12:40,Jabari Smith Jr.,HOU,PHI,15+ pts & 2+ threes,P15T2,2,30.3,3.3,32,2,1.14,Sportsbet,2.38,2.38,,3.41,,-27.9,,-27.9,0,Pass,31.4,120,1.00,best
+1,Pelicans @ Blazers,NOP@POR,10:10,Deni Avdija,POR,NOP,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,82.7,1.21,64,7,1.09,Sportsbet,1.29,1.29,,1.23,,6.7,,6.7,0,Pass,33.6,120,1.04,best
+2,Pelicans @ Blazers,NOP@POR,10:10,Deni Avdija,POR,NOP,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,62.9,1.59,56,7,1.15,Sportsbet,1.67,1.67,,1.59,,5.1,,5.1,0,Pass,33.6,120,1.04,best
+3,Pelicans @ Blazers,NOP@POR,10:10,Deni Avdija,POR,NOP,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,71.7,1.4,59,7,1.11,Sportsbet,1.44,1.44,,1.42,,3.2,,3.2,0,Pass,33.6,120,1.04,best
+4,Pelicans @ Blazers,NOP@POR,10:10,Deni Avdija,POR,NOP,15+ pts & 4+ ast,P15A4,2,83.6,1.2,82,9,1.07,Sportsbet,1.2,1.2,,1.18,,0.3,,0.3,0,Pass,33.6,120,1.04,best
+5,Pelicans @ Blazers,NOP@POR,10:10,Deni Avdija,POR,NOP,15+ pts & 4+ reb,P15R4,2,90.7,1.1,76,8,1.06,Sportsbet,1.1,1.1,,1.09,,-0.2,,-0.2,0,Pass,33.6,120,1.04,best
+6,Pelicans @ Blazers,NOP@POR,10:10,Deni Avdija,POR,NOP,15+ pts & 1+ threes,P15T1,2,90.1,1.11,78,9,1.07,Sportsbet,1.1,1.1,,1.1,,-0.9,,-0.9,0,Pass,33.6,120,1.04,best
+7,Pelicans @ Blazers,NOP@POR,10:10,Trey Murphy III,NOP,POR,4+ reb & 2+ threes,R4T2,2,51.7,1.94,50,5,1.01,Sportsbet,1.91,1.91,,1.84,,-1.3,,-1.3,0,Pass,33.0,120,0.94,best
+8,Pelicans @ Blazers,NOP@POR,10:10,Toumani Camara,POR,NOP,4+ reb & 2+ threes,R4T2,2,51.7,1.94,44,4,1.0,Sportsbet,1.91,1.91,,1.84,,-1.3,,-1.3,0,Pass,32.6,120,1.04,best
+9,Pelicans @ Blazers,NOP@POR,10:10,Jeremiah Fears,NOP,POR,4+ ast & 1+ threes,A4T1,2,60.6,1.65,50,7,1.02,Sportsbet,1.62,1.62,,1.59,,-1.8,,-1.8,0,Pass,32.4,102,0.94,best
+10,Pelicans @ Blazers,NOP@POR,10:10,Jeremiah Fears,NOP,POR,15+ pts & 4+ ast,P15A4,2,48.9,2.04,43,5,1.08,Sportsbet,2.0,2.0,,1.95,,-2.2,,-2.2,0,Pass,32.4,102,0.94,best
+11,Pelicans @ Blazers,NOP@POR,10:10,Jeremiah Fears,NOP,POR,4+ reb & 4+ ast,R4A4,2,51.1,1.96,58,8,1.08,Sportsbet,1.91,1.91,,1.86,,-2.4,,-2.4,0,Pass,32.4,102,0.94,best
+12,Pelicans @ Blazers,NOP@POR,10:10,Deni Avdija,POR,NOP,20+ pts & 4+ ast,P20A4,2,71.7,1.4,75,9,1.09,Sportsbet,1.36,1.36,,1.36,,-2.5,,-2.5,0,Pass,33.6,120,1.04,best
+13,Pelicans @ Blazers,NOP@POR,10:10,Zion Williamson,NOP,POR,15+ pts & 4+ reb,P15R4,2,73.3,1.37,77,9,1.06,Sportsbet,1.33,1.33,,1.33,,-2.6,,-2.6,0,Pass,32.6,120,0.94,best
+14,Pelicans @ Blazers,NOP@POR,10:10,Donovan Clingan,POR,NOP,8+ reb & 1+ threes,R8T1,2,50.5,1.98,56,6,1.06,Sportsbet,1.91,1.91,,1.87,,-3.5,,-3.5,0,Pass,27.5,120,1.04,best
+15,Pelicans @ Blazers,NOP@POR,10:10,Jeremiah Fears,NOP,POR,15+ pts & 4+ reb,P15R4,2,43.7,2.29,42,5,1.14,Sportsbet,2.2,2.2,,2.2,,-3.8,,-3.8,0,Pass,32.4,102,0.94,best
+16,Pelicans @ Blazers,NOP@POR,10:10,Trey Murphy III,NOP,POR,4+ reb & 1+ threes,R4T1,2,68.4,1.46,72,8,1.07,Sportsbet,1.4,1.4,,1.41,,-4.2,,-4.2,0,Pass,33.0,120,0.94,best
+17,Pelicans @ Blazers,NOP@POR,10:10,Toumani Camara,POR,NOP,4+ reb & 1+ threes,R4T1,2,66.4,1.51,62,7,1.07,Sportsbet,1.44,1.44,,1.45,,-4.4,,-4.4,0,Pass,32.6,120,1.04,best
+18,Pelicans @ Blazers,NOP@POR,10:10,Jeremiah Fears,NOP,POR,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,36.3,2.75,34,5,1.26,Sportsbet,2.63,2.63,,2.82,,-4.5,,-4.5,0,Pass,32.4,102,0.94,best
+19,Pelicans @ Blazers,NOP@POR,10:10,Donovan Clingan,POR,NOP,6+ reb & 1+ threes,R6T1,2,57.1,1.75,57,6,1.07,Sportsbet,1.67,1.67,,1.66,,-4.6,,-4.6,0,Pass,27.5,120,1.04,best
+20,Pelicans @ Blazers,NOP@POR,10:10,Saddiq Bey,NOP,POR,4+ reb & 1+ threes,R4T1,2,66.2,1.51,63,6,1.04,Sportsbet,1.44,1.44,,1.46,,-4.7,,-4.7,0,Pass,33.8,120,0.94,best
+21,Pelicans @ Blazers,NOP@POR,10:10,Jeremiah Fears,NOP,POR,4+ reb & 1+ threes,R4T1,2,52.8,1.89,48,6,1.05,Sportsbet,1.8,1.8,,1.8,,-5.0,,-5.0,0,Pass,32.4,102,0.94,best
+22,Pelicans @ Blazers,NOP@POR,10:10,Zion Williamson,NOP,POR,15+ pts & 6+ reb,P15R6,2,44.9,2.23,47,5,1.02,Sportsbet,2.1,2.1,,2.12,,-5.6,,-5.6,0,Pass,32.6,120,0.94,best
+23,Pelicans @ Blazers,NOP@POR,10:10,Saddiq Bey,NOP,POR,15+ pts & 4+ reb,P15R4,2,41.9,2.38,47,5,1.04,Sportsbet,2.25,2.25,,2.29,,-5.6,,-5.6,0,Pass,33.8,120,0.94,best
+24,Pelicans @ Blazers,NOP@POR,10:10,Trey Murphy III,NOP,POR,15+ pts & 4+ reb,P15R4,2,41.3,2.42,50,6,1.04,Sportsbet,2.25,2.25,,2.33,,-7.2,,-7.2,0,Pass,33.0,120,0.94,best
+25,Pelicans @ Blazers,NOP@POR,10:10,Sidy Cissoko,POR,NOP,4+ reb & 1+ threes,R4T1,2,40.3,2.48,40,6,1.18,Sportsbet,2.3,2.3,,2.32,,-7.4,,-7.4,0,Pass,28.6,120,1.04,best
+26,Pelicans @ Blazers,NOP@POR,10:10,Saddiq Bey,NOP,POR,4+ reb & 2+ threes,R4T2,2,44.1,2.27,51,6,1.06,Sportsbet,2.1,2.1,,2.13,,-7.5,,-7.5,0,Pass,33.8,120,0.94,best
+27,Pelicans @ Blazers,NOP@POR,10:10,Zion Williamson,NOP,POR,20+ pts & 4+ reb,P20R4,2,52.3,1.91,64,8,1.07,Sportsbet,1.75,1.75,,1.84,,-8.4,,-8.4,0,Pass,32.6,120,0.94,best
+28,Pelicans @ Blazers,NOP@POR,10:10,Jeremiah Fears,NOP,POR,15+ pts & 1+ threes,P15T1,2,52.9,1.89,38,4,1.12,Sportsbet,1.73,1.73,,1.88,,-8.5,,-8.5,0,Pass,32.4,102,0.94,best
+29,Pelicans @ Blazers,NOP@POR,10:10,Trey Murphy III,NOP,POR,15+ pts & 1+ threes,P15T1,2,52.0,1.92,59,7,1.05,Sportsbet,1.75,1.75,,1.85,,-9.0,,-9.0,0,Pass,33.0,120,0.94,best
+30,Pelicans @ Blazers,NOP@POR,10:10,Saddiq Bey,NOP,POR,6+ reb & 1+ threes,R6T1,2,36.8,2.71,36,5,1.0,Sportsbet,2.4,2.4,,2.52,,-11.6,,-11.6,0,Pass,33.8,120,0.94,best
+31,Pelicans @ Blazers,NOP@POR,10:10,Trey Murphy III,NOP,POR,6+ reb & 1+ threes,R6T1,2,35.3,2.83,38,3,1.02,Sportsbet,2.5,2.5,,2.62,,-11.7,,-11.7,0,Pass,33.0,120,0.94,best
+32,Pelicans @ Blazers,NOP@POR,10:10,Saddiq Bey,NOP,POR,15+ pts & 1+ threes,P15T1,2,49.6,2.02,51,6,1.12,Sportsbet,1.75,1.75,,1.97,,-13.2,,-13.2,0,Pass,33.8,120,0.94,best
+33,Pelicans @ Blazers,NOP@POR,10:10,Zion Williamson,NOP,POR,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,19.9,5.02,28,3,1.04,Sportsbet,4.33,4.33,,4.94,,-13.7,,-13.7,0,Pass,32.6,120,0.94,best
+34,Pelicans @ Blazers,NOP@POR,10:10,Trey Murphy III,NOP,POR,15+ pts & 2+ threes,P15T2,2,41.9,2.38,48,6,1.16,Sportsbet,1.95,1.95,,2.42,,-18.2,,-18.2,0,Pass,33.0,120,0.94,best
+35,Pelicans @ Blazers,NOP@POR,10:10,Zion Williamson,NOP,POR,20+ pts & 6+ reb,P20R6,2,32.7,3.06,38,4,0.98,Sportsbet,2.5,2.5,,2.92,,-18.3,,-18.3,0,Pass,32.6,120,0.94,best
+36,Pelicans @ Blazers,NOP@POR,10:10,Saddiq Bey,NOP,POR,15+ pts & 2+ threes,P15T2,2,35.8,2.79,44,6,1.22,Sportsbet,2.2,2.2,,2.89,,-21.3,,-21.3,0,Pass,33.8,120,0.94,best

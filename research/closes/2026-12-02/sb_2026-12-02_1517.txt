@@ -1,0 +1,43 @@
+###GAMES
+date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
+2026-12-02,11:10,Indiana Pacers,Cleveland Cavaliers,2.32,1.64,-3.5,1.90,1.90,237.5,1.91,1.89
+2026-12-02,13:10,Los Angeles Clippers,Phoenix Suns,2.93,1.43,-6.5,1.92,1.88,221.5,1.90,1.90
+2026-12-02,11:40,Atlanta Hawks,Miami Heat,2.21,1.70,-2.5,1.90,1.90,235.5,1.87,1.93
+2026-12-02,12:10,New York Knicks,Chicago Bulls,1.33,3.47,7.5,1.92,1.88,220.5,1.87,1.93
+2026-12-02,12:40,Toronto Raptors,Houston Rockets,3.07,1.40,-7.5,1.90,1.90,220.5,1.95,1.86
+2026-12-02,15:10,Minnesota Timberwolves,Portland Trail Blazers,2.19,1.71,-3.5,1.90,1.90,219.5,1.90,1.90
+2026-12-02,14:10,Utah Jazz,Golden State Warriors,2.49,1.57,-4.5,1.94,1.86,215.5,1.87,1.93
+2026-12-02,11:10,Memphis Grizzlies,Philadelphia 76ers,2.68,1.50,-5.5,1.92,1.88,228.5,1.95,1.86
+###PROPS
+game|player|stat|line|over|under
+
+###ALT
+game|player|stat|rungs
+IND@CLE|Donovan Mitchell|Threes|1.5=1.27 0.5=1.04
+IND@CLE|James Harden|Threes|1.5=1.28 0.5=1.04
+LAC@PHO|Brandon Ingram|Threes|0.5=1.17 1.5=1.9
+LAC@PHO|Brook Lopez|Threes|0.5=1.19 1.5=1.97
+LAC@PHO|Darius Garland|Threes|0.5=1.04 1.5=1.29
+LAC@PHO|Derrick Jones Jr.|Threes|0.5=1.47 1.5=3.3
+LAC@PHO|Max Strus|Threes|0.5=1.11 1.5=1.61
+LAC@PHO|Rui Hachimura|Threes|0.5=1.09 1.5=1.53
+MEM@PHI|Cam Spencer|Threes|1.5=1.88 0.5=1.18
+MEM@PHI|Cedric Coward|Threes|1.5=1.5 0.5=1.09
+MEM@PHI|Jaylen Wells|Threes|1.5=1.83 0.5=1.16
+MEM@PHI|Ty Jerome|Threes|1.5=1.28 0.5=1.04
+MEM@PHI|Tyrese Maxey|Threes|1.5=1.4 0.5=1.06
+MEM@PHI|VJ Edgecombe|Threes|1.5=1.98 0.5=1.18
+MEM@PHI|LeBron James|Threes|1.5=2 0.5=1.19
+###GALT
+game|kind|side|rungs
+
+###FB
+game|player|odds
+
+###TT
+book|game|team|line|over|under
+
+###PAIRS
+game|player|stat|line|over|under
+
+###PAIRNAMES

@@ -1,74 +1,14 @@
 ###GAMES
 date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
-2026-12-02,11:11,Indiana Pacers,Cleveland Cavaliers,2.20,1.65,-1.5,1.73,2.07,231.5,1.76,1.98
 2026-12-02,13:10,Los Angeles Clippers,Phoenix Suns,3.10,1.39,-6.5,1.85,1.96,222.5,1.95,1.86
 2026-12-02,11:40,Atlanta Hawks,Miami Heat,2.27,1.66,-3.5,1.94,1.86,236.5,1.94,1.86
 2026-12-02,12:10,New York Knicks,Chicago Bulls,1.30,3.70,8.5,1.85,1.95,220.5,1.90,1.90
 2026-12-02,12:40,Toronto Raptors,Houston Rockets,2.78,1.47,-5.5,1.88,1.92,214.5,1.91,1.89
 2026-12-02,15:10,Minnesota Timberwolves,Portland Trail Blazers,2.19,1.71,-2.5,1.90,1.90,216.5,1.89,1.91
 2026-12-02,14:10,Utah Jazz,Golden State Warriors,2.56,1.54,-4.5,1.90,1.90,215.5,1.93,1.87
-2026-12-02,11:12,Memphis Grizzlies,Philadelphia 76ers,2.30,1.60,-3.5,1.88,1.88,223.5,1.68,2.10
+2026-12-02,11:12,Memphis Grizzlies,Philadelphia 76ers,2.62,1.47,-5.5,1.89,1.88,226.5,2.00,1.75
 ###PROPS
 game|player|stat|line|over|under
-IND@CLE|Donovan Mitchell|Assists|5.5|1.62|2.10
-IND@CLE|Donovan Mitchell|PRA|39.5|2.05|1.72
-IND@CLE|Donovan Mitchell|Threes|2.5|1.78|1.95
-IND@CLE|Donovan Mitchell|Points|28.5|2.02|1.68
-IND@CLE|Donovan Mitchell|Rebounds|4.5|1.80|1.87
-IND@CLE|Jarrett Allen|Assists|1.5|1.49|2.38
-IND@CLE|Jarrett Allen|Points|15.5|1.96|1.73
-IND@CLE|Jarrett Allen|PRA|25.5|1.71|2.02
-IND@CLE|Jarrett Allen|Rebounds|9.5|2.02|1.68
-IND@CLE|Jaylon Tyson|PRA|19.5|2.00|1.72
-IND@CLE|Jaylon Tyson|Assists|2.5|2.07|1.65
-IND@CLE|Jaylon Tyson|Rebounds|4.5|1.90|1.78
-IND@CLE|Jaylon Tyson|Points|11.5|1.82|1.84
-IND@CLE|Jaylon Tyson|Threes|1.5|1.76|1.97
-IND@CLE|Peyton Watson|Points|13.5|2.07|1.68
-IND@CLE|Peyton Watson|Threes|1.5|2.20|1.59
-IND@CLE|Peyton Watson|Assists|2.5|2.44|1.47
-IND@CLE|Peyton Watson|PRA|20.5|2.02|1.72
-IND@CLE|Peyton Watson|Rebounds|4.5|1.82|1.85
-IND@CLE|Sam Merrill|PRA|14.5|1.66|2.10
-IND@CLE|Sam Merrill|Assists|2.5|1.59|2.17
-IND@CLE|Sam Merrill|Rebounds|3.5|2.01|1.69
-IND@CLE|Sam Merrill|Points|9.5|2.05|1.66
-IND@CLE|Sam Merrill|Threes|1.5|1.55|2.30
-IND@CLE|Meleek Thomas|Threes|1.5|1.67|2.08
-IND@CLE|Meleek Thomas|Points|12.5|1.93|1.75
-IND@CLE|Tyrese Haliburton|Points|11.5|1.90|1.78
-IND@CLE|Tyrese Haliburton|PRA|20.5|1.86|1.85
-IND@CLE|Tyrese Haliburton|Rebounds|2.5|1.84|1.83
-IND@CLE|Tyrese Haliburton|Assists|6.5|2.07|1.65
-IND@CLE|Tyrese Haliburton|Threes|1.5|1.70|2.03
-IND@CLE|Pascal Siakam|Threes|1.5|1.84|1.87
-IND@CLE|Pascal Siakam|Points|21.5|2.00|1.70
-IND@CLE|Pascal Siakam|PRA|30.5|1.96|1.77
-IND@CLE|Pascal Siakam|Rebounds|5.5|1.87|1.80
-IND@CLE|Pascal Siakam|Assists|3.5|2.15|1.60
-IND@CLE|Andrew Nembhard|Points|14.5|1.84|1.83
-IND@CLE|Andrew Nembhard|Rebounds|2.5|1.96|1.73
-IND@CLE|Andrew Nembhard|PRA|23.5|1.93|1.79
-IND@CLE|Andrew Nembhard|Assists|5.5|1.70|2.00
-IND@CLE|Andrew Nembhard|Threes|1.5|1.71|2.03
-IND@CLE|Ivica Zubac|Points|13.5|2.03|1.67
-IND@CLE|Ivica Zubac|PRA|27.5|1.95|1.77
-IND@CLE|Ivica Zubac|Rebounds|11.5|1.72|1.97
-IND@CLE|Aaron Nesmith|PRA|18.5|1.92|1.80
-IND@CLE|Aaron Nesmith|Threes|1.5|1.76|1.97
-IND@CLE|Aaron Nesmith|Rebounds|4.5|1.80|1.87
-IND@CLE|Aaron Nesmith|Points|12.5|2.05|1.66
-IND@CLE|Kelly Oubre Jr.|Points|10.5|1.78|1.90
-IND@CLE|Kelly Oubre Jr.|Rebounds|3.5|1.90|1.78
-IND@CLE|Kelly Oubre Jr.|Threes|1.5|2.40|1.51
-IND@CLE|Obi Toppin|Points|9.5|1.70|2.00
-IND@CLE|Obi Toppin|Threes|1.5|2.15|1.63
-IND@CLE|Obi Toppin|Rebounds|3.5|1.65|2.07
-IND@CLE|Tyrese Proctor|Threes|1.5|2.08|1.67
-IND@CLE|Tyrese Proctor|Points|9.5|1.69|2.01
-IND@CLE|Tyrese Proctor|Assists|3.5|1.77|1.91
-IND@CLE|Tyrese Proctor|PRA|17.5|1.73|2.00
-IND@CLE|Tyrese Proctor|Rebounds|3.5|1.84|1.83
 LAC@PHO|Derrick Jones Jr.|Points|8.5|1.93|1.83
 LAC@PHO|Darius Garland|Rebounds|2.5|2.05|1.74
 LAC@PHO|Darius Garland|PRA|27.5|1.91|1.85
@@ -202,23 +142,23 @@ ATL@MIA|Bobby Portis|Rebounds|4.5|2.10|1.68
 NYK@CHI|Jalen Brunson|Threes|2.5|1.88|1.88
 NYK@CHI|Jalen Brunson|Assists|6.5|1.85|1.91
 NYK@CHI|Jalen Brunson|Rebounds|3.5|2.00|1.78
-NYK@CHI|Jalen Brunson|Points|26.5|1.84|1.92
+NYK@CHI|Jalen Brunson|Points|26.5|1.83|1.93
 NYK@CHI|Jalen Brunson|PRA|37.5|1.96|1.80
 NYK@CHI|Matas Buzelis|Threes|2.5|2.15|1.64
-NYK@CHI|Matas Buzelis|Points|16.5|1.80|1.96
-NYK@CHI|Matas Buzelis|PRA|24.5|1.96|1.80
+NYK@CHI|Matas Buzelis|Points|16.5|1.91|1.85
+NYK@CHI|Matas Buzelis|PRA|23.5|1.85|1.91
 NYK@CHI|Matas Buzelis|Rebounds|5.5|2.10|1.68
 NYK@CHI|Karl-Anthony Towns|Assists|4.5|2.20|1.60
 NYK@CHI|Karl-Anthony Towns|Rebounds|13.5|1.90|1.86
-NYK@CHI|Karl-Anthony Towns|PRA|39.5|1.87|1.89
-NYK@CHI|Karl-Anthony Towns|Points|21.5|1.87|1.89
-NYK@CHI|Karl-Anthony Towns|Threes|1.5|1.86|1.90
-NYK@CHI|Josh Giddey|Points|11.5|1.84|1.92
+NYK@CHI|Karl-Anthony Towns|PRA|39.5|1.87|1.88
+NYK@CHI|Karl-Anthony Towns|Points|21.5|1.88|1.88
+NYK@CHI|Karl-Anthony Towns|Threes|1.5|1.85|1.91
+NYK@CHI|Josh Giddey|Points|11.5|1.83|1.93
 NYK@CHI|Josh Giddey|Rebounds|6.5|1.96|1.80
-NYK@CHI|Josh Giddey|Assists|8.5|2.00|1.78
+NYK@CHI|Josh Giddey|Assists|8.5|2.02|1.76
 NYK@CHI|Josh Giddey|Threes|1.5|2.40|1.52
 NYK@CHI|Josh Giddey|PRA|26.5|1.80|1.96
-NYK@CHI|OG Anunoby|Points|15.5|1.84|1.92
+NYK@CHI|OG Anunoby|Points|15.5|1.83|1.93
 NYK@CHI|OG Anunoby|Rebounds|5.5|1.88|1.88
 NYK@CHI|OG Anunoby|PRA|23.5|1.89|1.87
 NYK@CHI|OG Anunoby|Threes|1.5|1.64|2.15
@@ -226,13 +166,13 @@ NYK@CHI|Jalen Smith|Rebounds|7.5|2.10|1.68
 NYK@CHI|Jalen Smith|Points|12.5|1.90|1.86
 NYK@CHI|Jalen Smith|PRA|21.5|1.83|1.93
 NYK@CHI|Jalen Smith|Threes|1.5|1.64|2.15
-NYK@CHI|Mikal Bridges|Points|10.5|1.86|1.90
-NYK@CHI|Mikal Bridges|PRA|17.5|1.92|1.85
+NYK@CHI|Mikal Bridges|Points|10.5|1.84|1.92
+NYK@CHI|Mikal Bridges|PRA|17.5|1.91|1.85
 NYK@CHI|Mikal Bridges|Threes|1.5|2.10|1.68
 NYK@CHI|Mikal Bridges|Assists|2.5|1.74|2.05
 NYK@CHI|Mikal Bridges|Rebounds|3.5|1.80|1.96
-NYK@CHI|Buddy Hield|Points|13.5|1.92|1.84
-NYK@CHI|Buddy Hield|PRA|19.5|1.88|1.88
+NYK@CHI|Buddy Hield|Points|13.5|1.96|1.80
+NYK@CHI|Buddy Hield|PRA|19.5|1.89|1.87
 NYK@CHI|Buddy Hield|Assists|2.5|2.08|1.72
 NYK@CHI|Buddy Hield|Threes|2.5|1.60|2.20
 NYK@CHI|Buddy Hield|Rebounds|3.5|1.93|1.83
@@ -240,29 +180,29 @@ NYK@CHI|Isaac Okoro|Threes|1.5|2.25|1.58
 NYK@CHI|Isaac Okoro|Points|8.5|1.90|1.86
 NYK@CHI|Isaac Okoro|Rebounds|2.5|1.96|1.80
 NYK@CHI|Nic Claxton|Points|6.5|1.80|1.96
-NYK@CHI|Nic Claxton|Rebounds|4.5|1.80|1.93
+NYK@CHI|Nic Claxton|Rebounds|4.5|1.80|1.96
 NYK@CHI|Tre Jones|Assists|3.5|1.58|2.25
-NYK@CHI|Tre Jones|Points|10.5|1.89|1.87
-NYK@CHI|Miles McBride|Threes|1.5|1.86|1.89
-NYK@CHI|Miles McBride|Points|6.5|1.88|1.88
+NYK@CHI|Tre Jones|Points|10.5|1.90|1.86
+NYK@CHI|Miles McBride|Threes|1.5|1.86|1.90
+NYK@CHI|Miles McBride|Points|6.5|1.92|1.85
 NYK@CHI|OG Anunoby|Steals|1.5|2.25|1.58
 NYK@CHI|Jalen Brunson|Steals|1.5|2.75|1.40
 NYK@CHI|Landry Shamet|Threes|2.5|2.10|1.68
 NYK@CHI|Landry Shamet|Points|11.5|1.96|1.80
 NYK@CHI|Jose Alvarado|Assists|2.5|1.93|1.83
-NYK@CHI|Landry Shamet|Rebounds|2.5|2.10|1.72
+NYK@CHI|Landry Shamet|Rebounds|2.5|2.10|1.68
 NYK@CHI|Jose Alvarado|Points|5.5|1.96|1.80
-NYK@CHI|Miles McBride|PRA|10.5|2.00|1.78
+NYK@CHI|Miles McBride|PRA|9.5|1.76|2.02
 NYK@CHI|Tre Jones|Rebounds|2.5|2.10|1.68
-NYK@CHI|Tre Jones|PRA|17.5|1.91|1.85
+NYK@CHI|Tre Jones|PRA|17.5|1.92|1.84
 NYK@CHI|Nic Claxton|PRA|13.5|1.96|1.80
 NYK@CHI|Isaac Okoro|PRA|12.5|1.80|1.96
-NYK@CHI|Jose Alvarado|PRA|9.5|1.85|1.92
+NYK@CHI|Jose Alvarado|PRA|9.5|1.84|1.92
 NYK@CHI|Landry Shamet|Assists|1.5|1.60|2.20
 NYK@CHI|Landry Shamet|PRA|15.5|1.80|1.96
 NYK@CHI|Patrick Williams|Rebounds|2.5|1.88|1.88
-NYK@CHI|Patrick Williams|PRA|9.5|1.76|2.02
-NYK@CHI|Patrick Williams|Points|5.5|1.83|1.92
+NYK@CHI|Patrick Williams|PRA|9.5|1.78|2.00
+NYK@CHI|Patrick Williams|Points|5.5|1.84|1.92
 TOR@HOU|Tari Eason|Threes|1.5|2.45|1.50
 TOR@HOU|Alperen Sengun|Rebounds|8.5|1.84|1.92
 TOR@HOU|Tari Eason|Rebounds|5.5|2.15|1.64
@@ -329,25 +269,25 @@ MIN@POR|Bones Hyland|PRA|19.5|1.96|1.80
 MIN@POR|Jonathan Kuminga|Threes|1.5|2.25|1.58
 MIN@POR|Jaden McDaniels|Assists|3.5|2.25|1.58
 MIN@POR|Bones Hyland|Assists|3.5|1.80|1.96
-MIN@POR|Ayo Dosunmu|Rebounds|3.5|1.58|2.25
+MIN@POR|Ayo Dosunmu|Rebounds|3.5|1.60|2.20
 MIN@POR|Jonathan Kuminga|PRA|22.5|1.96|1.80
 MIN@POR|Jonathan Kuminga|Points|14.5|1.96|1.80
-MIN@POR|Terrence Shannon Jr.|Assists|3.5|1.96|1.80
+MIN@POR|Terrence Shannon Jr.|Assists|3.5|1.92|1.84
 MIN@POR|Bones Hyland|Points|13.5|2.05|1.74
-MIN@POR|Rudy Gobert|PRA|21.5|1.84|1.92
-MIN@POR|Jonathan Kuminga|Rebounds|5.5|1.90|1.86
+MIN@POR|Rudy Gobert|PRA|21.5|1.80|1.96
+MIN@POR|Jonathan Kuminga|Rebounds|5.5|1.91|1.85
 MIN@POR|Ayo Dosunmu|Points|19.5|2.05|1.74
 MIN@POR|Ayo Dosunmu|PRA|27.5|1.83|1.93
 MIN@POR|Bones Hyland|Rebounds|2.5|2.15|1.64
-MIN@POR|Rudy Gobert|Points|9.5|1.85|1.91
+MIN@POR|Rudy Gobert|Points|9.5|1.84|1.92
 MIN@POR|Ayo Dosunmu|Threes|2.5|2.10|1.68
 MIN@POR|Terrence Shannon Jr.|Rebounds|3.5|1.74|2.05
-MIN@POR|Rudy Gobert|Rebounds|10.5|2.05|1.74
+MIN@POR|Rudy Gobert|Rebounds|10.5|1.96|1.80
 MIN@POR|Jaden McDaniels|PRA|27.5|1.96|1.80
 MIN@POR|Jaden McDaniels|Points|17.5|1.80|1.96
 MIN@POR|Ayo Dosunmu|Assists|4.5|2.15|1.64
-MIN@POR|Jaden McDaniels|Threes|1.5|2.00|1.78
-MIN@POR|Terrence Shannon Jr.|PRA|22.5|1.84|1.92
+MIN@POR|Jaden McDaniels|Threes|1.5|2.02|1.76
+MIN@POR|Terrence Shannon Jr.|PRA|22.5|1.85|1.91
 MIN@POR|Terrence Shannon Jr.|Points|14.5|1.80|1.96
 MIN@POR|Jaden McDaniels|Rebounds|5.5|1.80|1.96
 MIN@POR|Deni Avdija|Rebounds|6.5|1.80|1.96
@@ -370,14 +310,14 @@ MIN@POR|Toumani Camara|Rebounds|4.5|1.96|1.80
 MIN@POR|Toumani Camara|PRA|17.5|1.80|1.96
 MIN@POR|Toumani Camara|Points|11.5|1.93|1.83
 MIN@POR|Sidy Cissoko|PRA|15.5|1.96|1.80
-MIN@POR|Donovan Clingan|Assists|2.5|2.50|1.48
+MIN@POR|Donovan Clingan|Assists|2.5|2.45|1.50
 MIN@POR|Donovan Clingan|PRA|26.5|1.96|1.80
 MIN@POR|Sidy Cissoko|Rebounds|4.5|2.20|1.60
 MIN@POR|Trey Lyles|Rebounds|4.5|2.10|1.68
 MIN@POR|Trey Lyles|Points|7.5|2.08|1.72
 MIN@POR|Jaden McDaniels|Steals|1.5|2.25|1.58
 MIN@POR|Rudy Gobert|Blocks|1.5|2.45|1.50
-MIN@POR|Jrue Holiday|Points|15.5|1.83|1.93
+MIN@POR|Jrue Holiday|Points|15.5|1.84|1.92
 MIN@POR|Jrue Holiday|Threes|2.5|2.10|1.68
 MIN@POR|Jrue Holiday|PRA|24.5|1.80|1.96
 MIN@POR|Jrue Holiday|Rebounds|4.5|2.15|1.64
@@ -443,111 +383,58 @@ UTA@GSW|Gui Santos|Points|8.5|1.87|1.89
 UTA@GSW|Yaxel Lendeborg|Steals|1.5|2.75|1.40
 UTA@GSW|Brice Sensabaugh|PRA|17.5|1.87|1.89
 UTA@GSW|Ace Bailey|PRA|21.5|1.80|1.96
-MEM@PHI|Joel Embiid|Rebounds|9.5|1.93|1.75
-MEM@PHI|Joel Embiid|Assists|4.5|1.63|2.10
-MEM@PHI|Joel Embiid|PRA|38.5|1.75|2.00
-MEM@PHI|Joel Embiid|Points|24.5|1.77|1.91
-MEM@PHI|LeBron James|Rebounds|5.5|1.63|2.10
-MEM@PHI|LeBron James|PRA|32.5|2.08|1.69
-MEM@PHI|LeBron James|Assists|6.5|2.10|1.63
-MEM@PHI|LeBron James|Threes|2.5|2.47|1.50
-MEM@PHI|LeBron James|Points|19.5|1.95|1.73
-MEM@PHI|Tyrese Maxey|Rebounds|2.5|1.60|2.15
-MEM@PHI|Tyrese Maxey|Threes|1.5|1.50|2.47
-MEM@PHI|Tyrese Maxey|Points|22.5|1.87|1.80
-MEM@PHI|Tyrese Maxey|Assists|4.5|1.70|2.00
-MEM@PHI|Tyrese Maxey|PRA|31.5|2.07|1.68
-MEM@PHI|VJ Edgecombe|Rebounds|5.5|1.93|1.75
-MEM@PHI|VJ Edgecombe|PRA|22.5|1.91|1.81
-MEM@PHI|VJ Edgecombe|Points|12.5|1.80|1.87
-MEM@PHI|VJ Edgecombe|Assists|3.5|1.63|2.10
-MEM@PHI|VJ Edgecombe|Threes|1.5|2.30|1.55
-MEM@PHI|Ty Jerome|Rebounds|3.5|1.55|2.25
-MEM@PHI|Ty Jerome|Assists|5.5|1.78|1.90
-MEM@PHI|Ty Jerome|Threes|2.5|2.07|1.68
-MEM@PHI|Ty Jerome|Points|21.5|1.70|2.05
-MEM@PHI|Ty Jerome|PRA|31.5|1.71|2.03
-MEM@PHI|Cedric Coward|Points|17.5|1.91|1.77
-MEM@PHI|Cedric Coward|Rebounds|7.5|1.61|2.14
-MEM@PHI|Cedric Coward|Threes|1.5|1.65|2.12
-MEM@PHI|Cedric Coward|PRA|29.5|1.81|1.90
-MEM@PHI|Cedric Coward|Assists|3.5|1.60|2.15
-MEM@PHI|Jaylen Wells|Threes|1.5|1.99|1.74
-MEM@PHI|Jaylen Wells|Rebounds|2.5|1.66|2.05
-MEM@PHI|Jaylen Wells|Points|9.5|1.95|1.73
-MEM@PHI|Kris Murray|Rebounds|3.5|1.84|1.83
-MEM@PHI|Kris Murray|Points|8.5|1.84|1.83
-MEM@PHI|Cam Spencer|Assists|4.5|1.62|2.12
+MEM@PHI|Joel Embiid|Rebounds|9.5|1.85|1.82
+MEM@PHI|Joel Embiid|Assists|4.5|2.20|1.57
+MEM@PHI|Joel Embiid|PRA|38.5|1.85|1.87
+MEM@PHI|Joel Embiid|Points|23.5|1.80|1.87
+MEM@PHI|LeBron James|Rebounds|6.5|2.14|1.61
+MEM@PHI|LeBron James|PRA|32.5|1.97|1.77
+MEM@PHI|LeBron James|Assists|6.5|2.02|1.68
+MEM@PHI|LeBron James|Threes|2.5|2.35|1.55
+MEM@PHI|LeBron James|Points|19.5|1.90|1.78
+MEM@PHI|Tyrese Maxey|Rebounds|2.5|1.57|2.20
+MEM@PHI|Tyrese Maxey|Threes|2.5|2.47|1.50
+MEM@PHI|Tyrese Maxey|Points|22.5|1.78|1.90
+MEM@PHI|Tyrese Maxey|Assists|4.5|1.63|2.10
+MEM@PHI|Tyrese Maxey|PRA|31.5|1.94|1.78
+MEM@PHI|VJ Edgecombe|Rebounds|5.5|1.87|1.80
+MEM@PHI|VJ Edgecombe|PRA|23.5|1.95|1.77
+MEM@PHI|VJ Edgecombe|Points|13.5|1.90|1.78
+MEM@PHI|VJ Edgecombe|Assists|3.5|1.57|2.20
+MEM@PHI|VJ Edgecombe|Threes|1.5|2.20|1.60
+MEM@PHI|Ty Jerome|Rebounds|3.5|1.54|2.27
+MEM@PHI|Ty Jerome|Assists|5.5|1.69|2.01
+MEM@PHI|Ty Jerome|Threes|2.5|1.98|1.75
+MEM@PHI|Ty Jerome|Points|21.5|1.93|1.79
+MEM@PHI|Ty Jerome|PRA|31.5|1.87|1.84
+MEM@PHI|Cedric Coward|Points|18.5|2.05|1.66
+MEM@PHI|Cedric Coward|Rebounds|7.5|1.93|1.75
+MEM@PHI|Cedric Coward|Threes|1.5|1.60|2.20
+MEM@PHI|Cedric Coward|PRA|28.5|1.86|1.85
+MEM@PHI|Cedric Coward|Assists|2.5|1.53|2.27
+MEM@PHI|Jaylen Wells|Threes|1.5|1.92|1.80
+MEM@PHI|Jaylen Wells|Rebounds|2.5|1.58|2.18
+MEM@PHI|Jaylen Wells|Points|9.5|1.87|1.80
+MEM@PHI|Kris Murray|Rebounds|3.5|1.77|1.91
+MEM@PHI|Kris Murray|Points|6.5|1.75|1.93
+MEM@PHI|Cam Spencer|Assists|5.5|2.15|1.60
 MEM@PHI|Cam Spencer|PRA|19.5|1.78|1.94
 MEM@PHI|Cam Spencer|Rebounds|2.5|1.78|1.90
 MEM@PHI|Cam Spencer|Points|11.5|1.78|1.90
-MEM@PHI|Cam Spencer|Threes|1.5|1.90|1.81
-MEM@PHI|Anfernee Simons|Threes|2.5|2.15|1.62
-MEM@PHI|Anfernee Simons|PRA|14.5|1.96|1.76
-MEM@PHI|Anfernee Simons|Points|10.5|1.95|1.73
-MEM@PHI|Dominick Barlow|Points|5.5|1.78|1.90
-MEM@PHI|Dominick Barlow|Rebounds|3.5|1.78|1.90
-MEM@PHI|Kentavious Caldwell-Pope|Points|5.5|1.73|1.96
+MEM@PHI|Cam Spencer|Threes|1.5|1.89|1.82
+MEM@PHI|Anfernee Simons|Threes|2.5|2.18|1.61
+MEM@PHI|Anfernee Simons|PRA|14.5|1.97|1.75
+MEM@PHI|Anfernee Simons|Points|10.5|1.96|1.73
+MEM@PHI|Dominick Barlow|Points|6.5|2.07|1.65
+MEM@PHI|Dominick Barlow|Rebounds|3.5|1.72|1.97
+MEM@PHI|Kentavious Caldwell-Pope|Points|5.5|1.75|1.93
 MEM@PHI|Taylor Hendricks|Rebounds|3.5|1.66|2.05
-MEM@PHI|Taylor Hendricks|Points|9.5|1.96|1.73
-MEM@PHI|Isaiah Stewart|Rebounds|4.5|1.70|2.00
-MEM@PHI|Isaiah Stewart|Points|8.5|1.85|1.82
-MEM@PHI|Kentavious Caldwell-Pope|Threes|1.5|2.60|1.44
+MEM@PHI|Taylor Hendricks|Points|9.5|1.93|1.75
+MEM@PHI|Isaiah Stewart|Rebounds|3.5|1.60|2.15
+MEM@PHI|Isaiah Stewart|Points|9.5|2.01|1.69
+MEM@PHI|Kentavious Caldwell-Pope|Threes|1.5|2.55|1.45
 ###ALT
 game|player|stat|rungs
-IND@CLE|Jaylon Tyson|Rebounds|2.5=1.15 3.5=1.41 4.5=1.9 5.5=2.75 6.5=4.25 7.5=6.5
-IND@CLE|Andrew Nembhard|Rebounds|1.5=1.3 2.5=1.96 3.5=3.45 4.5=6
-IND@CLE|Aaron Nesmith|Points|5.5=1.07 6.5=1.12 7.5=1.2 8.5=1.3 9.5=1.42 10.5=1.59 11.5=1.8 12.5=2.05 13.5=2.35 14.5=2.75 15.5=3.25 16.5=3.9 17.5=4.5 18.5=5.25 19.5=6.5
-IND@CLE|Meleek Thomas|Points|5.5=1.09 6.5=1.14 7.5=1.22 8.5=1.3 9.5=1.42 10.5=1.55 11.5=1.73 12.5=1.93 13.5=2.15 14.5=2.38 15.5=2.7 16.5=3 17.5=3.35 18.5=3.8
-IND@CLE|Pascal Siakam|Threes|0.5=1.16 1.5=1.84 2.5=3.6
-IND@CLE|Pascal Siakam|Assists|1.5=1.12 2.5=1.44 3.5=2.15 4.5=3.6 5.5=6
-IND@CLE|Tyrese Haliburton|Assists|3.5=1.12 4.5=1.29 5.5=1.59 6.5=2.07 7.5=2.8 8.5=4 9.5=5.25
-IND@CLE|Donovan Mitchell|Threes|1.5=1.25 2.5=1.78 3.5=3.05 4.5=5.6
-IND@CLE|Donovan Mitchell|Assists|3.5=1.1 4.5=1.29 5.5=1.62 6.5=2.18 7.5=3.25 8.5=4.9 9.5=6.5
-IND@CLE|Jarrett Allen|Assists|0.5=1.07 1.5=1.49 2.5=2.55 3.5=5
-IND@CLE|Sam Merrill|Points|3.5=1.11 4.5=1.15 5.5=1.26 6.5=1.41 7.5=1.53 8.5=1.78 9.5=2.05 10.5=2.3 11.5=2.75 12.5=3.15 13.5=3.6 14.5=4.25
-IND@CLE|Tyrese Haliburton|Points|6.5=1.17 7.5=1.26 8.5=1.38 9.5=1.5 10.5=1.68 11.5=1.9 12.5=2.17 13.5=2.5 14.5=2.85 15.5=3.3 16.5=3.8 17.5=4.5 18.5=5.25 19.5=6 20.5=7
-IND@CLE|Peyton Watson|Rebounds|2.5=1.13 3.5=1.37 4.5=1.82 5.5=2.55 6.5=3.9 7.5=6
-IND@CLE|Jarrett Allen|Rebounds|5.5=1.09 6.5=1.21 7.5=1.41 8.5=1.72 9.5=2.02 10.5=2.7 11.5=3.7 12.5=5.25 13.5=7.25
-IND@CLE|Jaylon Tyson|Threes|0.5=1.14 1.5=1.76 2.5=3.2
-IND@CLE|Sam Merrill|Assists|1.5=1.1 2.5=1.59 3.5=2.75 4.5=5.25
-IND@CLE|Meleek Thomas|Threes|0.5=1.12 1.5=1.67 2.5=2.95 3.5=5.4
-IND@CLE|Jaylon Tyson|Points|5.5=1.08 6.5=1.14 7.5=1.22 8.5=1.32 9.5=1.46 10.5=1.63 11.5=1.82 12.5=2.07 13.5=2.38 14.5=2.75 15.5=3.25 16.5=3.7 17.5=4.4 18.5=5.25 19.5=6 20.5=7.25
-IND@CLE|Pascal Siakam|Rebounds|3.5=1.16 4.5=1.41 5.5=1.87 6.5=2.62 7.5=3.9 8.5=5.75
-IND@CLE|Ivica Zubac|Points|7.5=1.12 8.5=1.2 9.5=1.29 10.5=1.41 11.5=1.58 12.5=1.78 13.5=2.03 14.5=2.37 15.5=2.75 16.5=3.25 17.5=3.9 18.5=4.5 19.5=5.25 20.5=6.5 21.5=7.5
-IND@CLE|Andrew Nembhard|Points|7.5=1.06 8.5=1.11 9.5=1.18 10.5=1.25 11.5=1.35 12.5=1.48 13.5=1.65 14.5=1.84 15.5=2.07 16.5=2.38 17.5=2.75 18.5=3.15 19.5=3.7 20.5=4.4 21.5=5 22.5=6 23.5=7.25
-IND@CLE|Andrew Nembhard|Threes|0.5=1.13 1.5=1.71 2.5=3.15
-IND@CLE|Jarrett Allen|Points|9.5=1.1 10.5=1.17 11.5=1.26 12.5=1.38 13.5=1.53 14.5=1.72 15.5=1.96 16.5=2.25 17.5=2.62 18.5=3.05 19.5=3.7 20.5=4.4 21.5=5.25 22.5=6.5 23.5=7.5
-IND@CLE|Aaron Nesmith|Threes|0.5=1.14 1.5=1.76 2.5=3.3
-IND@CLE|Aaron Nesmith|Rebounds|2.5=1.07 3.5=1.3 4.5=1.8 5.5=2.75 6.5=4.4 7.5=7.5
-IND@CLE|Obi Toppin|Points|4.5=1.09 5.5=1.17 6.5=1.25 7.5=1.37 8.5=1.52 9.5=1.7 10.5=1.91 11.5=2.17 12.5=2.45 13.5=2.85 14.5=3.25 15.5=3.7 16.5=4.25 17.5=4.9 18.5=5.5 19.5=6 20.5=7
-IND@CLE|Donovan Mitchell|Rebounds|2.5=1.12 3.5=1.34 4.5=1.8 5.5=2.65 6.5=4.25 7.5=6.5
-IND@CLE|Tyrese Haliburton|Rebounds|1.5=1.27 2.5=1.84 3.5=3 4.5=5.25
-IND@CLE|Peyton Watson|Assists|0.5=1.07 1.5=1.46 2.5=2.44 3.5=4.5
-IND@CLE|Sam Merrill|Threes|1.5=1.55 2.5=2.7 3.5=4.9
-IND@CLE|Kelly Oubre Jr.|Rebounds|1.5=1.09 2.5=1.36 3.5=1.9 4.5=2.9 5.5=4.5 6.5=7.25
-IND@CLE|Tyrese Haliburton|Threes|0.5=1.13 1.5=1.7 2.5=3.05 3.5=5.75
-IND@CLE|Kelly Oubre Jr.|Points|4.5=1.06 5.5=1.11 6.5=1.18 7.5=1.28 8.5=1.4 9.5=1.57 10.5=1.78 11.5=2.05 12.5=2.37 13.5=2.75 14.5=3.3 15.5=4 16.5=4.9 17.5=5.75 18.5=7
-IND@CLE|Ivica Zubac|Rebounds|7.5=1.08 8.5=1.18 9.5=1.26 10.5=1.45 11.5=1.72 12.5=2.1 13.5=2.7 14.5=3.45 15.5=4.5 16.5=6
-IND@CLE|Pascal Siakam|Points|12.5=1.07 13.5=1.11 14.5=1.16 15.5=1.23 16.5=1.3 17.5=1.39 18.5=1.5 19.5=1.63 20.5=1.8 21.5=2 22.5=2.25 23.5=2.45 24.5=2.8 25.5=3.25 26.5=3.7 27.5=4.25 28.5=4.9 29.5=5.75 30.5=6.5 31.5=7.5
-IND@CLE|Donovan Mitchell|Points|17.5=1.06 18.5=1.09 19.5=1.13 20.5=1.17 21.5=1.23 22.5=1.3 23.5=1.37 24.5=1.47 25.5=1.57 26.5=1.69 27.5=1.84 28.5=2.02 29.5=2.25 30.5=2.5 31.5=2.8 32.5=3.1 33.5=3.5 34.5=4 35.5=4.5 36.5=5.25 37.5=5.75 38.5=6.5 39.5=7.25
-IND@CLE|Peyton Watson|Threes|0.5=1.25 1.5=2.2 2.5=4.8
-IND@CLE|Sam Merrill|Rebounds|2.5=1.35 3.5=2.01 4.5=3.35 5.5=5.5
-IND@CLE|Jaylon Tyson|Assists|1.5=1.35 2.5=2.07 3.5=3.6 4.5=7
-IND@CLE|Peyton Watson|Points|6.5=1.08 7.5=1.14 8.5=1.21 9.5=1.31 10.5=1.45 11.5=1.61 12.5=1.8 13.5=2.03 14.5=2.35 15.5=2.7 16.5=3.1 17.5=3.7 18.5=4.25 19.5=5 20.5=5.75 21.5=6.5
-IND@CLE|Tyrese Proctor|Points|4.5=1.09 5.5=1.17 6.5=1.24 7.5=1.37 8.5=1.53 9.5=1.69 10.5=1.91 11.5=2.15 12.5=2.44 13.5=2.8 14.5=3.25 15.5=3.7 16.5=4.25 17.5=4.9 18.5=5.5
-IND@CLE|Aaron Nesmith|Threes|1.5=1.74 2.5=3.25 5.5=26 3.5=6.25 4.5=12 0.5=1.13
-IND@CLE|Andrew Nembhard|Threes|1.5=1.7 2.5=3.1 5.5=26 3.5=6.5 4.5=12 0.5=1.12
-IND@CLE|Pascal Siakam|Threes|1.5=1.83 2.5=3.5 3.5=7.5 4.5=14 0.5=1.16
-IND@CLE|Tyrese Haliburton|Threes|1.5=1.69 2.5=3 5.5=18 3.5=5.6 4.5=10 0.5=1.13
-IND@CLE|Kelly Oubre Jr.|Threes|1.5=2.35 2.5=5.1 3.5=11 4.5=23 0.5=1.28
-IND@CLE|Obi Toppin|Threes|1.5=2.12 2.5=4.1 5.5=26 3.5=8.25 4.5=14 0.5=1.24
-IND@CLE|Donovan Mitchell|Threes|1.5=1.24 2.5=1.76 5.5=10 3.5=3 4.5=5.5 0.5=1.01
-IND@CLE|Jaylon Tyson|Threes|1.5=1.74 2.5=3.15 5.5=21 3.5=6 4.5=11.5 0.5=1.13
-IND@CLE|Meleek Thomas|Threes|1.5=1.65 2.5=2.9 5.5=15 3.5=5.3 4.5=9.5 0.5=1.11
-IND@CLE|Sam Merrill|Threes|1.5=1.54 2.5=2.7 5.5=14 3.5=4.8 4.5=8.25 0.5=1.09
-IND@CLE|Peyton Watson|Threes|1.5=2.2 2.5=4.7 3.5=9.25 4.5=18 0.5=1.25
-IND@CLE|Tyrese Proctor|Threes|1.5=2.05 2.5=4 5.5=31 3.5=8 4.5=15 0.5=1.2
 LAC@PHO|Devin Booker|Threes|1.5=1.52 2.5=2.6 3.5=5.2
 LAC@PHO|Collin Gillespie|Rebounds|1.5=1.13 2.5=1.45 3.5=2.1 4.5=3.2 5.5=5.4
 LAC@PHO|Oso Ighodaro|Assists|1.5=1.2 2.5=1.68 3.5=2.75 4.5=4.6
@@ -694,70 +581,70 @@ ATL@MIA|Jalen Johnson|Steals|0.5=1.46 1.5=3.25
 ATL@MIA|Onyeka Okongwu|Steals|0.5=1.42 1.5=3 2.5=8
 NYK@CHI|Jalen Smith|Threes|0.5=1.11 1.5=1.64 2.5=2.9 3.5=5.8
 NYK@CHI|Jalen Smith|Rebounds|3.5=1.06 4.5=1.16 5.5=1.32 6.5=1.64 7.5=2.1 8.5=2.9 9.5=3.6 10.5=5.2 11.5=7
-NYK@CHI|Buddy Hield|Threes|1.5=1.16 2.5=1.6 3.5=2.45 4.5=4.1
-NYK@CHI|Matas Buzelis|Points|9.5=1.08 10.5=1.13 11.5=1.18 12.5=1.25 13.5=1.36 14.5=1.48 15.5=1.64 16.5=1.8 17.5=2.05 18.5=2.25 19.5=2.6 20.5=2.9 21.5=3.4 22.5=4.1 23.5=4.6 24.5=5.5 25.5=6.5 26.5=7.5
-NYK@CHI|OG Anunoby|Points|8.5=1.07 9.5=1.1 10.5=1.16 11.5=1.24 12.5=1.32 13.5=1.45 14.5=1.64 15.5=1.84 16.5=2.1 17.5=2.4 18.5=2.75 19.5=3.2 20.5=3.6 21.5=4.6 22.5=5.4 23.5=6.5 24.5=7.5
+NYK@CHI|Buddy Hield|Threes|1.5=1.16 2.5=1.6 3.5=2.45 4.5=3.8
+NYK@CHI|Matas Buzelis|Points|8.5=1.06 9.5=1.1 10.5=1.13 11.5=1.2 12.5=1.3 13.5=1.4 14.5=1.52 15.5=1.68 16.5=1.91 17.5=2.1 18.5=2.4 19.5=2.75 20.5=3.1 21.5=3.6 22.5=4.4 23.5=5.2 24.5=5.8 25.5=6.5
+NYK@CHI|OG Anunoby|Points|8.5=1.07 9.5=1.1 10.5=1.16 11.5=1.24 12.5=1.32 13.5=1.45 14.5=1.64 15.5=1.83 16.5=2.1 17.5=2.4 18.5=2.75 19.5=3.2 20.5=3.6 21.5=4.6 22.5=5.4 23.5=5.8 24.5=7.5
 NYK@CHI|Matas Buzelis|Rebounds|2.5=1.08 3.5=1.25 4.5=1.58 5.5=2.1 6.5=3.1 7.5=4.6 8.5=6.5
-NYK@CHI|Josh Giddey|PRA|17.5=1.07 18.5=1.1 19.5=1.13 20.5=1.18 21.5=1.25 22.5=1.3 23.5=1.4 24.5=1.5 25.5=1.64 26.5=1.8 27.5=2 28.5=2.15 29.5=2.45 30.5=2.75 31.5=3.1 32.5=3.4 33.5=3.8 34.5=4.6 35.5=5.2 36.5=5.8
-NYK@CHI|Matas Buzelis|PRA|15.5=1.1 16.5=1.13 17.5=1.16 18.5=1.24 19.5=1.3 20.5=1.4 21.5=1.5 22.5=1.64 23.5=1.8 24.5=1.96 25.5=2.15 26.5=2.45 27.5=2.75 28.5=3.1 29.5=3.4 30.5=4.1 31.5=4.6 32.5=5.2 33.5=5.8
-NYK@CHI|Mikal Bridges|PRA|10.5=1.08 11.5=1.13 12.5=1.18 13.5=1.27 14.5=1.36 15.5=1.5 16.5=1.68 17.5=1.92 18.5=2.15 19.5=2.5 20.5=2.9 21.5=3.4 22.5=4.1 23.5=5 24.5=5.8
+NYK@CHI|Josh Giddey|PRA|17.5=1.07 18.5=1.1 19.5=1.13 20.5=1.16 21.5=1.24 22.5=1.3 23.5=1.4 24.5=1.5 25.5=1.64 26.5=1.8 27.5=1.96 28.5=2.15 29.5=2.4 30.5=2.6 31.5=3.1 32.5=3.4 33.5=3.8 34.5=4.6 35.5=5.2 36.5=5.8
+NYK@CHI|Matas Buzelis|PRA|14.5=1.07 15.5=1.1 16.5=1.13 17.5=1.2 18.5=1.25 19.5=1.32 20.5=1.44 21.5=1.56 22.5=1.68 23.5=1.85 24.5=2.05 25.5=2.25 26.5=2.5 27.5=2.8 28.5=3.2 29.5=3.6 30.5=4.4 31.5=5.2 32.5=5.5 33.5=5.8
+NYK@CHI|Mikal Bridges|PRA|10.5=1.08 11.5=1.12 12.5=1.18 13.5=1.27 14.5=1.36 15.5=1.5 16.5=1.68 17.5=1.91 18.5=2.15 19.5=2.5 20.5=2.9 21.5=3.4 22.5=4.1 23.5=5 24.5=5.8
 NYK@CHI|OG Anunoby|Threes|1.5=1.64 2.5=2.9 3.5=5.8
-NYK@CHI|Buddy Hield|PRA|11.5=1.08 12.5=1.13 13.5=1.18 14.5=1.25 15.5=1.32 16.5=1.44 17.5=1.56 18.5=1.72 19.5=1.88 20.5=2.08 21.5=2.25 22.5=2.6 23.5=2.9 24.5=3.2 25.5=3.6 26.5=4.4 27.5=5 28.5=5.4 29.5=5.8
-NYK@CHI|Karl-Anthony Towns|Points|13.5=1.08 14.5=1.12 15.5=1.16 16.5=1.22 17.5=1.3 18.5=1.4 19.5=1.52 20.5=1.68 21.5=1.87 22.5=2.08 23.5=2.3 24.5=2.6 25.5=3.1 26.5=3.6 27.5=4.1 28.5=4.6 29.5=5.5 30.5=6.5 31.5=7.5
+NYK@CHI|Buddy Hield|PRA|11.5=1.08 12.5=1.13 13.5=1.18 14.5=1.25 15.5=1.32 16.5=1.44 17.5=1.56 18.5=1.72 19.5=1.89 20.5=2.08 21.5=2.25 22.5=2.6 23.5=2.9 24.5=3.2 25.5=3.6 26.5=4.4 27.5=5 28.5=5.5
+NYK@CHI|Karl-Anthony Towns|Points|13.5=1.08 14.5=1.12 15.5=1.16 16.5=1.22 17.5=1.3 18.5=1.4 19.5=1.52 20.5=1.68 21.5=1.88 22.5=2.08 23.5=2.3 24.5=2.6 25.5=3.1 26.5=3.6 27.5=4.1 28.5=4.6 29.5=5.5 30.5=6.5 31.5=7.5
 NYK@CHI|Landry Shamet|Points|5.5=1.1 6.5=1.14 7.5=1.22 8.5=1.36 9.5=1.5 10.5=1.68 11.5=1.96 12.5=2.2 13.5=2.6 14.5=3.1 15.5=3.6 16.5=4.6 17.5=5.4 18.5=6.5
-NYK@CHI|Karl-Anthony Towns|Threes|0.5=1.14 1.5=1.86 2.5=3.6
+NYK@CHI|Karl-Anthony Towns|Threes|0.5=1.14 1.5=1.85 2.5=3.6
 NYK@CHI|Josh Giddey|Threes|0.5=1.27 1.5=2.4 2.5=5.4
-NYK@CHI|Jalen Smith|Points|6.5=1.08 7.5=1.13 8.5=1.22 9.5=1.32 10.5=1.45 11.5=1.68 12.5=1.9 13.5=2.15 14.5=2.5 15.5=2.9 16.5=3.4 17.5=4.1 18.5=5.2 19.5=5.8 20.5=7
-NYK@CHI|Miles McBride|Points|2.5=1.11 3.5=1.3 4.5=1.32 5.5=1.52 6.5=1.88 7.5=2.08 8.5=2.5 9.5=3.1 10.5=3.6 11.5=4.4 12.5=5.4
+NYK@CHI|Jalen Smith|Points|6.5=1.08 7.5=1.13 8.5=1.22 9.5=1.32 10.5=1.45 11.5=1.64 12.5=1.9 13.5=2.15 14.5=2.5 15.5=2.9 16.5=3.4 17.5=4.1 18.5=5.2 19.5=5.8 20.5=7
+NYK@CHI|Miles McBride|Points|2.5=1.11 3.5=1.3 4.5=1.36 5.5=1.52 6.5=1.92 7.5=2.1 8.5=2.5 9.5=3.1 10.5=3.6 11.5=4.6 12.5=5.4
 NYK@CHI|Karl-Anthony Towns|Assists|2.5=1.18 3.5=1.52 4.5=2.2 5.5=3.6 6.5=5.8
-NYK@CHI|Tre Jones|Assists|1.5=1.06 2.5=1.22 3.5=1.58 4.5=2.15 5.5=3.2 6.5=5.4
-NYK@CHI|OG Anunoby|PRA|15.5=1.08 16.5=1.12 17.5=1.16 18.5=1.24 19.5=1.32 20.5=1.4 21.5=1.56 22.5=1.72 23.5=1.89 24.5=2.1 25.5=2.3 26.5=2.6 27.5=3.1 28.5=3.6 29.5=4.1 30.5=4.6 31.5=5.4 32.5=5.8
+NYK@CHI|Tre Jones|Assists|1.5=1.06 2.5=1.22 3.5=1.58 4.5=2.15 5.5=3.2 6.5=5.2
+NYK@CHI|OG Anunoby|PRA|15.5=1.08 16.5=1.12 17.5=1.16 18.5=1.24 19.5=1.32 20.5=1.4 21.5=1.56 22.5=1.68 23.5=1.89 24.5=2.1 25.5=2.3 26.5=2.6 27.5=3.1 28.5=3.4 29.5=4.1 30.5=4.6 31.5=5.4 32.5=5.8
 NYK@CHI|Isaac Okoro|Rebounds|1.5=1.3 2.5=1.96 3.5=3.2 4.5=5.8
 NYK@CHI|Karl-Anthony Towns|Rebounds|8.5=1.08 9.5=1.12 10.5=1.22 11.5=1.36 12.5=1.6 13.5=1.9 14.5=2.3 15.5=2.9 16.5=3.6 17.5=5.2 18.5=5.8
-NYK@CHI|Buddy Hield|Rebounds|1.5=1.1 2.5=1.36 3.5=1.93 4.5=2.9 5.5=5 6.5=7.5
-NYK@CHI|Mikal Bridges|Points|4.5=1.06 5.5=1.11 6.5=1.16 7.5=1.3 8.5=1.44 9.5=1.64 10.5=1.86 11.5=2.15 12.5=2.5 13.5=3.1 14.5=3.6 15.5=4.6 16.5=5.5 17.5=6.5
+NYK@CHI|Buddy Hield|Rebounds|1.5=1.1 2.5=1.36 3.5=1.93 4.5=2.9 5.5=4.6 6.5=7.5
+NYK@CHI|Mikal Bridges|Points|4.5=1.06 5.5=1.11 6.5=1.16 7.5=1.3 8.5=1.44 9.5=1.6 10.5=1.84 11.5=2.1 12.5=2.45 13.5=3.1 14.5=3.6 15.5=4.6 16.5=5.5 17.5=6.5
 NYK@CHI|Jalen Brunson|Threes|1.5=1.25 2.5=1.88 3.5=3.2 4.5=5.8
-NYK@CHI|Jalen Brunson|Points|17.5=1.08 18.5=1.1 19.5=1.13 20.5=1.2 21.5=1.25 22.5=1.32 23.5=1.44 24.5=1.52 25.5=1.68 26.5=1.84 27.5=2.02 28.5=2.2 29.5=2.5 30.5=2.9 31.5=3.2 32.5=3.6 33.5=4.4 34.5=5.2 35.5=5.8 36.5=6.5 37.5=7.5
-NYK@CHI|Tre Jones|Points|4.5=1.07 5.5=1.11 6.5=1.2 7.5=1.3 8.5=1.44 9.5=1.64 10.5=1.89 11.5=2.15 12.5=2.6 13.5=3.1 14.5=3.6 15.5=4.6 16.5=5.4 17.5=6.5
+NYK@CHI|Jalen Brunson|Points|17.5=1.08 18.5=1.1 19.5=1.13 20.5=1.2 21.5=1.25 22.5=1.32 23.5=1.4 24.5=1.52 25.5=1.68 26.5=1.83 27.5=2.02 28.5=2.15 29.5=2.45 30.5=2.8 31.5=3.2 32.5=3.6 33.5=4.4 34.5=5.2 35.5=5.5 36.5=6.5 37.5=7.5
+NYK@CHI|Tre Jones|Points|4.5=1.08 5.5=1.12 6.5=1.22 7.5=1.3 8.5=1.45 9.5=1.64 10.5=1.9 11.5=2.15 12.5=2.6 13.5=3.1 14.5=3.6 15.5=4.6 16.5=5.4 17.5=6.5
 NYK@CHI|Buddy Hield|Assists|1.5=1.32 2.5=2.08 3.5=3.6 4.5=6.5
 NYK@CHI|Nic Claxton|Rebounds|2.5=1.16 3.5=1.4 4.5=1.8 5.5=2.5 6.5=3.8 7.5=5.8
 NYK@CHI|Josh Giddey|Rebounds|3.5=1.1 4.5=1.25 5.5=1.5 6.5=1.96 7.5=2.6 8.5=3.6 9.5=4.6 10.5=6.5
 NYK@CHI|OG Anunoby|Rebounds|3.5=1.16 4.5=1.4 5.5=1.88 6.5=2.6 7.5=3.8 8.5=5.8
-NYK@CHI|Buddy Hield|Points|6.5=1.1 7.5=1.13 8.5=1.2 9.5=1.3 10.5=1.4 11.5=1.56 12.5=1.72 13.5=1.92 14.5=2.15 15.5=2.45 16.5=2.75 17.5=3.2 18.5=3.6 19.5=4.4 20.5=5.2 21.5=5.8 22.5=6.5 23.5=7.5
+NYK@CHI|Buddy Hield|Points|6.5=1.1 7.5=1.13 8.5=1.22 9.5=1.3 10.5=1.4 11.5=1.56 12.5=1.74 13.5=1.96 14.5=2.15 15.5=2.45 16.5=2.75 17.5=3.2 18.5=3.6 19.5=4.4 20.5=5.2 21.5=5.8 22.5=6.5
 NYK@CHI|Jalen Brunson|Rebounds|1.5=1.1 2.5=1.36 3.5=2 4.5=3.2 5.5=5.5
-NYK@CHI|Josh Giddey|Points|5.5=1.07 6.5=1.12 7.5=1.2 8.5=1.3 9.5=1.44 10.5=1.64 11.5=1.84 12.5=2.1 13.5=2.45 14.5=2.9 15.5=3.4 16.5=4.1 17.5=5.2 18.5=5.8 19.5=7
+NYK@CHI|Josh Giddey|Points|5.5=1.06 6.5=1.11 7.5=1.18 8.5=1.3 9.5=1.4 10.5=1.6 11.5=1.83 12.5=2.1 13.5=2.45 14.5=2.9 15.5=3.4 16.5=4.1 17.5=5.2 18.5=5.8 19.5=7
 NYK@CHI|Isaac Okoro|Points|3.5=1.08 4.5=1.16 5.5=1.27 6.5=1.4 7.5=1.64 8.5=1.9 9.5=2.2 10.5=2.75 11.5=3.2 12.5=4.1 13.5=5.2 14.5=5.8 15.5=7.5
 NYK@CHI|Mikal Bridges|Threes|0.5=1.22 1.5=2.1 2.5=4.6
-NYK@CHI|Josh Giddey|Assists|4.5=1.06 5.5=1.13 6.5=1.3 7.5=1.58 8.5=2 9.5=2.45 10.5=3.2 11.5=5 12.5=7
+NYK@CHI|Josh Giddey|Assists|4.5=1.06 5.5=1.13 6.5=1.3 7.5=1.58 8.5=2.02 9.5=2.45 10.5=3.2 11.5=5.2 12.5=7
 NYK@CHI|Nic Claxton|Points|2.5=1.1 3.5=1.13 4.5=1.32 5.5=1.48 6.5=1.8 7.5=2.1 8.5=2.6 9.5=3.2 10.5=4.1 11.5=5.2 12.5=6.5
 NYK@CHI|K Towns|PRA|28.5=1.08 29.5=1.1 30.5=1.13 31.5=1.16 32.5=1.22 33.5=1.27 34.5=1.32 35.5=1.4 36.5=1.5 37.5=1.64 38.5=1.74 39.5=1.87 40.5=2.05 41.5=2.15 42.5=2.4 43.5=2.6 44.5=2.9 45.5=3.2 46.5=3.6 47.5=4.1 48.5=4.6 49.5=5.4 50.5=5.8
 NYK@CHI|Isaac Okoro|Threes|0.5=1.25 1.5=2.25 2.5=5.2
 NYK@CHI|Jalen Brunson|Assists|3.5=1.06 4.5=1.16 5.5=1.4 6.5=1.85 7.5=2.6 8.5=3.6 9.5=5.2 10.5=7.5
-NYK@CHI|Jalen Smith|PRA|13.5=1.08 14.5=1.11 15.5=1.16 16.5=1.22 17.5=1.3 18.5=1.4 19.5=1.52 20.5=1.68 21.5=1.83 22.5=2.05 23.5=2.2 24.5=2.5 25.5=2.9 26.5=3.2 27.5=3.6 28.5=4.4 29.5=5 30.5=5.5
+NYK@CHI|Jalen Smith|PRA|13.5=1.08 14.5=1.11 15.5=1.16 16.5=1.22 17.5=1.3 18.5=1.4 19.5=1.52 20.5=1.68 21.5=1.83 22.5=2.02 23.5=2.2 24.5=2.5 25.5=2.9 26.5=3.2 27.5=3.6 28.5=4.4 29.5=5.2 30.5=5.5
 NYK@CHI|Mikal Bridges|Assists|1.5=1.22 2.5=1.74 3.5=2.9 4.5=5.2
 NYK@CHI|Mikal Bridges|Rebounds|1.5=1.08 2.5=1.32 3.5=1.8 4.5=2.6 5.5=4.1 6.5=6.5
 NYK@CHI|Matas Buzelis|Threes|1.5=1.36 2.5=2.15 3.5=3.8
-NYK@CHI|Jalen Brunson|PRA|26.5=1.07 27.5=1.1 28.5=1.13 29.5=1.16 30.5=1.22 31.5=1.27 32.5=1.32 33.5=1.4 34.5=1.5 35.5=1.64 36.5=1.8 37.5=1.96 38.5=2.1 39.5=2.3 40.5=2.6 41.5=2.9 42.5=3.2 43.5=3.6 44.5=4.4 45.5=5 46.5=5.5
+NYK@CHI|Jalen Brunson|PRA|26.5=1.07 27.5=1.1 28.5=1.13 29.5=1.16 30.5=1.22 31.5=1.27 32.5=1.32 33.5=1.4 34.5=1.5 35.5=1.64 36.5=1.8 37.5=1.96 38.5=2.1 39.5=2.3 40.5=2.6 41.5=2.9 42.5=3.2 43.5=3.6 44.5=4.1 45.5=5 46.5=5.4 47.5=5.8
 NYK@CHI|Jose Alvarado|Points|0.5=1.08 1.5=1.1 2.5=1.22 3.5=1.45 4.5=1.6 5.5=1.96 6.5=2.4 7.5=2.9 8.5=3.6 9.5=4.6 10.5=5.5
 NYK@CHI|Jose Alvarado|Assists|0.5=1.06 1.5=1.32 2.5=1.93 3.5=3.1 4.5=5.2
-NYK@CHI|Miles McBride|PRA|4.5=1.1 5.5=1.16 6.5=1.25 7.5=1.36 8.5=1.52 9.5=1.74 10.5=2 11.5=2.25 12.5=2.6 13.5=3.1 14.5=3.6 15.5=4.6 16.5=5.2
-NYK@CHI|Isaac Okoro|Assists|0.5=1.16 1.5=1.89 2.5=3.6
+NYK@CHI|Miles McBride|PRA|4.5=1.1 5.5=1.16 6.5=1.25 7.5=1.36 8.5=1.52 9.5=1.76 10.5=2.02 11.5=2.3 12.5=2.75 13.5=3.2 14.5=3.8 15.5=4.6 16.5=5.2
+NYK@CHI|Isaac Okoro|Assists|0.5=1.16 1.5=1.9 2.5=3.6
 NYK@CHI|Landry Shamet|Assists|0.5=1.1 1.5=1.6 2.5=2.9 3.5=5.8
 NYK@CHI|Patrick Williams|Assists|0.5=1.22 1.5=2.1 2.5=4.1
-NYK@CHI|Patrick Williams|Points|1.5=1.06 2.5=1.18 3.5=1.36 4.5=1.5 5.5=1.83 6.5=2.15 7.5=2.75 8.5=3.4 9.5=4.4 10.5=5.5 11.5=7
+NYK@CHI|Patrick Williams|Points|1.5=1.07 2.5=1.18 3.5=1.36 4.5=1.52 5.5=1.84 6.5=2.15 7.5=2.75 8.5=3.4 9.5=4.4 10.5=5.5 11.5=7
 NYK@CHI|Buddy Hield|Threes|7.5=21 1.5=1.18 6.5=12 0.5=1.03 3.5=2.45 4.5=4 2.5=1.62 5.5=6.5 8.5=46
 NYK@CHI|Jalen Brunson|Threes|1.5=1.27 6.5=31 0.5=1.04 3.5=3.3 4.5=6.5 2.5=1.88 5.5=14
-NYK@CHI|Karl-Anthony Towns|Threes|1.5=1.86 0.5=1.16 3.5=8.5 4.5=19 2.5=3.7
-NYK@CHI|Landry Shamet|Threes|1.5=1.35 0.5=1.05 3.5=3.8 4.5=8 2.5=2.12 5.5=17
-NYK@CHI|Miles McBride|Threes|1.5=1.87 0.5=1.18 3.5=7.25 4.5=14 2.5=3.5 5.5=31
-NYK@CHI|OG Anunoby|Threes|1.5=1.65 0.5=1.11 3.5=6.25 4.5=15 2.5=2.95
+NYK@CHI|Karl-Anthony Towns|Threes|1.5=1.86 0.5=1.16 3.5=8.5 4.5=19 2.5=3.6
+NYK@CHI|Landry Shamet|Threes|1.5=1.35 0.5=1.05 3.5=3.8 4.5=8 2.5=2.12 5.5=18
+NYK@CHI|Miles McBride|Threes|1.5=1.87 0.5=1.18 3.5=7 4.5=14 2.5=3.5 5.5=31
+NYK@CHI|OG Anunoby|Threes|1.5=1.65 0.5=1.11 3.5=6.25 4.5=15 2.5=3
 NYK@CHI|Jose Alvarado|Threes|1.5=2.95 0.5=1.44 3.5=18
-NYK@CHI|Mikal Bridges|Threes|1.5=2.08 0.5=1.22 3.5=10.5 4.5=26 2.5=4.4
-NYK@CHI|Jalen Smith|Threes|1.5=1.64 0.5=1.12 3.5=6.25 4.5=14 2.5=3 5.5=31
-NYK@CHI|Matas Buzelis|Threes|1.5=1.37 6.5=36 0.5=1.06 3.5=3.9 4.5=8 2.5=2.15 5.5=15
-NYK@CHI|Isaac Okoro|Threes|1.5=2.25 0.5=1.29 3.5=12.5 2.5=5
+NYK@CHI|Mikal Bridges|Threes|1.5=2.08 0.5=1.22 3.5=11 4.5=26 2.5=4.4
+NYK@CHI|Jalen Smith|Threes|1.5=1.63 0.5=1.12 3.5=6.25 4.5=14 2.5=3 5.5=31
+NYK@CHI|Matas Buzelis|Threes|1.5=1.37 6.5=36 0.5=1.06 3.5=3.9 4.5=8 2.5=2.18 5.5=15
+NYK@CHI|Isaac Okoro|Threes|1.5=2.25 0.5=1.29 3.5=12.5 2.5=5.1
 NYK@CHI|Josh Giddey|Threes|1.5=2.35 0.5=1.29 3.5=14 2.5=5.5
-NYK@CHI|Patrick Williams|Threes|1.5=3.4 0.5=1.51
+NYK@CHI|Patrick Williams|Threes|1.5=3.4 0.5=1.52
 NYK@CHI|OG Anunoby|Steals|2.5=5.1 1.5=2.25 0.5=1.24
 NYK@CHI|Jalen Brunson|Steals|2.5=6.75 1.5=2.7 0.5=1.36
 NYK@CHI|Mikal Bridges|Steals|2.5=7.75 1.5=2.85 0.5=1.39
@@ -849,22 +736,22 @@ TOR@HOU|Amen Thompson|Steals|2.5=6.25 1.5=2.7 0.5=1.35
 TOR@HOU|Tari Eason|Steals|2.5=7.5 1.5=2.9 0.5=1.37
 TOR@HOU|Scottie Barnes|Blocks|0.5=1.33 2.5=6.25 1.5=2.6
 TOR@HOU|Alperen Sengun|Blocks|0.5=1.6 1.5=3.9
-MIN@POR|Bones Hyland|Threes|6.5=31 1.5=1.4 0.5=1.07 4.5=7.5 2.5=2.18 5.5=15 3.5=3.8
+MIN@POR|Bones Hyland|Threes|6.5=31 1.5=1.39 0.5=1.07 4.5=7.5 2.5=2.18 5.5=15 3.5=3.8
 MIN@POR|Ayo Dosunmu|Threes|6.5=36 1.5=1.36 0.5=1.06 4.5=7.75 2.5=2.12 5.5=17 3.5=3.8
-MIN@POR|Toumani Camara|Threes|6.5=36 1.5=1.37 0.5=1.07 4.5=7.75 2.5=2.18 5.5=18 3.5=3.9
-MIN@POR|Jaden McDaniels|Threes|1.5=2 0.5=1.2 4.5=26 2.5=4.25 3.5=9.75
+MIN@POR|Toumani Camara|Threes|6.5=36 1.5=1.37 0.5=1.07 4.5=8 2.5=2.18 5.5=17 3.5=3.9
+MIN@POR|Jaden McDaniels|Threes|1.5=2.02 0.5=1.2 4.5=26 2.5=4.25 3.5=10
 MIN@POR|Jonathan Kuminga|Threes|1.5=2.3 0.5=1.29 2.5=5.4 3.5=14
-MIN@POR|Terrence Shannon Jr.|Threes|1.5=2.05 0.5=1.2 4.5=26 2.5=4.25 3.5=10.5
-MIN@POR|Trey Lyles|Threes|1.5=2.8 0.5=1.4 2.5=6.75 3.5=18
+MIN@POR|Terrence Shannon Jr.|Threes|1.5=2.03 0.5=1.2 4.5=26 2.5=4.25 3.5=10.5
+MIN@POR|Trey Lyles|Threes|1.5=2.75 0.5=1.4 2.5=6.75 3.5=18
 MIN@POR|Deni Avdija|Threes|1.5=1.68 0.5=1.12 4.5=14 2.5=3.05 5.5=26 3.5=6.25
 MIN@POR|Jrue Holiday|Threes|1.5=1.38 0.5=1.06 4.5=8 2.5=2.15 5.5=17 3.5=4
 MIN@POR|Scoot Henderson|Threes|1.5=1.8 0.5=1.16 4.5=14 2.5=3.35 5.5=26 3.5=6.75
 MIN@POR|Ja Morant|Threes|1.5=2.25 0.5=1.27 4.5=26 2.5=4.9 3.5=11.5
-MIN@POR|Sidy Cissoko|Threes|1.5=2.1 0.5=1.21 4.5=23 2.5=4.4 3.5=10
+MIN@POR|Sidy Cissoko|Threes|1.5=2.08 0.5=1.21 4.5=23 2.5=4.4 3.5=10
 MIN@POR|Donovan Clingan|Threes|1.5=3.5 0.5=1.53
 MIN@POR|Donovan Clingan|Blocks|3.5=5.2 2.5=2.65 1.5=1.55 0.5=1.1
 MIN@POR|Rudy Gobert|Blocks|2.5=5.7 1.5=2.4 0.5=1.3
-MIN@POR|Jaden McDaniels|Steals|0.5=1.25 1.5=2.25 2.5=5.2
+MIN@POR|Jaden McDaniels|Steals|0.5=1.25 1.5=2.2 2.5=5.1
 MIN@POR|Jrue Holiday|Steals|0.5=1.33 1.5=2.6 2.5=6.25
 UTA@GSW|Keyonte George|Threes|1.5=1.3 2.5=1.96 3.5=3.4
 UTA@GSW|Ace Bailey|PRA|13.5=1.08 14.5=1.13 15.5=1.16 16.5=1.24 17.5=1.3 18.5=1.4 19.5=1.5 20.5=1.64 21.5=1.8 22.5=2.02 23.5=2.2 24.5=2.5 25.5=2.8 26.5=3.2 27.5=3.6 28.5=4.4 29.5=5.2 30.5=5.8
@@ -932,62 +819,58 @@ UTA@GSW|Draymond Green|Threes|0.5=1.65 1.5=4.1
 UTA@GSW|Darryn Peterson|Steals|2.5=7.5 1.5=2.9 0.5=1.39
 UTA@GSW|De'Anthony Melton|Steals|2.5=3.8 1.5=1.9 0.5=1.16
 UTA@GSW|Yaxel Lendeborg|Steals|2.5=6.75 1.5=2.7 0.5=1.35
-MEM@PHI|Tyrese Maxey|Threes|1.5=1.49 2.5=2.55 3.5=5
-MEM@PHI|Kris Murray|Points|4.5=1.11 5.5=1.19 6.5=1.34 7.5=1.55 8.5=1.84 9.5=2.27 10.5=2.75 11.5=3.35 12.5=4.4
-MEM@PHI|Jaylen Wells|Rebounds|1.5=1.2 2.5=1.65 3.5=2.62 4.5=4.4 5.5=7.5
-MEM@PHI|Cedric Coward|Assists|2.5=1.18 3.5=1.6 4.5=2.5 5.5=4.25 6.5=7
-MEM@PHI|Dominick Barlow|Rebounds|1.5=1.08 2.5=1.32 3.5=1.78 4.5=2.62 5.5=4 6.5=6.5
-MEM@PHI|Taylor Hendricks|Points|4.5=1.13 5.5=1.22 6.5=1.33 7.5=1.5 8.5=1.72 9.5=1.96 10.5=2.35 11.5=2.8 12.5=3.35 13.5=4.25 14.5=5 15.5=6 16.5=7.5
-MEM@PHI|Kentavious Caldwell-Pope|Points|2.5=1.16 3.5=1.33 4.5=1.44 5.5=1.73 6.5=2.05 7.5=2.38 8.5=3 9.5=3.7 10.5=4.4
-MEM@PHI|Cedric Coward|Points|10.5=1.08 11.5=1.14 12.5=1.21 13.5=1.29 14.5=1.39 15.5=1.53 16.5=1.72 17.5=1.91 18.5=2.15 19.5=2.45 20.5=2.9 21.5=3.35 22.5=3.9 23.5=4.7 24.5=5.5 25.5=6.5 26.5=7.5
-MEM@PHI|Cedric Coward|Threes|0.5=1.11 1.5=1.65 2.5=3
-MEM@PHI|LeBron James|Points|12.5=1.09 13.5=1.15 14.5=1.21 15.5=1.31 16.5=1.41 17.5=1.55 18.5=1.73 19.5=1.95 20.5=2.2 21.5=2.55 22.5=3 23.5=3.5 24.5=4.1 25.5=4.9 26.5=5.75 27.5=7
-MEM@PHI|VJ Edgecombe|Rebounds|3.5=1.18 4.5=1.45 5.5=1.93 6.5=2.75 7.5=4.25 8.5=6.5
-MEM@PHI|Cam Spencer|Assists|2.5=1.1 3.5=1.28 4.5=1.62 5.5=2.18 6.5=3.15 7.5=4.9 8.5=7.25
-MEM@PHI|Tyrese Maxey|Rebounds|1.5=1.17 2.5=1.6 3.5=2.5 4.5=4.4
-MEM@PHI|Kris Murray|Rebounds|1.5=1.1 2.5=1.36 3.5=1.84 4.5=2.65 5.5=4.1 6.5=6.5
-MEM@PHI|Jaylen Wells|Points|4.5=1.12 5.5=1.22 6.5=1.33 7.5=1.49 8.5=1.7 9.5=1.95 10.5=2.3 11.5=2.75 12.5=3.3 13.5=4 14.5=4.9 15.5=5.75 16.5=7.25
-MEM@PHI|LeBron James|Assists|3.5=1.09 4.5=1.26 5.5=1.57 6.5=2.1 7.5=3.05 8.5=4.5 9.5=6
-MEM@PHI|Tyrese Maxey|Points|14.5=1.08 15.5=1.13 16.5=1.18 17.5=1.25 18.5=1.32 19.5=1.42 20.5=1.54 21.5=1.69 22.5=1.87 23.5=2.1 24.5=2.35 25.5=2.65 26.5=3 27.5=3.45 28.5=4 29.5=4.5 30.5=5.25 31.5=6 32.5=7.25
-MEM@PHI|Dominick Barlow|Points|2.5=1.17 3.5=1.26 4.5=1.5 5.5=1.78 6.5=2.18 7.5=2.7 8.5=3.35 9.5=4.25 10.5=5.5 11.5=7
-MEM@PHI|Joel Embiid|Points|16.5=1.06 17.5=1.11 18.5=1.15 19.5=1.21 20.5=1.28 21.5=1.37 22.5=1.47 23.5=1.61 24.5=1.78 25.5=1.97 26.5=2.18 27.5=2.45 28.5=2.8 29.5=3.15 30.5=3.7 31.5=4.25 32.5=4.9 33.5=5.5 34.5=6.5
-MEM@PHI|Jaylen Wells|Threes|0.5=1.19 1.5=1.98 2.5=4.1
-MEM@PHI|Tyrese Maxey|Assists|2.5=1.09 3.5=1.31 4.5=1.72 5.5=2.45 6.5=3.8 7.5=6
-MEM@PHI|LeBron James|Rebounds|3.5=1.12 4.5=1.3 5.5=1.63 6.5=2.18 7.5=3.15 8.5=4.7 9.5=6
-MEM@PHI|Ty Jerome|Threes|1.5=1.35 2.5=2.07 3.5=3.7
-MEM@PHI|Joel Embiid|Assists|3.5=1.22 4.5=1.63 5.5=2.45 6.5=4.1 7.5=7
-MEM@PHI|Cam Spencer|Rebounds|1.5=1.26 2.5=1.78 3.5=2.8 4.5=4.9
-MEM@PHI|Ty Jerome|Rebounds|2.5=1.16 3.5=1.55 4.5=2.4 5.5=4.25 6.5=7.5
-MEM@PHI|Cam Spencer|Threes|0.5=1.18 1.5=1.9 2.5=3.7
-MEM@PHI|VJ Edgecombe|Points|6.5=1.07 7.5=1.13 8.5=1.2 9.5=1.31 10.5=1.44 11.5=1.61 12.5=1.8 13.5=2.05 14.5=2.44 15.5=2.85 16.5=3.35 17.5=4.1 18.5=4.9 19.5=5.75 20.5=7
-MEM@PHI|Anfernee Simons|Points|5.5=1.16 6.5=1.27 7.5=1.35 8.5=1.53 9.5=1.73 10.5=1.95 11.5=2.25 12.5=2.62 13.5=3.05 14.5=3.7 15.5=4.4 16.5=5 17.5=6 18.5=7.5
-MEM@PHI|VJ Edgecombe|Assists|2.5=1.22 3.5=1.61 4.5=2.35 5.5=3.9 6.5=6.5
-MEM@PHI|VJ Edgecombe|Threes|0.5=1.26 1.5=2.3 2.5=5.2
-MEM@PHI|Joel Embiid|Rebounds|5.5=1.06 6.5=1.16 7.5=1.34 8.5=1.63 9.5=1.91 10.5=2.55 11.5=3.5 12.5=5 13.5=7.25
-MEM@PHI|Taylor Hendricks|Rebounds|1.5=1.07 2.5=1.28 3.5=1.66 4.5=2.35 5.5=3.5 6.5=5.5
-MEM@PHI|LeBron James|Threes|1.5=1.28 2.5=2.4 3.5=5.6
-MEM@PHI|Anfernee Simons|Threes|1.5=1.39 2.5=2.15 3.5=3.8
-MEM@PHI|Cam Spencer|Points|5.5=1.07 6.5=1.13 7.5=1.2 8.5=1.29 9.5=1.41 10.5=1.58 11.5=1.78 12.5=2.03 13.5=2.37 14.5=2.75 15.5=3.15 16.5=3.8 17.5=4.5 18.5=5.25 19.5=6.5 20.5=7.5
-MEM@PHI|Cedric Coward|Rebounds|5.5=1.14 6.5=1.32 7.5=1.6 8.5=2.03 9.5=2.45 10.5=3.35 11.5=4.9 12.5=6.5
-MEM@PHI|Ty Jerome|Assists|3.5=1.11 4.5=1.34 5.5=1.8 6.5=2.62 7.5=4 8.5=6.5
-MEM@PHI|Ty Jerome|Points|14.5=1.08 15.5=1.13 16.5=1.18 17.5=1.25 18.5=1.33 19.5=1.43 20.5=1.54 21.5=1.68 22.5=1.83 23.5=2.05 24.5=2.27 25.5=2.55 26.5=2.85 27.5=3.25 28.5=3.8 29.5=4.25 30.5=4.9 31.5=5.5 32.5=6.5
-MEM@PHI|Isaiah Stewart|Points|3.5=1.08 4.5=1.17 5.5=1.26 6.5=1.41 7.5=1.61 8.5=1.85 9.5=2.17 10.5=2.6 11.5=3.1 12.5=3.8 13.5=4.5 14.5=5.5
-MEM@PHI|Kentavious Caldwell-Pope|Threes|0.5=1.34 1.5=2.6 2.5=5.5
-MEM@PHI|Ty Jerome|Threes|5.5=12 3.5=3.6 1.5=1.34 4.5=6.75 0.5=1.03 2.5=2.08
-MEM@PHI|Cedric Coward|Threes|5.5=26 3.5=5.9 1.5=1.62 4.5=11.5 0.5=1.1 2.5=2.9
-MEM@PHI|Anfernee Simons|Threes|5.5=13 3.5=3.8 1.5=1.36 4.5=7 0.5=1.05 2.5=2.15
-MEM@PHI|Tyrese Maxey|Threes|5.5=19 3.5=4.9 1.5=1.48 4.5=9.25 0.5=1.07 2.5=2.55
-MEM@PHI|LeBron James|Threes|5.5=31 3.5=5.5 1.5=1.27 4.5=12 2.5=2.4
-MEM@PHI|Cam Spencer|Threes|3.5=7.5 1.5=1.82 4.5=15 0.5=1.17 2.5=3.6
-MEM@PHI|Jaylen Wells|Threes|3.5=8.5 1.5=1.97 4.5=17 0.5=1.19 2.5=4
-MEM@PHI|Kentavious Caldwell-Pope|Threes|3.5=11 1.5=2.55 4.5=21 0.5=1.33 2.5=5.4
-MEM@PHI|VJ Edgecombe|Threes|3.5=11 1.5=2.3 0.5=1.25 2.5=5.1
+MEM@PHI|Tyrese Maxey|Threes|1.5=1.44 2.5=2.4 3.5=4.75
+MEM@PHI|Kris Murray|Points|2.5=1.1 3.5=1.18 4.5=1.32 5.5=1.53 6.5=1.78 7.5=2.17 8.5=2.7 9.5=3.3 10.5=4.1 11.5=5.25 12.5=7
+MEM@PHI|Jaylen Wells|Rebounds|1.5=1.18 2.5=1.62 3.5=2.5 4.5=4.25 5.5=7.5
+MEM@PHI|Cedric Coward|Assists|1.5=1.17 2.5=1.59 3.5=2.38 4.5=3.9 5.5=6.5
+MEM@PHI|Dominick Barlow|Rebounds|1.5=1.07 2.5=1.29 3.5=1.73 4.5=2.5 5.5=3.9 6.5=6
+MEM@PHI|Taylor Hendricks|Points|4.5=1.14 5.5=1.22 6.5=1.34 7.5=1.5 8.5=1.7 9.5=1.96 10.5=2.3 11.5=2.75 12.5=3.35 13.5=4.1 14.5=4.9 15.5=6 16.5=7.5
+MEM@PHI|Kentavious Caldwell-Pope|Points|2.5=1.15 3.5=1.33 4.5=1.43 5.5=1.72 6.5=2.05 7.5=2.38 8.5=2.95 9.5=3.6 10.5=4.25
+MEM@PHI|Cedric Coward|Points|10.5=1.08 11.5=1.13 12.5=1.19 13.5=1.26 14.5=1.36 15.5=1.5 16.5=1.65 17.5=1.82 18.5=2.05 19.5=2.35 20.5=2.7 21.5=3.1 22.5=3.6 23.5=4.1 24.5=4.9 25.5=5.75 26.5=6.5
+MEM@PHI|Cedric Coward|Threes|0.5=1.11 1.5=1.6 2.5=2.8 3.5=5.6
+MEM@PHI|LeBron James|Points|12.5=1.08 13.5=1.13 14.5=1.19 15.5=1.27 16.5=1.38 17.5=1.52 18.5=1.67 19.5=1.9 20.5=2.14 21.5=2.45 22.5=2.8 23.5=3.3 24.5=3.9 25.5=4.5 26.5=5.25 27.5=6.5 28.5=7.5
+MEM@PHI|VJ Edgecombe|Rebounds|3.5=1.16 4.5=1.41 5.5=1.87 6.5=2.65 7.5=4 8.5=6
+MEM@PHI|Cam Spencer|Assists|2.5=1.09 3.5=1.27 4.5=1.59 5.5=2.15 6.5=3.15 7.5=4.7 8.5=7.25
+MEM@PHI|Tyrese Maxey|Rebounds|1.5=1.16 2.5=1.55 3.5=2.44 4.5=4.4
+MEM@PHI|Kris Murray|Rebounds|1.5=1.09 2.5=1.31 3.5=1.77 4.5=2.53 5.5=3.8 6.5=5.75
+MEM@PHI|Jaylen Wells|Points|4.5=1.1 5.5=1.19 6.5=1.29 7.5=1.43 8.5=1.62 9.5=1.87 10.5=2.17 11.5=2.55 12.5=3 13.5=3.6 14.5=4.4 15.5=5.25 16.5=6.5
+MEM@PHI|LeBron James|Assists|3.5=1.06 4.5=1.2 5.5=1.48 6.5=1.97 7.5=2.75 8.5=4 9.5=5.25
+MEM@PHI|Tyrese Maxey|Points|14.5=1.08 15.5=1.12 16.5=1.16 17.5=1.23 18.5=1.3 19.5=1.39 20.5=1.5 21.5=1.63 22.5=1.78 23.5=1.97 24.5=2.18 25.5=2.5 26.5=2.8 27.5=3.15 28.5=3.7 29.5=4.25 30.5=4.9 31.5=5.75 32.5=6.5 33.5=7.5
+MEM@PHI|Dominick Barlow|Points|2.5=1.17 3.5=1.25 4.5=1.48 5.5=1.73 6.5=2.1 7.5=2.6 8.5=3.25 9.5=4.1 10.5=5.25 11.5=6.5
+MEM@PHI|Joel Embiid|Points|15.5=1.06 16.5=1.1 17.5=1.15 18.5=1.2 19.5=1.28 20.5=1.37 21.5=1.49 22.5=1.63 23.5=1.8 24.5=1.97 25.5=2.2 26.5=2.5 27.5=2.85 28.5=3.3 29.5=3.8 30.5=4.4 31.5=5 32.5=5.75 33.5=7
+MEM@PHI|Jaylen Wells|Threes|0.5=1.18 1.5=1.92 2.5=3.8
+MEM@PHI|Tyrese Maxey|Assists|2.5=1.07 3.5=1.25 4.5=1.63 5.5=2.3 6.5=3.5 7.5=5.75
+MEM@PHI|LeBron James|Rebounds|3.5=1.1 4.5=1.28 5.5=1.6 6.5=2.14 7.5=3.05 8.5=4.4 9.5=5.75
+MEM@PHI|Ty Jerome|Threes|1.5=1.31 2.5=2.03 3.5=3.5
+MEM@PHI|Joel Embiid|Assists|3.5=1.19 4.5=1.54 5.5=2.2 6.5=3.5 7.5=5.75
+MEM@PHI|Cam Spencer|Rebounds|1.5=1.25 2.5=1.78 3.5=2.85 4.5=4.9
+MEM@PHI|Ty Jerome|Rebounds|2.5=1.16 3.5=1.54 4.5=2.3 5.5=3.9 6.5=6.5
+MEM@PHI|Cam Spencer|Threes|0.5=1.17 1.5=1.86 2.5=3.7
+MEM@PHI|VJ Edgecombe|Points|7.5=1.09 8.5=1.15 9.5=1.23 10.5=1.34 11.5=1.49 12.5=1.68 13.5=1.9 14.5=2.2 15.5=2.62 16.5=3.1 17.5=3.7 18.5=4.5 19.5=5.25 20.5=6 21.5=7.5
+MEM@PHI|Anfernee Simons|Points|5.5=1.17 6.5=1.28 7.5=1.37 8.5=1.54 9.5=1.75 10.5=1.96 11.5=2.27 12.5=2.65 13.5=3.05 14.5=3.8 15.5=4.4 16.5=5.25 17.5=6.5 18.5=7.5
+MEM@PHI|VJ Edgecombe|Assists|2.5=1.2 3.5=1.57 4.5=2.3 5.5=3.8 6.5=6
+MEM@PHI|VJ Edgecombe|Threes|0.5=1.2 1.5=2.1 2.5=4.4
+MEM@PHI|Joel Embiid|Rebounds|6.5=1.15 7.5=1.31 8.5=1.59 9.5=1.85 10.5=2.45 11.5=3.35 12.5=4.9 13.5=7
+MEM@PHI|Taylor Hendricks|Rebounds|1.5=1.06 2.5=1.26 3.5=1.66 4.5=2.38 5.5=3.6 6.5=5.5
+MEM@PHI|LeBron James|Threes|1.5=1.25 2.5=2.2 3.5=4.9
+MEM@PHI|Anfernee Simons|Threes|1.5=1.38 2.5=2.15 3.5=3.8
+MEM@PHI|Cam Spencer|Points|5.5=1.07 6.5=1.13 7.5=1.21 8.5=1.3 9.5=1.41 10.5=1.58 11.5=1.78 12.5=2.03 13.5=2.35 14.5=2.75 15.5=3.25 16.5=3.9 17.5=4.5 18.5=5.5 19.5=6.5
+MEM@PHI|Cedric Coward|Rebounds|4.5=1.12 5.5=1.28 6.5=1.53 7.5=1.93 8.5=2.55 9.5=3.1 10.5=4.4 11.5=6
+MEM@PHI|Ty Jerome|Assists|3.5=1.09 4.5=1.29 5.5=1.69 6.5=2.37 7.5=3.6 8.5=5.75
+MEM@PHI|Ty Jerome|Points|12.5=1.07 13.5=1.12 14.5=1.16 15.5=1.22 16.5=1.29 17.5=1.38 18.5=1.47 19.5=1.6 20.5=1.73 21.5=1.91 22.5=2.12 23.5=2.35 24.5=2.65 25.5=3 26.5=3.35 27.5=4 28.5=4.5 29.5=5.25 30.5=6 31.5=7
+MEM@PHI|Isaiah Stewart|Points|4.5=1.13 5.5=1.22 6.5=1.34 7.5=1.5 8.5=1.72 9.5=2.01 10.5=2.38 11.5=2.9 12.5=3.45 13.5=4.25 14.5=5.25
+MEM@PHI|Kentavious Caldwell-Pope|Threes|0.5=1.33 1.5=2.6 2.5=5.6
+MEM@PHI|Ty Jerome|Threes|5.5=11 3.5=3.4 1.5=1.3 4.5=6.25 0.5=1.03 2.5=1.97
+MEM@PHI|Cedric Coward|Threes|5.5=21 3.5=5.4 1.5=1.6 4.5=10.5 0.5=1.1 2.5=2.8
+MEM@PHI|Anfernee Simons|Threes|5.5=12 3.5=3.7 1.5=1.37 4.5=6.75 0.5=1.05 2.5=2.12
+MEM@PHI|Tyrese Maxey|Threes|5.5=15 3.5=4.5 1.5=1.42 4.5=8.75 0.5=1.05 2.5=2.35
+MEM@PHI|LeBron James|Threes|5.5=23 3.5=4.8 1.5=1.24 4.5=10.5 2.5=2.18
+MEM@PHI|Jaylen Wells|Threes|3.5=7.75 1.5=1.95 4.5=16 0.5=1.17 2.5=3.8
+MEM@PHI|Cam Spencer|Threes|3.5=8 1.5=1.88 4.5=16 0.5=1.17 2.5=3.75
+MEM@PHI|VJ Edgecombe|Threes|3.5=9.25 1.5=2.08 4.5=19 0.5=1.19 2.5=4.4
+MEM@PHI|Kentavious Caldwell-Pope|Threes|3.5=11 1.5=2.6 4.5=23 0.5=1.32 2.5=5.5
 ###GALT
 game|kind|side|rungs
-IND@CLE|sp|away|+23.5=1.02 +22.5=1.02 +21.5=1.03 +20.5=1.05 +19.5=1.06 +18.5=1.07 +17.5=1.09 +16.5=1.11 +15.5=1.13 +14.5=1.15 +13.5=1.18 +12.5=1.21 +11.5=1.24 +10.5=1.29 +9.5=1.35 +8.5=1.39 +7.5=1.46 +6.5=1.56 +5.5=1.62 +4.5=1.71 +3.5=1.82 +2.5=1.89 +1.5=2.03 -1.5=2.25 -2.5=2.45 -3.5=2.6 -4.5=2.8 -5.5=3.1 -6.5=3.25 -7.5=3.7 -8.5=4.1 -9.5=4.5 -10.5=5 -11.5=5.5 -12.5=6 -13.5=6.75 -14.5=7.25 -15.5=8.25 -16.5=9 -17.5=9.75
-IND@CLE|sp|home|-22.5=9.75 -21.5=8.75 -20.5=8 -19.5=7.25 -18.5=6.75 -17.5=6 -16.5=5.6 -15.5=5.2 -14.5=4.75 -13.5=4.3 -12.5=3.9 -11.5=3.6 -10.5=3.3 -9.5=2.95 -8.5=2.75 -7.5=2.5 -6.5=2.3 -5.5=2.15 -4.5=2.03 -3.5=1.9 -2.5=1.82 -1.5=1.7 +1.5=1.57 +2.5=1.48 +3.5=1.44 +4.5=1.38 +5.5=1.32 +6.5=1.29 +7.5=1.24 +8.5=1.19 +9.5=1.16 +10.5=1.14 +11.5=1.11 +12.5=1.09 +13.5=1.07 +14.5=1.06 +15.5=1.04 +16.5=1.03 +17.5=1.02
-IND@CLE|tot|Over|205.5=1.02 206.5=1.03 207.5=1.04 208.5=1.04 209.5=1.05 210.5=1.06 211.5=1.07 212.5=1.09 213.5=1.1 214.5=1.12 215.5=1.14 216.5=1.16 217.5=1.18 218.5=1.2 219.5=1.22 220.5=1.25 221.5=1.27 222.5=1.3 223.5=1.34 224.5=1.38 225.5=1.42 226.5=1.47 227.5=1.52 228.5=1.58 229.5=1.62 230.5=1.69 231.5=1.76 232.5=1.84 233.5=1.93 234.5=2.02 235.5=2.12 236.5=2.25 237.5=2.33 238.5=2.47 239.5=2.62 240.5=2.75 241.5=2.93 242.5=3.1 243.5=3.3 244.5=3.5 245.5=3.7 246.5=4 247.5=4.2 248.5=4.5 249.5=4.75 250.5=5.2 251.5=5.4
-IND@CLE|tot|Under|214.5=5.6 215.5=5.2 216.5=4.75 217.5=4.5 218.5=4.2 219.5=4 220.5=3.7 221.5=3.5 222.5=3.3 223.5=3.1 224.5=2.9 225.5=2.72 226.5=2.55 227.5=2.42 228.5=2.28 229.5=2.2 230.5=2.08 231.5=1.98 232.5=1.9 233.5=1.81 234.5=1.74 235.5=1.67 236.5=1.6 237.5=1.56 238.5=1.5 239.5=1.45 240.5=1.41 241.5=1.37 242.5=1.34 243.5=1.3 244.5=1.27 245.5=1.25 246.5=1.22 247.5=1.2 248.5=1.18 249.5=1.16 250.5=1.14 251.5=1.13 252.5=1.11 253.5=1.1 254.5=1.08 255.5=1.07 256.5=1.06 257.5=1.05 258.5=1.04 259.5=1.04 260.5=1.03 261.5=1.02 262.5=1.02
 LAC@PHO|sp|away|+29.5=1.02 +28.5=1.02 +27.5=1.03 +26.5=1.04 +25.5=1.04 +24.5=1.05 +23.5=1.06 +22.5=1.08 +21.5=1.1 +20.5=1.11 +19.5=1.14 +18.5=1.15 +17.5=1.17 +16.5=1.2 +15.5=1.25 +14.5=1.28 +13.5=1.33 +12.5=1.37 +11.5=1.42 +10.5=1.5 +9.5=1.58 +8.5=1.66 +7.5=1.77 +6.5=1.92 +5.5=2.03 +4.5=2.16 +3.5=2.35 +2.5=2.47 +1.5=2.72 -1.5=3.13 -2.5=3.4 -3.5=3.7 -4.5=4 -5.5=4.3 -6.5=4.65 -7.5=5.2 -8.5=6 -9.5=6 -10.5=7 -11.5=8.5 -12.5=9.5 -13.5=9.5
 LAC@PHO|sp|home|-26.5=9.5 -25.5=9.5 -24.5=8.5 -23.5=7.5 -22.5=6.5 -21.5=6 -20.5=5.9 -19.5=5.2 -18.5=5 -17.5=4.6 -16.5=4.2 -15.5=3.78 -14.5=3.45 -13.5=3.18 -12.5=2.94 -11.5=2.73 -10.5=2.47 -9.5=2.28 -8.5=2.13 -7.5=1.97 -6.5=1.81 -5.5=1.73 -4.5=1.64 -3.5=1.55 -2.5=1.5 -1.5=1.42 +1.5=1.33 +2.5=1.28 +3.5=1.25 +4.5=1.22 +5.5=1.2 +6.5=1.17 +7.5=1.14 +8.5=1.11 +9.5=1.1 +10.5=1.07 +11.5=1.05 +12.5=1.04 +13.5=1.04 +14.5=1.03 +15.5=1.02 +16.5=1.02
 LAC@PHO|tot|Over|189.5=1.01 190.5=1.01 191.5=1.02 192.5=1.02 193.5=1.02 194.5=1.02 195.5=1.03 196.5=1.04 197.5=1.04 198.5=1.05 199.5=1.07 200.5=1.08 201.5=1.09 202.5=1.11 203.5=1.13 204.5=1.15 205.5=1.17 206.5=1.2 207.5=1.23 208.5=1.26 209.5=1.28 210.5=1.32 211.5=1.36 212.5=1.38 213.5=1.42 214.5=1.49 215.5=1.52 216.5=1.56 217.5=1.61 218.5=1.67 219.5=1.72 220.5=1.78 221.5=1.86 222.5=1.94 223.5=2.04 224.5=2.12 225.5=2.22 226.5=2.32 227.5=2.42 228.5=2.52 229.5=2.6 230.5=2.76 231.5=2.9 232.5=3.05 233.5=3.2 234.5=3.35 235.5=3.65 236.5=3.85 237.5=4.1 238.5=4.5 239.5=4.8 240.5=5.2 241.5=5.5
@@ -1012,10 +895,10 @@ UTA@GSW|tot|Over|183.5=1.01 184.5=1.01 185.5=1.02 186.5=1.02 187.5=1.02 188.5=1.
 UTA@GSW|tot|Under|197.5=5.4 198.5=4.9 199.5=4.7 200.5=4.3 201.5=4 202.5=3.75 203.5=3.45 204.5=3.25 205.5=3.05 206.5=2.9 207.5=2.74 208.5=2.58 209.5=2.48 210.5=2.36 211.5=2.24 212.5=2.14 213.5=2.04 214.5=1.96 215.5=1.88 216.5=1.82 217.5=1.73 218.5=1.68 219.5=1.61 220.5=1.57 221.5=1.53 222.5=1.5 223.5=1.44 224.5=1.4 225.5=1.36 226.5=1.33 227.5=1.3 228.5=1.26 229.5=1.24 230.5=1.22 231.5=1.18 232.5=1.17 233.5=1.15 234.5=1.13 235.5=1.11 236.5=1.09 237.5=1.08 238.5=1.07 239.5=1.05 240.5=1.05 241.5=1.04 242.5=1.04 243.5=1.03 244.5=1.03 245.5=1.02 246.5=1.02 247.5=1.02 248.5=1.02 249.5=1.02 250.5=1.01 251.5=1.01
 UTA@GSW|sp|away|+28.5=1.02 +27.5=1.02 +26.5=1.02 +25.5=1.03 +24.5=1.04 +23.5=1.04 +22.5=1.05 +21.5=1.06 +20.5=1.07 +19.5=1.09 +18.5=1.11 +17.5=1.13 +16.5=1.14 +15.5=1.17 +14.5=1.17 +13.5=1.22 +12.5=1.25 +11.5=1.3 +10.5=1.34 +9.5=1.41 +8.5=1.46 +7.5=1.55 +6.5=1.67 +5.5=1.75 +4.5=1.85 +3.5=1.97 +2.5=2.06 +1.5=2.23 -1.5=2.5 -2.5=2.76 -3.5=2.93 -4.5=3.25 -5.5=3.45 -6.5=3.75 -7.5=4.25 -8.5=4.65 -9.5=5.2 -10.5=5.5 -11.5=6 -12.5=6.5 -13.5=7.75 -14.5=8.5 -15.5=9.5 -16.5=9.5
 UTA@GSW|sp|home|-24.5=9.5 -23.5=9.5 -22.5=8.5 -21.5=7.75 -20.5=7 -19.5=6.5 -18.5=6 -17.5=5.4 -16.5=5.2 -15.5=4.65 -14.5=4.6 -13.5=4 -12.5=3.7 -11.5=3.35 -10.5=3.1 -9.5=2.78 -8.5=2.58 -7.5=2.35 -6.5=2.11 -5.5=1.99 -4.5=1.88 -3.5=1.77 -2.5=1.71 -1.5=1.61 +1.5=1.49 +2.5=1.41 +3.5=1.37 +4.5=1.31 +5.5=1.28 +6.5=1.25 +7.5=1.2 +8.5=1.17 +9.5=1.14 +10.5=1.13 +11.5=1.1 +12.5=1.08 +13.5=1.06 +14.5=1.05 +15.5=1.04 +16.5=1.04 +17.5=1.03 +18.5=1.02 +19.5=1.02
-MEM@PHI|tot|Over|200.5=1.02 201.5=1.03 202.5=1.04 203.5=1.05 204.5=1.07 205.5=1.07 206.5=1.09 207.5=1.1 208.5=1.12 209.5=1.14 210.5=1.16 211.5=1.18 212.5=1.21 213.5=1.24 214.5=1.27 215.5=1.3 216.5=1.34 217.5=1.37 218.5=1.42 219.5=1.47 220.5=1.51 221.5=1.57 222.5=1.62 223.5=1.7 224.5=1.77 225.5=1.87 226.5=1.97 227.5=2.07 228.5=2.2 229.5=2.3 230.5=2.45 231.5=2.55 232.5=2.72 233.5=2.88 234.5=3 235.5=3.25 236.5=3.45 237.5=3.7 238.5=3.9 239.5=4.2 240.5=4.5 241.5=4.75 242.5=5.2 243.5=5.4
-MEM@PHI|tot|Under|208.5=5.6 209.5=5.2 210.5=4.75 211.5=4.5 212.5=4.1 213.5=3.75 214.5=3.5 215.5=3.3 216.5=3.1 217.5=2.93 218.5=2.72 219.5=2.55 220.5=2.45 221.5=2.3 222.5=2.2 223.5=2.07 224.5=1.97 225.5=1.87 226.5=1.77 227.5=1.7 228.5=1.62 229.5=1.57 230.5=1.51 231.5=1.47 232.5=1.42 233.5=1.38 234.5=1.35 235.5=1.31 236.5=1.28 237.5=1.25 238.5=1.23 239.5=1.2 240.5=1.18 241.5=1.16 242.5=1.14 243.5=1.13 244.5=1.11 245.5=1.1 246.5=1.08 247.5=1.07 248.5=1.06 249.5=1.05 250.5=1.05 251.5=1.04 252.5=1.03 253.5=1.02 254.5=1.02
-MEM@PHI|sp|away|+22.5=1.02 +21.5=1.03 +20.5=1.04 +19.5=1.05 +18.5=1.06 +17.5=1.08 +16.5=1.1 +15.5=1.12 +14.5=1.15 +13.5=1.17 +12.5=1.21 +11.5=1.24 +10.5=1.28 +9.5=1.34 +8.5=1.39 +7.5=1.47 +6.5=1.57 +5.5=1.64 +4.5=1.73 +3.5=1.85 +2.5=1.93 +1.5=2.1 -1.5=2.35 -2.5=2.55 -3.5=2.7 -4.5=3 -5.5=3.25 -6.5=3.5 -7.5=4 -8.5=4.4 -9.5=4.9 -10.5=5.4 -11.5=6 -12.5=6.75 -13.5=7.5 -14.5=8.25 -15.5=9
-MEM@PHI|sp|home|-21.5=9.5 -20.5=8.75 -19.5=8 -18.5=7.25 -17.5=6.5 -16.5=5.75 -15.5=5.3 -14.5=4.8 -13.5=4.3 -12.5=3.9 -11.5=3.6 -10.5=3.35 -9.5=3 -8.5=2.75 -7.5=2.5 -6.5=2.25 -5.5=2.12 -4.5=2 -3.5=1.85 -2.5=1.79 -1.5=1.66 +1.5=1.53 +2.5=1.45 +3.5=1.4 +4.5=1.34 +5.5=1.29 +6.5=1.25 +7.5=1.2 +8.5=1.17 +9.5=1.14 +10.5=1.11 +11.5=1.09 +12.5=1.07 +13.5=1.05 +14.5=1.04 +15.5=1.03 +16.5=1.02
+MEM@PHI|tot|Over|197.5=1.02 198.5=1.03 199.5=1.03 200.5=1.04 201.5=1.05 202.5=1.07 203.5=1.07 204.5=1.09 205.5=1.11 206.5=1.13 207.5=1.14 208.5=1.16 209.5=1.18 210.5=1.21 211.5=1.24 212.5=1.27 213.5=1.3 214.5=1.34 215.5=1.38 216.5=1.42 217.5=1.47 218.5=1.52 219.5=1.58 220.5=1.64 221.5=1.7 222.5=1.78 223.5=1.87 224.5=1.95 225.5=2.05 226.5=2.15 227.5=2.25 228.5=2.4 229.5=2.5 230.5=2.65 231.5=2.85 232.5=2.98 233.5=3.2 234.5=3.45 235.5=3.7 236.5=3.9 237.5=4.2 238.5=4.5 239.5=4.75 240.5=5.2 241.5=5.6
+MEM@PHI|tot|Under|206.5=5.6 207.5=5.2 208.5=4.75 209.5=4.5 210.5=4.1 211.5=3.75 212.5=3.5 213.5=3.3 214.5=3.1 215.5=2.9 216.5=2.72 217.5=2.55 218.5=2.42 219.5=2.28 220.5=2.17 221.5=2.07 222.5=1.95 223.5=1.87 224.5=1.78 225.5=1.72 226.5=1.65 227.5=1.6 228.5=1.53 229.5=1.49 230.5=1.44 231.5=1.39 232.5=1.36 233.5=1.32 234.5=1.28 235.5=1.25 236.5=1.23 237.5=1.2 238.5=1.18 239.5=1.16 240.5=1.14 241.5=1.13 242.5=1.12 243.5=1.1 244.5=1.08 245.5=1.07 246.5=1.06 247.5=1.05 248.5=1.04 249.5=1.03 250.5=1.03 251.5=1.02
+MEM@PHI|sp|away|+24.5=1.02 +23.5=1.03 +22.5=1.04 +21.5=1.05 +20.5=1.07 +19.5=1.09 +18.5=1.11 +17.5=1.13 +16.5=1.15 +15.5=1.17 +14.5=1.2 +13.5=1.24 +12.5=1.28 +11.5=1.33 +10.5=1.4 +9.5=1.46 +8.5=1.53 +7.5=1.62 +6.5=1.76 +5.5=1.85 +4.5=1.96 +3.5=2.12 +2.5=2.2 +1.5=2.4 -1.5=2.7 -2.5=3 -3.5=3.2 -4.5=3.5 -5.5=3.8 -6.5=4.1 -7.5=4.75 -8.5=5.3 -9.5=5.8 -10.5=6.5 -11.5=7.25 -12.5=8 -13.5=9 -14.5=9.75
+MEM@PHI|sp|home|-23.5=9.25 -22.5=8.25 -21.5=7.5 -20.5=7 -19.5=6.25 -18.5=5.6 -17.5=5.2 -16.5=4.8 -15.5=4.4 -14.5=4 -13.5=3.7 -12.5=3.35 -11.5=3.05 -10.5=2.75 -9.5=2.5 -8.5=2.35 -7.5=2.15 -6.5=1.96 -5.5=1.86 -4.5=1.76 -3.5=1.64 -2.5=1.59 -1.5=1.5 +1.5=1.4 +2.5=1.34 +3.5=1.3 +4.5=1.26 +5.5=1.22 +6.5=1.19 +7.5=1.15 +8.5=1.12 +9.5=1.1 +10.5=1.08 +11.5=1.06 +12.5=1.05 +13.5=1.03 +14.5=1.02
 ###FB
 game|player|odds
 LAC@PHO|Brandon Ingram|6.25
@@ -1080,8 +963,6 @@ UTA@GSW|De'Anthony Melton|10.50
 UTA@GSW|Draymond Green|12.00
 ###TT
 book|game|team|line|over|under
-Sportsbet|IND@CLE|CLE|118.5|1.95|1.78
-Sportsbet|IND@CLE|IND|115.5|1.89|1.85
 Sportsbet|LAC@PHO|LAC|107.5|1.85|1.95
 Sportsbet|LAC@PHO|PHO|114.5|1.90|1.90
 Sportsbet|ATL@MIA|MIA|119.5|1.90|1.90
@@ -1094,45 +975,10 @@ Sportsbet|MIN@POR|POR|109.5|1.88|1.92
 Sportsbet|MIN@POR|MIN|107.5|1.90|1.90
 Sportsbet|UTA@GSW|UTA|105.5|1.84|1.96
 Sportsbet|UTA@GSW|GSW|109.5|1.86|1.94
-Sportsbet|MEM@PHI|MEM|111.5|1.87|1.85
-Sportsbet|MEM@PHI|PHI|114.5|1.87|1.87
+Sportsbet|MEM@PHI|MEM|111.5|2.10|1.68
+Sportsbet|MEM@PHI|PHI|114.5|2.07|1.70
 ###PAIRS
 game|player|stat|line|over|under
-IND@CLE|Donovan Mitchell|P+A|34.5|2.00|1.74
-IND@CLE|Donovan Mitchell|P+R|33.5|2.05|1.69
-IND@CLE|Donovan Mitchell|R+A|10.5|1.79|1.92
-IND@CLE|Jarrett Allen|P+A|17.5|1.92|1.79
-IND@CLE|Jarrett Allen|P+R|24.5|1.92|1.79
-IND@CLE|Jarrett Allen|R+A|11.5|2.00|1.74
-IND@CLE|Jaylon Tyson|R+A|6.5|1.69|2.05
-IND@CLE|Jaylon Tyson|P+A|14.5|1.92|1.79
-IND@CLE|Jaylon Tyson|P+R|16.5|1.92|1.79
-IND@CLE|Peyton Watson|P+A|15.5|2.00|1.74
-IND@CLE|Peyton Watson|R+A|6.5|1.74|2.00
-IND@CLE|Peyton Watson|P+R|17.5|1.85|1.85
-IND@CLE|Sam Merrill|P+A|11.5|1.79|1.92
-IND@CLE|Sam Merrill|R+A|6.5|2.00|1.74
-IND@CLE|Sam Merrill|P+R|12.5|1.85|1.85
-IND@CLE|Tyrese Haliburton|R+A|8.5|1.74|2.00
-IND@CLE|Tyrese Haliburton|P+A|17.5|1.85|1.85
-IND@CLE|Tyrese Haliburton|P+R|14.5|1.92|1.79
-IND@CLE|Pascal Siakam|R+A|8.5|1.74|2.00
-IND@CLE|Pascal Siakam|P+R|27.5|2.05|1.69
-IND@CLE|Pascal Siakam|P+A|24.5|1.92|1.79
-IND@CLE|Andrew Nembhard|R+A|8.5|1.92|1.79
-IND@CLE|Andrew Nembhard|P+A|20.5|1.85|1.85
-IND@CLE|Andrew Nembhard|P+R|17.5|1.92|1.79
-IND@CLE|Ivica Zubac|P+A|15.5|2.05|1.69
-IND@CLE|Ivica Zubac|R+A|13.5|1.74|2.00
-IND@CLE|Ivica Zubac|P+R|25.5|2.00|1.74
-IND@CLE|Aaron Nesmith|P+A|13.5|1.85|1.85
-IND@CLE|Aaron Nesmith|R+A|6.5|1.92|1.79
-IND@CLE|Aaron Nesmith|P+R|16.5|1.85|1.85
-IND@CLE|Kelly Oubre Jr.|P+R|14.5|1.85|1.85
-IND@CLE|Obi Toppin|P+R|14.5|1.85|1.85
-IND@CLE|Tyrese Proctor|P+A|14.5|1.92|1.79
-IND@CLE|Tyrese Proctor|R+A|7.5|1.92|1.79
-IND@CLE|Tyrese Proctor|P+R|13.5|1.74|2.00
 LAC@PHO|Brook Lopez|P+R|16.5|1.80|1.96
 LAC@PHO|Darius Garland|P+A|24.5|1.80|1.96
 LAC@PHO|Darius Garland|P+R|20.5|1.90|1.86
@@ -1205,38 +1051,38 @@ ATL@MIA|Aaron Wiggins|P+R|15.5|1.96|1.80
 ATL@MIA|Luguentz Dort|P+R|12.5|1.88|1.88
 ATL@MIA|Andrew Wiggins|P+R|11.5|1.96|1.80
 ATL@MIA|Bobby Portis|P+R|10.5|1.80|1.96
-NYK@CHI|Jalen Brunson|P+A|33.5|1.86|1.90
-NYK@CHI|Jalen Brunson|P+R|30.5|1.96|1.80
+NYK@CHI|Jalen Brunson|P+A|33.5|1.85|1.91
+NYK@CHI|Jalen Brunson|P+R|30.5|1.93|1.83
 NYK@CHI|Jalen Brunson|R+A|10.5|2.10|1.68
-NYK@CHI|Matas Buzelis|P+R|22.5|1.96|1.80
+NYK@CHI|Matas Buzelis|P+R|21.5|1.80|1.96
 NYK@CHI|Karl-Anthony Towns|P+A|25.5|1.80|1.96
 NYK@CHI|Karl-Anthony Towns|R+A|17.5|1.83|1.93
 NYK@CHI|Karl-Anthony Towns|P+R|35.5|1.96|1.80
-NYK@CHI|Josh Giddey|P+R|18.5|1.96|1.80
+NYK@CHI|Josh Giddey|P+R|18.5|1.92|1.84
 NYK@CHI|Josh Giddey|P+A|20.5|1.92|1.84
 NYK@CHI|Josh Giddey|R+A|14.5|1.76|2.02
 NYK@CHI|OG Anunoby|P+R|21.5|1.90|1.86
 NYK@CHI|Jalen Smith|P+R|19.5|1.80|1.96
-NYK@CHI|Mikal Bridges|P+R|14.5|1.88|1.88
-NYK@CHI|Mikal Bridges|P+A|13.5|1.89|1.87
+NYK@CHI|Mikal Bridges|P+R|14.5|1.87|1.89
+NYK@CHI|Mikal Bridges|P+A|13.5|1.88|1.88
 NYK@CHI|Mikal Bridges|R+A|6.5|1.88|1.88
 NYK@CHI|Buddy Hield|P+A|15.5|1.80|1.96
 NYK@CHI|Buddy Hield|P+R|16.5|1.80|1.96
 NYK@CHI|Buddy Hield|R+A|5.5|1.68|2.10
-NYK@CHI|Isaac Okoro|P+R|11.5|2.00|1.78
+NYK@CHI|Isaac Okoro|P+R|11.5|2.02|1.76
 NYK@CHI|Nic Claxton|P+R|11.5|1.80|1.96
 NYK@CHI|Tre Jones|P+A|14.5|1.80|1.96
 NYK@CHI|Jose Alvarado|P+A|7.5|1.74|2.05
 NYK@CHI|Landry Shamet|P+R|13.5|1.80|1.96
 NYK@CHI|Tre Jones|P+R|12.5|1.80|1.96
-NYK@CHI|Tre Jones|R+A|6.5|1.88|1.88
-NYK@CHI|Isaac Okoro|P+A|10.5|1.96|1.80
+NYK@CHI|Tre Jones|R+A|6.5|1.86|1.90
+NYK@CHI|Isaac Okoro|P+A|10.5|2.00|1.78
 NYK@CHI|Isaac Okoro|R+A|4.5|2.15|1.64
-NYK@CHI|Jose Alvarado|P+R|6.5|1.76|2.02
+NYK@CHI|Jose Alvarado|P+R|6.5|1.76|2.05
 NYK@CHI|Jose Alvarado|R+A|4.5|2.15|1.64
 NYK@CHI|Landry Shamet|P+A|13.5|1.96|1.80
 NYK@CHI|Landry Shamet|R+A|4.5|2.05|1.74
-NYK@CHI|Patrick Williams|P+R|8.5|1.92|1.83
+NYK@CHI|Patrick Williams|P+R|8.5|1.93|1.83
 TOR@HOU|Jabari Smith|R+A|7.5|1.68|2.10
 TOR@HOU|Amen Thompson|P+A|20.5|1.87|1.89
 TOR@HOU|Kevin Durant|R+A|8.5|1.83|1.93
@@ -1267,30 +1113,30 @@ TOR@HOU|Jamal Shead|P+A|11.5|1.90|1.86
 TOR@HOU|Marcus Smart|R+A|6.5|1.92|1.84
 TOR@HOU|Marcus Smart|P+A|12.5|1.96|1.80
 TOR@HOU|Marcus Smart|P+R|11.5|1.92|1.84
-MIN@POR|Rudy Gobert|P+A|11.5|1.89|1.87
-MIN@POR|Bones Hyland|P+A|16.5|1.83|1.93
-MIN@POR|Rudy Gobert|P+R|19.5|1.80|1.96
+MIN@POR|Rudy Gobert|P+A|11.5|1.88|1.87
+MIN@POR|Bones Hyland|P+A|16.5|1.80|1.96
+MIN@POR|Rudy Gobert|P+R|20.5|1.96|1.80
 MIN@POR|Ayo Dosunmu|R+A|8.5|1.96|1.80
 MIN@POR|Ayo Dosunmu|P+A|23.5|1.91|1.85
 MIN@POR|Jonathan Kuminga|P+R|19.5|1.80|1.96
-MIN@POR|Jaden McDaniels|P+R|23.5|1.80|1.96
+MIN@POR|Jaden McDaniels|P+R|23.5|1.83|1.93
 MIN@POR|Jonathan Kuminga|R+A|7.5|1.80|1.96
 MIN@POR|Jaden McDaniels|R+A|8.5|1.72|2.08
 MIN@POR|Jaden McDaniels|P+A|21.5|1.96|1.80
-MIN@POR|Bones Hyland|R+A|5.5|1.64|2.15
-MIN@POR|Terrence Shannon Jr.|R+A|7.5|1.92|1.83
+MIN@POR|Bones Hyland|R+A|6.5|2.15|1.64
+MIN@POR|Terrence Shannon Jr.|R+A|7.5|1.92|1.84
 MIN@POR|Terrence Shannon Jr.|P+A|18.5|1.84|1.92
 MIN@POR|Ayo Dosunmu|P+R|23.5|1.96|1.80
-MIN@POR|Bones Hyland|P+R|15.5|1.96|1.80
-MIN@POR|Rudy Gobert|R+A|11.5|1.74|2.05
-MIN@POR|Jonathan Kuminga|P+A|16.5|1.89|1.87
+MIN@POR|Bones Hyland|P+R|15.5|1.93|1.83
+MIN@POR|Rudy Gobert|R+A|12.5|2.02|1.76
+MIN@POR|Jonathan Kuminga|P+A|16.5|1.88|1.88
 MIN@POR|Terrence Shannon Jr.|P+R|18.5|1.80|1.96
 MIN@POR|Deni Avdija|R+A|11.5|1.80|1.96
 MIN@POR|Deni Avdija|P+A|27.5|1.80|1.96
 MIN@POR|Deni Avdija|P+R|29.5|1.83|1.93
 MIN@POR|Ja Morant|R+A|9.5|1.80|1.96
 MIN@POR|Ja Morant|P+R|22.5|1.92|1.84
-MIN@POR|Ja Morant|P+A|25.5|1.84|1.92
+MIN@POR|Ja Morant|P+A|25.5|1.83|1.93
 MIN@POR|Sidy Cissoko|P+A|10.5|1.80|1.96
 MIN@POR|Sidy Cissoko|R+A|5.5|1.64|2.15
 MIN@POR|Donovan Clingan|P+R|23.5|1.80|1.96
@@ -1300,7 +1146,7 @@ MIN@POR|Toumani Camara|P+R|16.5|1.96|1.80
 MIN@POR|Toumani Camara|R+A|6.5|2.10|1.68
 MIN@POR|Toumani Camara|P+A|13.5|1.96|1.80
 MIN@POR|Sidy Cissoko|P+R|13.5|2.00|1.78
-MIN@POR|Trey Lyles|P+R|11.5|1.93|1.83
+MIN@POR|Trey Lyles|P+R|11.5|1.96|1.80
 MIN@POR|Jrue Holiday|R+A|8.5|1.80|1.96
 MIN@POR|Jrue Holiday|P+A|20.5|1.90|1.86
 MIN@POR|Jrue Holiday|P+R|20.5|1.96|1.80
@@ -1340,32 +1186,32 @@ UTA@GSW|Brice Sensabaugh|R+A|5.5|2.05|1.74
 UTA@GSW|Brice Sensabaugh|P+A|14.5|1.96|1.80
 UTA@GSW|Ace Bailey|P+A|16.5|1.96|1.80
 UTA@GSW|Ace Bailey|R+A|7.5|2.02|1.76
-MEM@PHI|Joel Embiid|P+R|33.5|1.74|2.00
-MEM@PHI|Joel Embiid|R+A|14.5|2.00|1.74
-MEM@PHI|Joel Embiid|P+A|29.5|1.79|1.92
-MEM@PHI|LeBron James|P+R|25.5|1.92|1.79
-MEM@PHI|LeBron James|P+A|25.5|1.92|1.79
-MEM@PHI|LeBron James|R+A|12.5|2.00|1.74
-MEM@PHI|Tyrese Maxey|P+R|25.5|1.85|1.85
-MEM@PHI|Tyrese Maxey|P+A|27.5|1.85|1.85
-MEM@PHI|Tyrese Maxey|R+A|7.5|1.74|2.00
-MEM@PHI|VJ Edgecombe|P+R|18.5|1.92|1.79
-MEM@PHI|VJ Edgecombe|P+A|17.5|2.05|1.69
-MEM@PHI|VJ Edgecombe|R+A|9.5|1.92|1.79
-MEM@PHI|Ty Jerome|P+R|25.5|1.69|2.05
-MEM@PHI|Ty Jerome|P+A|27.5|1.74|2.00
-MEM@PHI|Ty Jerome|R+A|9.5|1.79|1.92
-MEM@PHI|Cedric Coward|P+R|25.5|1.85|1.85
-MEM@PHI|Cedric Coward|P+A|20.5|1.74|2.00
-MEM@PHI|Cedric Coward|R+A|12.5|1.92|1.79
-MEM@PHI|Jaylen Wells|P+R|12.5|2.00|1.74
-MEM@PHI|Kris Murray|P+R|12.5|1.92|1.79
+MEM@PHI|Joel Embiid|P+R|33.5|1.92|1.79
+MEM@PHI|Joel Embiid|R+A|14.5|1.85|1.85
+MEM@PHI|Joel Embiid|P+A|28.5|1.79|1.92
+MEM@PHI|LeBron James|P+R|26.5|2.05|1.69
+MEM@PHI|LeBron James|P+A|26.5|2.00|1.74
+MEM@PHI|LeBron James|R+A|12.5|1.85|1.85
+MEM@PHI|Tyrese Maxey|P+R|25.5|1.79|1.92
+MEM@PHI|Tyrese Maxey|P+A|28.5|1.92|1.79
+MEM@PHI|Tyrese Maxey|R+A|8.5|2.15|1.64
+MEM@PHI|VJ Edgecombe|P+R|19.5|2.05|1.69
+MEM@PHI|VJ Edgecombe|P+A|17.5|1.85|1.85
+MEM@PHI|VJ Edgecombe|R+A|9.5|1.85|1.85
+MEM@PHI|Ty Jerome|P+R|25.5|1.92|1.79
+MEM@PHI|Ty Jerome|P+A|27.5|1.92|1.79
+MEM@PHI|Ty Jerome|R+A|9.5|1.69|2.05
+MEM@PHI|Cedric Coward|P+R|25.5|1.92|1.79
+MEM@PHI|Cedric Coward|P+A|21.5|2.00|1.74
+MEM@PHI|Cedric Coward|R+A|10.5|1.85|1.85
+MEM@PHI|Jaylen Wells|P+R|12.5|1.85|1.85
+MEM@PHI|Kris Murray|P+R|10.5|1.85|1.85
 MEM@PHI|Cam Spencer|P+R|14.5|1.79|1.92
 MEM@PHI|Cam Spencer|R+A|7.5|1.74|2.00
 MEM@PHI|Cam Spencer|P+A|17.5|1.92|1.79
-MEM@PHI|Dominick Barlow|P+R|9.5|1.85|1.85
-MEM@PHI|Taylor Hendricks|P+R|13.5|2.00|1.74
-MEM@PHI|Isaiah Stewart|P+R|13.5|1.85|1.85
+MEM@PHI|Dominick Barlow|P+R|10.5|2.05|1.69
+MEM@PHI|Taylor Hendricks|P+R|13.5|1.92|1.79
+MEM@PHI|Isaiah Stewart|P+R|13.5|2.00|1.74
 ###PAIRNAMES
 To Record 30+ Pts + Reb
 To Record 40+ Pts + Reb

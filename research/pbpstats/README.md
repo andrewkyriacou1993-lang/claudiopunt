@@ -14,3 +14,9 @@ left open; if the tab closes, re-start the loop (it skips games already saved). 
 Export: export_pbpdl.js (one season, 300 games per chunk) -> save_result.py -> research/pbpstats/<season>_<chunk>.psv.gz here.
 Not the whole site: possession-by-possession data back to 2000-01 would be millions of requests; this is the part the
 bottom-up model can use (minutes / role, usage when team-mates sit, shot mix).
+
+Export route (6 Dec 2026): the javascript tool truncates results past ~260k characters, so each season is built in the page
+(window.__EXP(season) -> gzip), saved as a browser download to C:\Users\user\Downloads\pbpstats_<season>_<n>games.psv.gz,
+then staged into the session with device_stage_files (Downloads folder granted 6 Dec). Files here: <season>.psv.gz
+(type|season|game_id|date|side|team|opp|entity_id|name|seconds|stats; P = player, L = 5-man lineup, ids joined by '-').
+2026-27: 327 games to 4 Dec (7,870 player rows, 11,855 lineup rows).

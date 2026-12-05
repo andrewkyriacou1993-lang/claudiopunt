@@ -636,6 +636,7 @@ def prob_over(sims_side, player, stat, line, side="Over"):
 # ------------------------------------------------------------------ backtest
 def backtest(df, d_from, d_to, odds_path=None, sims=4000, market=None, anchor=None, tag="bt"):
     dates = sorted(x for x in df.date.unique() if d_from <= x <= d_to)
+    dates = dates[::int(os.environ.get("BT_EVERY", "1"))]
     prows, grows = [], []
     global PROPROWS; PROPROWS = []
     for dt in dates:

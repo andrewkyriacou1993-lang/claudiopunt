@@ -34,3 +34,12 @@ Both halves of the window improve at every step. Run:
 LEARNED_MIN=1 RATE_SD=0.20 BU_RATE_K=400 BU_HALF_LIFE=20 RATE_K_MULT='{"stl":4,"blk":4,"reb":1.5,"oreb":1.5}' \
   python3 bottomup_anchor.py backtest --from 2026-11-09 --to 2026-12-02 --sims 3000 --market <oapih raw> --anchor 0.5 --tag x
 Found: the model's disagreements with the market are worth nothing when a player's last-5 minutes are falling (it lags role cuts).
+
+## Falling minutes (5 Dec 2026, late)
+`fall.py ps1`: with the improved settings the model's disagreements with the market now carry weight when a player's last-5
+minutes fell 1.5-4 below his season (gap weight -0.03 -> 0.28; 4+ falls 0.20, n=466). Remaining bias in 4+ falls: minutes
++0.6 too high, points per minute 14% too low (n=138 player-games - small).
+`calib.py ps1`: walk-forward calibration layer (logistic on model logit + stat; + minutes-trend terms) - log-loss 0.6717 ->
+0.6710 / 0.6709; trend terms add ~nothing; betting EV 8%+ +1.7% raw vs +1.0% calibrated (same days). Not adopted.
+Fading minutes trends at the main line (overs after 3-4+ minute falls, unders after rises) at best AU price: -6.5% to +1.2%,
+flips between halves - no edge.

@@ -290,7 +290,7 @@ def fit(df, asof):
             cur_sum = float(np.sum(wr * gc[s].values)) if len(gc) else 0.0
             if pp_prev > 300:
                 prior = gp[s].sum() / pp_prev
-                k = RATE_K
+                k = RATE_K * RATE_K_MULT.get(s, 1.0)
             else:
                 # no NBA history in our data: league rate, scaled down for a true newcomer (few games), with its own weight
                 prior = lg[s] * (NEW_PLAYER_SCALE if len(gc) < 10 else 1.0)
@@ -308,6 +308,10 @@ def fit(df, asof):
         pred = float((rr.rate * rr.pposs).sum()); act = float(rr.pts.sum())
         if pred > 0:
             lg["season_scale"] = (act + SCALE_K) / (pred + SCALE_K)
+    lg["asof"] = asof
+    if USE_LEARNED_MIN:
+        import minutes_model
+        lg["minutes_model"] = minutes_model.get(df, asof)
     return P, teams, lg
 
 
@@ -342,6 +346,8 @@ def load_rotowire(path):
 
 RW_INJ = {"Ques": "Questionable", "Questionable": "Questionable", "GTD": "Questionable", "Doubt": "Doubtful", "Doubtful": "Doubtful",
           "Out": "Out", "OFS": "Out", "Prob": "Probable", "Probable": "Probable"}
+MIN_RW_W = 0.0
+USE_LEARNED_MIN = os.environ.get("LEARNED_MIN", "0") == "1"
 RW_W = 0.6                 # weight of RotoWire's projected minutes vs the model's own (unfitted; tune on the drive)
 RW_STD_MAX = 14.5          # RotoWire stdev 15 = "no range"
 # short night (ratio to usual minutes < 0.5: foul trouble, knock, ejection, blowout) by usual-minutes band, measured on
@@ -452,10 +458,23 @@ def project(P, teams, lg, slate, injuries, sims=20000, seed=7, rotowire=None, ro
                 s_ = np.array([wo[p][1] if p in wo else 0 for p in healthy.pid], float)
                 mm = (mm * WO_K + m_ * n_) / (WO_K + n_)
                 healthy["starter"] = (healthy.starter.values * WO_K + s_ * n_) / (WO_K + n_)
+            learned = False
+            MM = lg.get("minutes_model")
+            if MM is not None:
+                import minutes_model
+                outs_ids = roster[roster.play == 0].pid.tolist()
+                rt_ = healthy.role_tonight.values if "role_tonight" in healthy.columns else [""] * len(healthy)
+                starters = {p: (1 if r == "start" else 0) for p, r in zip(healthy.pid, rt_) if r in ("start", "bench")}
+                pred = minutes_model.predict_team(MM, tm, opp, is_home, lg["asof"], int(season_of(lg["asof"])), healthy.pid.tolist(),
+                                                  outs_ids, starters, dict(zip(roster.pid, roster.pos)))
+                lm = np.array([pred.get(p, np.nan) for p in healthy.pid], float)
+                if np.isfinite(lm).sum() >= 5:
+                    mm = np.where(np.isfinite(lm), lm, mm); learned = True
+            rw_w = MIN_RW_W if learned else RW_W
             rwp = healthy.rw_proj.values
             has = np.array([x is not None and not (isinstance(x, float) and np.isnan(x)) for x in rwp])
             exp = mm.copy()
-            exp[has] = RW_W * np.array([float(x) for x in rwp[has]]) + (1 - RW_W) * mm[has]
+            exp[has] = rw_w * np.array([float(x) for x in rwp[has]]) + (1 - rw_w) * mm[has]
             sd = healthy.min_sd.values.astype(float).copy()
             rws = healthy.rw_sd.values
             for i, x in enumerate(rws):
@@ -468,14 +487,15 @@ def project(P, teams, lg, slate, injuries, sims=20000, seed=7, rotowire=None, ro
                 if not fringe.any() or exp[fringe].sum() < 1e-6: break
                 cut = min(over, exp[fringe].sum() * 0.95)
                 exp[fringe] = exp[fringe] * (1 - cut / exp[fringe].sum())
+            cap = 44.0 if learned else MAX_MIN
             for _ in range(20):
-                free = exp < MAX_MIN - 1e-9
+                free = exp < cap - 1e-9
                 short = 240.0 - exp.sum()
                 if abs(short) < 0.05 or not free.any(): break
                 exp[free] = exp[free] * (1 + short / exp[free].sum())
-                exp = np.minimum(MAX_MIN, np.maximum(0, exp))
+                exp = np.minimum(cap, np.maximum(0, exp))
             if exp.sum() > 0: exp = exp * (240.0 / exp.sum())
-            fav_margin = abs(spread)
+            fav_margin = 0.0 if learned else abs(spread)
             adj = np.ones_like(exp)
             adj[(exp >= 28) & (fav_margin > 6)] = 1 - 0.006 * (fav_margin - 6)
             adj[(exp < 18) & (fav_margin > 4)] = 1 + min(0.15, 0.009 * (fav_margin - 4))
@@ -512,6 +532,8 @@ def project(P, teams, lg, slate, injuries, sims=20000, seed=7, rotowire=None, ro
             mins = mins * plays
             mins = mins * (240.0 / np.maximum(mins.sum(1, keepdims=True), 1.0))
             pposs = mins / 48.0 * pace_s[:, None]
+            if RATE_SD > 0:   # parameter uncertainty: each player's true rate this game is unknown (one factor per player per sim)
+                pposs = pposs * np.exp(rng.normal(-RATE_SD ** 2 / 2, RATE_SD, (sims, n)))
             # usage competition: the team's shots are shared out; a player's share wobbles (Gamma) but the team total holds,
             # so team-mates' scoring moves against each other (box data: teammate pts residual corr -0.04)
             base_pts = pposs * R.pts_pp.values[None, :]
@@ -567,6 +589,14 @@ def project(P, teams, lg, slate, injuries, sims=20000, seed=7, rotowire=None, ro
     return pd.DataFrame(prow), pd.DataFrame(grow)
 
 
+RATE_SD = float(os.environ.get("RATE_SD", "0"))
+import json as _j2
+RATE_K_MULT = _j2.loads(os.environ.get("RATE_K_MULT", "{}"))
+for _k, _v in list(os.environ.items()):
+    if _k.startswith("BU_") and _k[3:] in globals(): globals()[_k[3:]] = type(globals()[_k[3:]])(float(_v))
+for _k, _v in os.environ.items():
+    if _k.startswith("NBC_"): NB_C[_k[4:].lower()] = float(_v)
+if os.environ.get("MIN_NOISE_X"): MIN_NOISE = MIN_NOISE * float(os.environ["MIN_NOISE_X"])
 ANCHOR_W = 0.5      # share of the market-vs-model total gap taken by pace (all stats); the rest by points per possession
 
 

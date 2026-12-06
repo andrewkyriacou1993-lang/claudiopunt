@@ -43,7 +43,7 @@ main{padding:8px 16px 220px}
 const EMBED = `/*FAIRDATA*/`;
 const LIFT = {"pts|tpm":1.43,"pts|reb":1.09,"reb|ast":1.05,"pts|ast":1.04,"ast|tpm":1.00,"reb|tpm":0.99};
 const TEAMMATE_PTS = 0.97;
-const LADDERS = [["pts","Pts",[10,15,20,25,30,35]],["reb","Reb",[4,6,8,10,12,14]],["ast","Ast",[2,4,6,8,10,12]],["tpm","3PM",[1,2,3,4,5]],["pra","PRA",[20,25,30,35,40,45]],["stl","Stl",[1,2]],["blk","Blk",[1,2]]];
+const LADDERS = [["pts","Pts",[10,15,20,25,30,35]],["reb","Reb",[4,6,8,10,12,14]],["ast","Ast",[2,4,6,8,10,12]],["tpm","3PM",[1,2,3,4,5]],["pra","PRA",[20,25,30,35,40,45]],["pr","P+R",[15,20,25,30,35,40]],["pa","P+A",[15,20,25,30,35,40]],["ra","R+A",[6,8,10,12,15,18]],["stl","Stl",[1,2]],["blk","Blk",[1,2]]];
 let ROWS = [], legs = [];
 const odds = p => p > 0.0005 ? (1 / p).toFixed(p > 0.5 ? 2 : p > 0.1 ? 2 : 1) : "—";
 function parse(csv){ const L = csv.trim().split(/\r?\n/); const h = L[0].split(","); return L.slice(1).map(l => { const v = l.split(","); const o = {}; h.forEach((k,i)=>o[k] = isNaN(+v[i]) || v[i]==="" ? v[i] : +v[i]); return o; }); }

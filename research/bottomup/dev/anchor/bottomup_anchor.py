@@ -701,6 +701,12 @@ def backtest(df, d_from, d_to, odds_path=None, sims=4000, market=None, anchor=No
         # isolates the rate / minutes model from the news problem)
         played = set(zip(day.name.map(norm), day.team))
         inj = {(norm(n), t): "Out" for n, t in zip(P.name, P.team) if (norm(n), t) not in played}
+        if os.environ.get("AVAIL") == "last":   # pre-news availability: out = didn't play in the team's previous game
+            inj = {}
+            prev = df[(df.date < dt) & df.team.isin(set(day.team))]
+            for tm_, h in prev.groupby("team"):
+                pl = set(h[h.date == h.date.max()].name.map(norm))
+                inj.update({(norm(n), t): "Out" for n, t in zip(P.name, P.team) if t == tm_ and norm(n) not in pl})
         if anchor is not None:
             pp, gg = project_anchored(P, teams, lg, slate, inj, sims=sims, seed=1, w=anchor)
         else:

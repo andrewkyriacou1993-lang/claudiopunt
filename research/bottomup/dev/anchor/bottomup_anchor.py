@@ -633,12 +633,59 @@ def prob_over(sims_side, player, stat, line, side="Over"):
 
 
 
+def joint_rows(dt, day, sims_by, props):
+    """Double-double / triple-double probabilities and same-player / teammate joint over probabilities (sims) vs results."""
+    act = {}
+    for r in day.itertuples():
+        act[norm(r.name)] = dict(pts=r.pts, reb=r.reb, ast=r.ast, tpm=r.tpm, stl=r.stl, blk=r.blk, pra=r.pts + r.reb + r.ast)
+    main = {}   # (player) -> {stat: (line, p_cons)} line nearest a coin flip
+    for pr in props:
+        if pr["stat"] not in ("pts", "reb", "ast", "tpm"): continue
+        k = norm(pr["player"]); cur = main.setdefault(k, {}).get(pr["stat"])
+        if cur is None or abs(pr["p_cons"] - .5) < abs(cur[1] - .5): main[k][pr["stat"]] = (pr["line"], pr["p_cons"], pr["game"])
+    out = []
+    for (gm, tm_), S in sims_by.items():
+        sim = S["sim"]; R = S["roster"]
+        names = [norm(n) for n in R.name]
+        tops = []
+        for j, nm in enumerate(names):
+            a = act.get(nm)
+            if a is None: continue
+            m = sim["_played"][:, j]
+            if m.sum() < 200: continue
+            X = {s: sim[s][m, j] for s in ("pts", "reb", "ast", "stl", "blk", "tpm")}
+            n10 = sum((X[s] >= 10).astype(int) for s in ("pts", "reb", "ast", "stl", "blk"))
+            a10 = sum(int(a[s] >= 10) for s in ("pts", "reb", "ast", "stl", "blk"))
+            out.append(dict(kind="dd", date=dt, game=gm, team=tm_, player=nm, p=float((n10 >= 2).mean()), y=int(a10 >= 2),
+                            p_td=float((n10 >= 3).mean()), y_td=int(a10 >= 3), exp_pts=float(X["pts"].mean())))
+            L = main.get(nm, {})
+            st = [s for s in ("pts", "reb", "ast", "tpm") if s in L]
+            for i in range(len(st)):
+                for k in range(i + 1, len(st)):
+                    s1, s2 = st[i], st[k]; (l1, c1, _), (l2, c2, _) = L[s1], L[s2]
+                    o1, o2 = X[s1] > l1, X[s2] > l2
+                    if a[s1] == l1 or a[s2] == l2: continue
+                    out.append(dict(kind="same", date=dt, game=gm, team=tm_, player=nm, pair=f"{s1}+{s2}", p=float((o1 & o2).mean()),
+                                    p_ind=float(o1.mean() * o2.mean()), m1=float(o1.mean()), m2=float(o2.mean()), c1=c1, c2=c2,
+                                    y=int(a[s1] > l1 and a[s2] > l2)))
+            if "pts" in L and a["pts"] != L["pts"][0]: tops.append((L["pts"][0], nm, j, X["pts"] > L["pts"][0], a["pts"] > L["pts"][0], L["pts"][1], m))
+        tops.sort(key=lambda t: -t[0])
+        if len(tops) >= 2:
+            (l1, n1, j1, _, y1, c1, _), (l2, n2, j2, _, y2, c2, _) = tops[:2]
+            both = sim["_played"][:, j1] & sim["_played"][:, j2]
+            o1 = sim["pts"][both, j1] > l1; o2 = sim["pts"][both, j2] > l2
+            out.append(dict(kind="mates", date=dt, game=gm, team=tm_, player=n1 + "|" + n2, pair="pts+pts", p=float((o1 & o2).mean()),
+                            p_ind=float(o1.mean() * o2.mean()), m1=float(o1.mean()), m2=float(o2.mean()), c1=c1, c2=c2, y=int(y1 and y2)))
+    return out
+
+
 # ------------------------------------------------------------------ backtest
 def backtest(df, d_from, d_to, odds_path=None, sims=4000, market=None, anchor=None, tag="bt"):
     dates = sorted(x for x in df.date.unique() if d_from <= x <= d_to)
     dates = dates[::int(os.environ.get("BT_EVERY", "1"))]
     prows, grows = [], []
-    global PROPROWS; PROPROWS = []
+    global PROPROWS, JOINTROWS; PROPROWS = []; JOINTROWS = []
+    global DDROWS; DDROWS = []
     for dt in dates:
         P, teams, lg = fit(df, dt)
         day = df[df.date == dt]
@@ -662,6 +709,21 @@ def backtest(df, d_from, d_to, odds_path=None, sims=4000, market=None, anchor=No
         sims_by = {}
         for g in slate:
             for tm_, S in (g.get("_sims") or {}).items(): sims_by[(f"{team(g['away'])}@{team(g['home'])}", tm_)] = S
+        for (gm, tm_), S in sims_by.items():
+            sm = S["sim"]
+            for j, nm in enumerate(S["roster"].name):
+                a = act_by.get(norm(nm))
+                if a is None: continue
+                m = sm["_played"][:, j]
+                if m.sum() < 50: continue
+                ten = np.stack([sm[k][m, j] >= 10 for k in ("pts", "reb", "ast", "stl", "blk")], 1)
+                cnt = ten.sum(1); mg = ten.mean(0)
+                pi = mg[:3]; p_ind2 = pi[0]*pi[1] + pi[0]*pi[2] + pi[1]*pi[2] - 2*pi[0]*pi[1]*pi[2]
+                ac = sum(int(a[k] >= 10) for k in ("pts", "reb", "ast", "stl", "blk"))
+                DDROWS.append(dict(date=dt, game=gm, team=tm_, player=nm, p_dd=float((cnt >= 2).mean()), p_td=float((cnt >= 3).mean()),
+                                   p_dd_ind=float(p_ind2), p10_pts=mg[0], p10_reb=mg[1], p10_ast=mg[2],
+                                   m_pts=float(sm["pts"][m, j].mean()), m_reb=float(sm["reb"][m, j].mean()), m_ast=float(sm["ast"][m, j].mean()),
+                                   dd=int(ac >= 2), td=int(ac >= 3), a_pts=a["pts"], a_reb=a["reb"], a_ast=a["ast"]))
         for pr in (market or {}).get("props_by_day", {}).get(dt, []):
             for (gm, tm_), S in sims_by.items():
                 if gm != pr["game"]: continue
@@ -671,6 +733,7 @@ def backtest(df, d_from, d_to, odds_path=None, sims=4000, market=None, anchor=No
                 if a is None: continue
                 PROPROWS.append(dict(pr, p_model=p, actual=a.get(pr["stat"]), team=tm_))
                 break
+        JOINTROWS.extend(joint_rows(dt, day, sims_by, (market or {}).get("props_by_day", {}).get(dt, [])))
         act = day.set_index([day.name, day.team])
         for r in pp.itertuples():
             key = (r.player, r.team)
@@ -688,7 +751,9 @@ def backtest(df, d_from, d_to, odds_path=None, sims=4000, market=None, anchor=No
                               home_won=int(a.home_score > a.away_score)))
         print(f"  {dt}: {len(slate)} games, {len(pp)} players")
     BP, BG = pd.DataFrame(prows), pd.DataFrame(grows)
+    pd.DataFrame(JOINTROWS).to_csv(os.path.join(OUT, f"{tag}_joint.csv"), index=False)
     pd.DataFrame(PROPROWS).to_csv(os.path.join(OUT, f"{tag}_props.csv"), index=False)
+    pd.DataFrame(DDROWS).to_csv(os.path.join(OUT, f"{tag}_dd.csv"), index=False)
     os.makedirs(OUT, exist_ok=True)
     BP.to_csv(os.path.join(OUT, f"{tag}_players.csv"), index=False); BG.to_csv(os.path.join(OUT, f"{tag}_games.csv"), index=False)
     print("\n== players (played only) ==")

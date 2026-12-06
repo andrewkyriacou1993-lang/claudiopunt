@@ -1,11 +1,36 @@
 key,game,slot,away_player,away_pos,away_off,away_def,away_bpm,away_status,home_player,home_pos,home_off,home_def,home_bpm,home_status,away_edge,home_edge
-Celtics @ Pistons #1,Celtics @ Pistons,1,Derrick White,PG,116.3,111.8,1.8,Available,Daniss Jenkins,PG,113.7,112.7,-1.0,Available,-5.7,-9.2
-Celtics @ Pistons #2,Celtics @ Pistons,2,Jayson Tatum,SF,117.2,109.3,3.3,Available,Kevin Huerter,SG,110.5,113.1,-1.0,Available,-4.4,-14.9
-Celtics @ Pistons #3,Celtics @ Pistons,3,Paul George,PF,114.8,109.9,1.9,Available,Ausar Thompson,SF,117.1,106.3,2.7,Available,-13.7,-7.8
-Celtics @ Pistons #4,Celtics @ Pistons,4,Jordan Walsh,PF,122.8,110.8,-1.0,Available,Duncan Robinson,SF,125.3,113.7,0.7,Available,1.7,1.3
-Celtics @ Pistons #5,Celtics @ Pistons,5,Neemias Queta,C,127.5,108.4,1.2,Available,John Collins,PF,117.8,112.7,-1.1,Available,5.5,-8.5
-Grizzlies @ Blazers #1,Grizzlies @ Blazers,1,Ty Jerome,PG,119.7,114.7,2.2,Available,Ja Morant,PG,115.4,116.1,-0.8,Available,1.0,-4.6
-Grizzlies @ Blazers #2,Grizzlies @ Blazers,2,Cedric Coward,SG,117.7,113.0,1.5,Available,Deni Avdija,SF,119.8,112.5,4.6,Available,-4.5,-2.0
-Grizzlies @ Blazers #3,Grizzlies @ Blazers,3,Jaylen Wells,SG,122.5,116.9,-0.9,Available,Sidy Cissoko,SF,118.7,114.5,-1.5,Available,2.3,0.8
-Grizzlies @ Blazers #4,Grizzlies @ Blazers,4,Kris Murray,SF,118.0,113.6,-0.4,Available,Toumani Camara,PF,117.3,113.8,-0.3,Available,-2.9,-3.9
-Grizzlies @ Blazers #5,Grizzlies @ Blazers,5,Zach Edey,C,123.9,111.0,-0.6,Available,Donovan Clingan,C,128.3,108.1,3.0,Available,-2.8,4.6
+Wizards @ Knicks #1,Wizards @ Knicks,1,Trae Young,PG,118.7,119.1,0.0,Available,Jalen Brunson,PG,118.0,115.9,1.9,Available,0.8,3.2
+Wizards @ Knicks #2,Wizards @ Knicks,2,Kyshawn George,SG,110.8,119.3,-0.7,Available,Josh Hart,SF,113.1,111.2,0.8,Available,-11.9,-1.4
+Wizards @ Knicks #3,Wizards @ Knicks,3,AJ Dybantsa,SF,108.6,118.1,-3.0,Available,Mikal Bridges,SF,115.2,113.5,0.3,Available,-11.8,-0.6
+Wizards @ Knicks #4,Wizards @ Knicks,4,Anthony Davis,PF,116.4,114.1,1.7,Available,OG Anunoby,PF,117.4,111.9,0.5,Questionable,-5.6,-2.3
+Wizards @ Knicks #5,Wizards @ Knicks,5,Alex Sarr,C,114.8,116.6,-0.1,Available,Karl-Anthony Towns,C,121.2,108.8,4.3,Available,-10.3,4.0
+Kings @ Nuggets #1,Kings @ Nuggets,1,Darius Acuff Jr.,PG,108.9,121.0,-2.3,Available,Jamal Murray,PG,124.8,117.7,4.2,Available,-7.3,11.9
+Kings @ Nuggets #2,Kings @ Nuggets,2,De'Andre Hunter,SF,110.6,119.8,-3.3,Available,Christian Braun,SG,122.0,117.3,-0.5,Available,-5.9,7.9
+Kings @ Nuggets #3,Kings @ Nuggets,3,Keegan Murray,PF,106.5,119.3,-3.2,Available,Cameron Johnson,PF,118.3,118.3,-1.2,Available,-9.0,3.7
+Kings @ Nuggets #4,Kings @ Nuggets,4,Domantas Sabonis,C,120.4,117.4,0.8,Available,Aaron Gordon,PF,118.2,117.5,-1.1,Available,4.0,1.6
+Kings @ Nuggets #5,Kings @ Nuggets,5,Precious Achiuwa,C,115.5,117.6,-1.2,Available,Nikola Jokić,C,125.6,112.3,8.9,Available,-6.1,9.4
+Bucks @ Jazz #1,Bucks @ Jazz,1,Ryan Rollins,PG,108.6,118.1,-1.3,Available,Keyonte George,PG,114.6,119.6,0.1,Available,-5.6,-1.2
+Bucks @ Jazz #2,Bucks @ Jazz,2,Tyler Herro,SG,117.2,119.0,1.3,Available,Darryn Peterson,SG,111.0,117.1,-1.3,Available,0.5,-3.8
+Bucks @ Jazz #3,Bucks @ Jazz,3,Brayden Burries,SG,115.4,118.5,-1.6,Available,Ace Bailey,SF,107.3,118.4,-2.2,Available,-0.1,-8.1
+Bucks @ Jazz #4,Bucks @ Jazz,4,Jaime Jaquez Jr.,SF,114.2,118.9,-0.7,Available,Jusuf Nurkić,C,113.8,117.4,-1.7,Available,-2.2,-1.1
+Bucks @ Jazz #5,Bucks @ Jazz,5,Kyle Kuzma,PF,111.1,119.2,-1.9,Available,Jaxson Hayes,C,132.4,114.6,0.5,Available,-8.2,17.7
+Clippers @ Timberwolves #1,Clippers @ Timberwolves,1,Darius Garland,PG,113.3,119.7,-1.0,Available,Ayo Dosunmu,SG,120.0,113.2,1.3,Available,-7.3,5.8
+Clippers @ Timberwolves #2,Clippers @ Timberwolves,2,Brandon Ingram,SF,110.0,117.5,-2.6,Available,Terrence Shannon Jr.,SG,119.8,114.6,-0.5,Available,-9.3,3.4
+Clippers @ Timberwolves #3,Clippers @ Timberwolves,3,Derrick Jones Jr.,SF,120.5,116.8,-0.4,Available,Jonathan Kuminga,SF,111.8,111.6,-0.8,Available,-1.7,-5.3
+Clippers @ Timberwolves #4,Clippers @ Timberwolves,4,Rui Hachimura,PF,114.7,118.0,-1.7,Available,Jaden McDaniels,PF,118.6,110.4,1.5,Questionable,-8.8,2.7
+Clippers @ Timberwolves #5,Clippers @ Timberwolves,5,Brook Lopez,C,116.1,116.0,0.1,Available,Rudy Gobert,C,121.3,108.4,0.3,Available,-9.4,3.5
+Magic @ Cavaliers #1,Magic @ Cavaliers,1,Jalen Suggs,PG,105.5,112.7,-0.6,Available,James Harden,PG,118.3,117.8,1.5,Available,-10.6,-2.9
+Magic @ Cavaliers #2,Magic @ Cavaliers,2,Anthony Black,PG,109.3,113.7,-0.6,Available,Donovan Mitchell,SG,117.7,116.5,3.0,Available,-8.1,-2.5
+Magic @ Cavaliers #3,Magic @ Cavaliers,3,Desmond Bane,SG,117.0,116.4,0.5,Available,Peyton Watson,SF,109.5,116.4,-1.7,Available,-0.5,-7.9
+Magic @ Cavaliers #4,Magic @ Cavaliers,4,Franz Wagner,SF,116.0,115.1,1.5,Available,Jaylon Tyson,SF,113.3,117.4,-1.7,Available,-0.5,-5.5
+Magic @ Cavaliers #5,Magic @ Cavaliers,5,Wendell Carter Jr.,C,123.0,113.5,-0.7,Available,Jarrett Allen,C,129.4,114.2,1.3,Questionable,3.3,9.0
+Lakers @ Thunder #1,Lakers @ Thunder,1,Luka Dončić,PG,119.2,112.9,7.2,Available,Shai Gilgeous-Alexander,PG,124.4,113.0,7.5,Available,-1.7,3.4
+Lakers @ Thunder #2,Lakers @ Thunder,2,Austin Reaves,SG,120.6,117.2,1.2,Available,Ajay Mitchell,SG,116.3,113.2,0.3,Available,-0.0,-0.4
+Lakers @ Thunder #3,Lakers @ Thunder,3,Matisse Thybulle,SF,114.9,111.3,1.6,Available,Jared McCain,SG,108.4,115.7,-2.8,Available,-3.2,-14.2
+Lakers @ Thunder #4,Lakers @ Thunder,4,Jake LaRavia,PF,117.5,115.2,-0.9,Available,Kenrich Williams,PF,120.8,112.9,0.1,Available,-3.4,2.1
+Lakers @ Thunder #5,Lakers @ Thunder,5,Walker Kessler,C,127.4,112.1,1.2,Available,Isaiah Hartenstein,C,119.9,108.3,1.5,Available,1.8,-1.9
+Suns @ Rockets #1,Suns @ Rockets,1,Devin Booker,SG,118.8,117.8,1.2,Available,Fred VanVleet,PG,122.0,114.2,1.2,Available,-0.9,5.9
+Suns @ Rockets #2,Suns @ Rockets,2,Jalen Green,SG,105.5,115.8,-2.2,Available,Kevin Durant,SF,123.1,114.7,3.0,Available,-13.7,5.1
+Suns @ Rockets #3,Suns @ Rockets,3,Dillon Brooks,SF,111.3,117.3,-2.4,Available,Amen Thompson,SF,125.4,114.3,1.9,Available,-8.2,8.9
+Suns @ Rockets #4,Suns @ Rockets,4,Miles Bridges,PF,120.9,114.7,1.2,Available,Jabari Smith Jr.,PF,124.9,114.3,0.5,Available,1.4,5.7
+Suns @ Rockets #5,Suns @ Rockets,5,Oso Ighodaro,C,118.5,114.0,-0.5,Available,Alperen Şengün,C,123.8,112.3,5.2,Available,-3.1,4.0

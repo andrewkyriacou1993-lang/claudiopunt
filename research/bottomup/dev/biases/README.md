@@ -15,7 +15,16 @@ Big lines = points 20.5+, threes 2.5+, PRA 35.5+. 2025-26:
 | Oct-Dec | -3.1% (n 3,565) | -1.5% (n 1,107) | +0.9% |
 | Jan-Apr | +4.2% (n 4,390) | +9.6% (n 1,692) | +2.5% |
 Model overs EV>=8%: +3.3% Oct-Dec, -1.8% Jan-Apr. The model already sees the late-season drop (late big lines: market 0.475, model 0.42, actual 0.42).
-One season only. 2026-27 so far (Nov) is too small to say. Confirm on 2024-25 Jan-Apr props before using it.
+**2024-25 check (pulled 6 Dec, closing props at tip-5min, model backtest 15 Nov - 13 Apr):**
+| model picks, main lines | 2024-25 Nov-Dec | 2024-25 Jan-Apr | 2025-26 Nov-Dec | 2025-26 Jan-Apr |
+|---|---|---|---|---|
+| overs EV>=8% | -1.7% (3,473) | -3.7% (8,061) | +3.2% (1,987) | -0.4% (2,601) |
+| unders EV>=8%, big lines | +1.9% (605) | +2.1% (1,141) | -1.2% (321) | +11.4% (504) |
+| unders EV>=8%, other | 0.0% (5,845) | +1.1% (15,669) | +3.2% (4,265) | +4.9% (6,228) |
+| threes 2.5+ unders, blanket | -4.5% (337) | **+7.4% (725)** | -0.6% (159) | **+15.4% (206)** |
+| threes 2.5+ unders, model EV>=4% | +3.6% (150) | **+12.3% (355)** | -5.6% (65) | **+24.1% (73)** |
+Held in both seasons: overs get worse from January (2-3.5pp drop) and lose money; threes 2.5+ unders from January.
+Did NOT hold: the big +9.6% on big-line unders was mostly 2025-26; 2024-25 only +2%.
 
 ## 3. Things that did NOT hold up
 Back-to-back unders (2025-26 +1.7% / -0.1% by half, 2026-27 -3.0%), away players, big underdogs, high/low totals,

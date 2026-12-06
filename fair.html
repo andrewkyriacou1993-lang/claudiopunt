@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fair odds | ClaudioPunts</title>
+<style>
+:root{--ink:#0B0F14;--chalk:#F4F1EA;--orange:#FF7A1A;--blue:#4DA3FF;--line:#263241;--muted:#9AA6B2;--ok:#3FB950;--bad:#F85149}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--chalk);font:15px/1.4 Inter,system-ui,sans-serif}
+header{padding:16px 16px 8px}h1{font-size:20px;margin:0 0 4px}.sub{color:var(--muted);font-size:13px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;padding:8px 16px;position:sticky;top:0;background:var(--ink);z-index:2;border-bottom:1px solid var(--line)}
+select,input{background:#121923;color:var(--chalk);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:14px}
+input[type=search]{flex:1;min-width:140px}
+main{padding:8px 16px 220px}
+.card{border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden}
+.head{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;cursor:pointer;gap:8px}
+.name{font-weight:600}.meta{color:var(--muted);font-size:12px}
+.chips{display:flex;gap:6px;flex-shrink:0}
+.chip{border:1px solid var(--line);border-radius:999px;padding:4px 8px;font-size:12px;white-space:nowrap;cursor:pointer;background:#121923}
+.chip b{color:var(--orange)}.chip.sel{border-color:var(--orange);background:#2a1a0e}
+.body{display:none;padding:0 12px 12px}.card.open .body{display:block}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0;align-items:center}.lab{width:44px;color:var(--muted);font-size:12px}
+.slip{position:fixed;left:0;right:0;bottom:0;background:#0f151d;border-top:2px solid var(--orange);padding:10px 16px;max-height:45vh;overflow:auto;z-index:3}
+.slip h2{font-size:15px;margin:0 0 6px;display:flex;justify-content:space-between}
+.leg{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-bottom:1px dashed var(--line)}
+.leg button{background:none;border:0;color:var(--muted);font-size:16px;cursor:pointer}
+.big{font-size:22px;font-weight:700;color:var(--orange)}.good{color:var(--ok)}.badc{color:var(--bad)}
+.note{color:var(--muted);font-size:12px;margin-top:6px}
+.empty{color:var(--muted);padding:20px 0}
+</style></head><body>
+<header><a href="./" style="color:var(--blue);text-decoration:none;font-size:13px">&larr; ClaudioPunts board</a><h1>Fair odds</h1>
+<div class="sub" id="asof"></div>
+<div class="sub">DD = any two of points, rebounds, assists, steals, blocks at 10+ (how bookies settle the double-double market). Open a player for which combination: 10+ points &amp; rebounds, points &amp; assists, rebounds &amp; assists - those are what a same-game multi of two 10+ legs pays on.</div>
+<div class="sub">The model's no-margin price for each outcome, for players who play (bookies void legs on players who sit). Tap any price to add it to the multi builder. Compare with the bookie: price ÷ fair odds − 1 = value. Information only, not advice.</div></header>
+<div class="bar"><select id="game"><option value="">All games</option></select><input type="search" id="q" placeholder="Search player"><select id="sort"><option value="dd">Sort: double-double</option><option value="pts">Sort: points</option><option value="min">Sort: minutes</option></select></div>
+<main id="list"></main>
+<div class="slip" id="slip" hidden>
+<h2><span>Multi builder</span><button id="clear" style="background:none;border:0;color:var(--muted);cursor:pointer">clear</button></h2>
+<div id="legs"></div>
+<div class="row" style="justify-content:space-between;margin-top:8px"><div>Fair odds<br><span class="big" id="fair">—</span></div>
+<div style="text-align:right">Bookie price<br><input id="book" inputmode="decimal" placeholder="e.g. 6.50" style="width:110px"></div></div>
+<div id="value" class="note"></div>
+<div class="note" id="how">Legs on the same player are adjusted by how often those stats land together (2025-26 results); legs in different games are independent.</div>
+</div>
+<script>
+const EMBED = `/*FAIRDATA*/`;
+const LIFT = {"pts|tpm":1.43,"pts|reb":1.09,"reb|ast":1.05,"pts|ast":1.04,"ast|tpm":1.00,"reb|tpm":0.99};
+const TEAMMATE_PTS = 0.97;
+const LADDERS = [["pts","Pts",[10,15,20,25,30,35]],["reb","Reb",[4,6,8,10,12,14]],["ast","Ast",[2,4,6,8,10,12]],["tpm","3PM",[1,2,3,4,5]],["pra","PRA",[20,25,30,35,40,45]],["stl","Stl",[1,2]],["blk","Blk",[1,2]]];
+let ROWS = [], legs = [];
+const odds = p => p > 0.0005 ? (1 / p).toFixed(p > 0.5 ? 2 : p > 0.1 ? 2 : 1) : "—";
+function parse(csv){ const L = csv.trim().split(/\r?\n/); const h = L[0].split(","); return L.slice(1).map(l => { const v = l.split(","); const o = {}; h.forEach((k,i)=>o[k] = isNaN(+v[i]) || v[i]==="" ? v[i] : +v[i]); return o; }); }
+async function load(){
+  let csv = EMBED.includes("FAIRDATA") ? "" : EMBED;
+  if (!csv) { try { const r = await fetch("data/fairodds.csv", {cache:"no-store"}); if (r.ok) csv = await r.text(); } catch(e){} }
+  if (!csv) { document.getElementById("list").innerHTML = '<div class="empty">No fair odds yet today. They appear after the morning run prices the slate.</div>'; return; }
+  ROWS = parse(csv);
+  document.getElementById("asof").textContent = ROWS.length ? `Slate ${ROWS[0].date} · ${ROWS.length} players` : "";
+  const games = [...new Set(ROWS.map(r=>r.game))]; const sel = document.getElementById("game");
+  games.forEach(g => sel.add(new Option(g.replace("@"," @ "), g)));
+  draw();
+}
+function chip(r, key, label){
+  const p = r[key]; if (p === undefined || p === "" || p < 0.002) return null;
+  const id = `${r.team}|${r.player}|${key}`; const c = document.createElement("span");
+  c.className = "chip" + (legs.find(l=>l.id===id) ? " sel" : ""); c.innerHTML = `${label} <b>${odds(p)}</b>`;
+  c.onclick = (e) => { e.stopPropagation(); toggle({id, game:r.game, team:r.team, player:r.player, key, label, p}); };
+  return c;
+}
+function draw(){
+  const g = document.getElementById("game").value, q = document.getElementById("q").value.toLowerCase(), s = document.getElementById("sort").value;
+  let R = ROWS.filter(r => (!g || r.game === g) && (!q || r.player.toLowerCase().includes(q)));
+  R.sort((a,b) => s==="dd" ? b.p_dd-a.p_dd : s==="pts" ? b.mean_pts-a.mean_pts : (b.exp_min||0)-(a.exp_min||0));
+  const list = document.getElementById("list"); list.replaceChildren();
+  if (!R.length) { list.innerHTML = '<div class="empty">No players match.</div>'; return; }
+  for (const r of R.slice(0, 150)) {
+    const card = document.createElement("div"); card.className = "card";
+    const head = document.createElement("div"); head.className = "head";
+    const left = document.createElement("div");
+    const nm = document.createElement("div"); nm.className = "name"; nm.textContent = r.player;
+    const mt = document.createElement("div"); mt.className = "meta"; mt.textContent = `${r.team} · ${r.game.replace("@"," @ ")} · ${r.exp_min||"?"} min · ${(+r.mean_pts).toFixed(1)} / ${(+r.mean_reb).toFixed(1)} / ${(+r.mean_ast).toFixed(1)}`;
+    left.append(nm, mt);
+    const chips = document.createElement("div"); chips.className = "chips";
+    [chip(r,"p_dd","DD"), chip(r,"p_td","TD")].forEach(c => c && chips.append(c));
+    const combo = document.createElement("div"); combo.className = "row";
+    const cl = document.createElement("span"); cl.className = "lab"; cl.textContent = "Which"; combo.append(cl);
+    let nc = 0; for (const [k, lab] of [["p_pr","10+ pts & reb"],["p_pa","10+ pts & ast"],["p_ra","10+ reb & ast"]]) { const c = chip(r, k, lab); if (c) { combo.append(c); nc++; } }
+    head.append(left, chips); head.onclick = () => card.classList.toggle("open");
+    const body = document.createElement("div"); body.className = "body";
+    if (nc) body.append(combo);
+    for (const [st, lab, rungs] of LADDERS) {
+      const row = document.createElement("div"); row.className = "row";
+      const l = document.createElement("span"); l.className = "lab"; l.textContent = lab; row.append(l);
+      let n = 0; for (const k of rungs) { const c = chip(r, st + k, `${k}+`); if (c) { row.append(c); n++; } }
+      if (n) body.append(row);
+    }
+    card.append(head, body); list.append(card);
+  }
+}
+function toggle(leg){ const i = legs.findIndex(l=>l.id===leg.id); if (i>=0) legs.splice(i,1); else legs.push(leg); draw(); slip(); }
+function statOf(key){ if (key.startsWith("p_")) return key; return key.replace(/\d+$/,""); }
+function combined(){
+  let p = legs.reduce((a,l)=>a*l.p, 1), notes = [];
+  for (let i=0;i<legs.length;i++) for (let j=i+1;j<legs.length;j++) {
+    const a = legs[i], b = legs[j];
+    if (a.game !== b.game) continue;
+    if (a.team === b.team && a.player === b.player) {
+      const s1 = statOf(a.key), s2 = statOf(b.key);
+      if (s1.startsWith("p_") || s2.startsWith("p_")) { notes.push(`${a.player}: ${a.label} + ${b.label} overlap - the builder can't price that pair, use one or the other`); continue; }
+      if (s1 === s2) { notes.push(`${a.player}: two rungs of the same stat - only the higher one matters`); p = p / Math.max(a.p, b.p); continue; }
+      const f = LIFT[`${s1}|${s2}`] ?? LIFT[`${s2}|${s1}`];
+      if (f) p *= f; else notes.push(`${a.player} ${a.label} + ${b.label}: no measured link, treated as independent`);
+    } else if (a.team === b.team && statOf(a.key)==="pts" && statOf(b.key)==="pts") p *= TEAMMATE_PTS;
+  }
+  return [Math.min(p, 0.999), notes];
+}
+function slip(){
+  const box = document.getElementById("slip"); box.hidden = !legs.length; if (!legs.length) return;
+  const L = document.getElementById("legs"); L.replaceChildren();
+  for (const l of legs) { const d = document.createElement("div"); d.className = "leg";
+    const t = document.createElement("span"); t.textContent = `${l.player} ${l.label}${statOf(l.key).startsWith("p_") ? "" : " " + statOf(l.key).replace("tpm","3PM").toUpperCase()} · fair ${odds(l.p)}`;
+    const x = document.createElement("button"); x.textContent = "×"; x.onclick = () => toggle(l); d.append(t, x); L.append(d); }
+  const [p, notes] = combined(); document.getElementById("fair").textContent = odds(p);
+  const bk = parseFloat(document.getElementById("book").value); const v = document.getElementById("value");
+  let txt = notes.join(" · ");
+  if (bk > 1) { const val = bk * p - 1; txt = `<span class="${val>0?'good':'badc'}">Value at ${bk.toFixed(2)}: ${(val*100>0?'+':'')}${(val*100).toFixed(1)}%</span>` + (txt ? " · " + txt : ""); }
+  v.innerHTML = txt;
+}
+document.getElementById("game").onchange = draw; document.getElementById("q").oninput = draw; document.getElementById("sort").onchange = draw;
+document.getElementById("book").oninput = slip; document.getElementById("clear").onclick = () => { legs = []; draw(); slip(); };
+load();
+</script></body></html>

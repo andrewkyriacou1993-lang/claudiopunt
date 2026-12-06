@@ -433,7 +433,8 @@ window.dash = (() => {
   .cp-pick { font-size: 1.2rem; } .cp-stat-v { font-size: 1.8rem; } .mb-tile-v { font-size: 1.45rem; }
   .pp-h { font-size: 1.05rem; } .cp-leg .p, .cp-game .n { font-size: 1rem; } .cp-bs-head h2 { font-size: 1.05rem; }
   .cp-tab[aria-selected="true"], .nf-tab[aria-selected="true"] { color: var(--cp-accent); }
-  .cp-tab, .nf-tab, .cp-dsw button { text-transform: uppercase; letter-spacing: .04em; font-family: var(--cp-head); font-weight: 600; font-size: .8rem; }
+  .cp-tablink { font: inherit; font-weight: 600; font-size: .95rem; color: #A6A6B2; padding: 12px 14px; min-height: 44px; text-decoration: none; display: inline-flex; align-items: center; } .cp-tablink:hover { color: #fff; }
+  .cp-tab, .nf-tab, .cp-tablink, .cp-dsw button { text-transform: uppercase; letter-spacing: .04em; font-family: var(--cp-head); font-weight: 600; font-size: .8rem; }
   .cp-bs-bar { text-transform: none; }
   .pill.best { color: var(--cp-accent); border-color: var(--cp-accent); font-weight: 700; } .pill.val { color: #FF8A3D; }
 </style>
@@ -448,6 +449,7 @@ window.dash = (() => {
       <button type="button" class="cp-tab" role="tab" data-tab="games" aria-selected="false">Games</button>
       <button type="button" class="cp-tab" role="tab" data-tab="ledger" aria-selected="false">Ledger</button>
       <button type="button" class="cp-tab" role="tab" data-tab="method" aria-selected="false">How it works</button>
+      <a class="cp-tablink" href="fair.html">Fair odds</a>
     </div>
     <div class="nf-tabs" id="nf-tabs" role="tablist" aria-label="NFL sections" hidden>
       <button type="button" class="nf-tab" role="tab" data-ntab="today" aria-selected="true">Today</button>

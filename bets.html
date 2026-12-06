@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bottom-up bets | ClaudioPunts</title>
+<style>
+:root{--ink:#0B0F14;--chalk:#F4F1EA;--orange:#FF7A1A;--blue:#4DA3FF;--line:#263241;--muted:#9AA6B2;--ok:#3FB950;--bad:#F85149}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--chalk);font:15px/1.4 Inter,system-ui,sans-serif}
+header{padding:16px 16px 8px}h1{font-size:20px;margin:0 0 4px}h2{font-size:16px;margin:18px 0 6px}.sub{color:var(--muted);font-size:13px;margin-top:4px}
+main{padding:0 16px 60px;max-width:900px}
+.tiles{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:120px;flex:1}
+.tile .k{color:var(--muted);font-size:12px}.tile .v{font-size:20px;font-weight:700}
+.bet{border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:10px 12px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.pick{font-weight:600}.meta{color:var(--muted);font-size:12px}
+.right{text-align:right;flex-shrink:0}.odds{font-size:18px;font-weight:700;color:var(--orange)}
+.tier{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;margin-right:6px}
+.tA{background:#2a1a0e;color:var(--orange);border:1px solid var(--orange)}.tB{background:#0e1a2a;color:var(--blue);border:1px solid var(--blue)}
+.res{font-size:12px;font-weight:700}.win{color:var(--ok)}.loss{color:var(--bad)}.pend{color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}th{color:var(--muted);font-weight:500}
+.empty{color:var(--muted);padding:12px 0}
+</style></head><body>
+<header><a href="./" style="color:var(--blue);text-decoration:none;font-size:13px">&larr; ClaudioPunts board</a><h1>Bottom-up bets</h1>
+<div class="sub" id="asof"></div>
+<div class="sub">The bottom-up props model's staked bets, from the 7 Dec 2026 slate. Tier A = 1u: core pick (odds 2.50 or shorter, 3+ books on the line, price beats the sharp no-margin price) with nothing against it and tracking, matchup or a strong-opponent under agreeing. Tier B = 0.5u: core pick with nothing against it. One bet per player / stat / side, 10u per slate. Prices are the first price seen at an Australian bookie. Information only, not advice.</div></header>
+<main>
+<div class="tiles" id="tiles"></div>
+<table id="bytier"></table>
+<h2>Upcoming</h2><div id="open"></div>
+<h2>Settled</h2><div id="done"></div>
+</main>
+<script>
+function parseCSV(t){const rows=[];let r=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];
+ if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+ else if(c=='"')q=true;else if(c==','){r.push(f);f=""}else if(c=='\n'){r.push(f);rows.push(r);r=[];f=""}else if(c!='\r')f+=c}
+ if(f!==""||r.length){r.push(f);rows.push(r)}const h=rows.shift()||[];return rows.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,j)=>[k,x[j]??""])))}
+const num=x=>{const v=parseFloat(x);return isNaN(v)?0:v};
+const u=x=>(x>=0?"+":"")+x.toFixed(2)+"u";
+const pl=b=>{const s=num(b.stake_u),o=num(b.odds);return b.result=="win"?s*(o-1):b.result=="loss"?-s:0};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function card(b){const t=b.tier=="A"?"tA":"tB";const r=b.result;
+ const res=r=="win"?`<span class="res win">WON ${u(pl(b))}</span>`:r=="loss"?`<span class="res loss">LOST ${u(pl(b))}</span>`:r=="void"||r=="push"?`<span class="res pend">${r.toUpperCase()}</span>`:`<span class="res pend">pending</span>`;
+ const act=b.actual!==""&&r!="pending"?` · actual ${esc(b.actual)}`:"";
+ return `<div class="bet"><div><div class="pick"><span class="tier ${t}">TIER ${esc(b.tier)}</span>${esc(b.player)} ${esc(b.market)} ${esc(b.side)} ${esc(b.line)}</div>
+ <div class="meta">${esc(b.game)} · ${esc(b.date)} · posted ${esc(b.posted.slice(11))} (${esc(b.trigger)}) · model edge ${num(b.ev_pct).toFixed(1)}%${act}</div></div>
+ <div class="right"><div class="odds">${num(b.odds).toFixed(2)}</div><div class="meta">${esc(b.book)} · ${num(b.stake_u)}u</div>${res}</div></div>`}
+function summ(L){const s=L.filter(b=>b.result=="win"||b.result=="loss");const st=s.reduce((a,b)=>a+num(b.stake_u),0),p=s.reduce((a,b)=>a+pl(b),0);
+ return {n:L.length,settled:s.length,w:s.filter(b=>b.result=="win").length,l:s.filter(b=>b.result=="loss").length,st,p,roi:st?p/st*100:null}}
+fetch("data/bottomup_bets.csv?t="+Date.now()).then(r=>r.ok?r.text():"").then(t=>{
+ const B=t?parseCSV(t):[];
+ const open=B.filter(b=>!["win","loss","void","push"].includes(b.result)).sort((a,b)=>(a.date+a.tier+a.game).localeCompare(b.date+b.tier+b.game));
+ const done=B.filter(b=>["win","loss","void","push"].includes(b.result)).sort((a,b)=>(b.date+b.posted).localeCompare(a.date+a.posted));
+ const last=B.map(b=>b.posted).sort().pop();
+ document.getElementById("asof").textContent=last?`Last bet logged ${last} AEDT`:"No staked bets logged yet - the first come with the 7 Dec slate.";
+ const S=summ(B);
+ document.getElementById("tiles").innerHTML=[["Bets",S.n],["Record",S.settled?`${S.w}W-${S.l}L`:"-"],["Staked (settled)",S.st.toFixed(1)+"u"],["Profit",S.settled?u(S.p):"-"],["Return",S.roi==null?"-":S.roi.toFixed(1)+"%"]]
+  .map(([k,v])=>`<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+ const rows=["A","B"].map(k=>{const x=summ(B.filter(b=>b.tier==k));return `<tr><td>Tier ${k}</td><td>${x.n}</td><td>${x.settled?x.w+"W-"+x.l+"L":"-"}</td><td>${x.st.toFixed(1)}u</td><td>${x.settled?u(x.p):"-"}</td><td>${x.roi==null?"-":x.roi.toFixed(1)+"%"}</td></tr>`});
+ document.getElementById("bytier").innerHTML=`<tr><th>Tier</th><th>Bets</th><th>Record</th><th>Staked</th><th>Profit</th><th>Return</th></tr>`+rows.join("");
+ document.getElementById("open").innerHTML=open.length?open.map(card).join(""):`<div class="empty">No open bets right now.</div>`;
+ document.getElementById("done").innerHTML=done.length?done.map(card).join(""):`<div class="empty">Nothing settled yet.</div>`;
+}).catch(e=>{document.getElementById("asof").textContent="Could not load the bets file: "+e});
+</script>
+</body></html>

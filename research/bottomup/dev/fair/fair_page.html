@@ -27,6 +27,7 @@ main{padding:8px 16px 220px}
 </style></head><body>
 <header><h1>Fair odds</h1>
 <div class="sub" id="asof"></div>
+<div class="sub">DD = any two of points, rebounds, assists, steals, blocks at 10+ (how bookies settle the double-double market). Open a player for which combination: 10+ points &amp; rebounds, points &amp; assists, rebounds &amp; assists - those are what a same-game multi of two 10+ legs pays on.</div>
 <div class="sub">The model's no-margin price for each outcome, for players who play (bookies void legs on players who sit). Tap any price to add it to the multi builder. Compare with the bookie: price ÷ fair odds − 1 = value. Information only, not advice.</div></header>
 <div class="bar"><select id="game"><option value="">All games</option></select><input type="search" id="q" placeholder="Search player"><select id="sort"><option value="dd">Sort: double-double</option><option value="pts">Sort: points</option><option value="min">Sort: minutes</option></select></div>
 <main id="list"></main>
@@ -78,8 +79,12 @@ function draw(){
     left.append(nm, mt);
     const chips = document.createElement("div"); chips.className = "chips";
     [chip(r,"p_dd","DD"), chip(r,"p_td","TD")].forEach(c => c && chips.append(c));
+    const combo = document.createElement("div"); combo.className = "row";
+    const cl = document.createElement("span"); cl.className = "lab"; cl.textContent = "Which"; combo.append(cl);
+    let nc = 0; for (const [k, lab] of [["p_pr","10+ pts & reb"],["p_pa","10+ pts & ast"],["p_ra","10+ reb & ast"]]) { const c = chip(r, k, lab); if (c) { combo.append(c); nc++; } }
     head.append(left, chips); head.onclick = () => card.classList.toggle("open");
     const body = document.createElement("div"); body.className = "body";
+    if (nc) body.append(combo);
     for (const [st, lab, rungs] of LADDERS) {
       const row = document.createElement("div"); row.className = "row";
       const l = document.createElement("span"); l.className = "lab"; l.textContent = lab; row.append(l);
@@ -90,7 +95,7 @@ function draw(){
   }
 }
 function toggle(leg){ const i = legs.findIndex(l=>l.id===leg.id); if (i>=0) legs.splice(i,1); else legs.push(leg); draw(); slip(); }
-function statOf(key){ if (key==="p_dd"||key==="p_td") return key; return key.replace(/\d+$/,""); }
+function statOf(key){ if (key.startsWith("p_")) return key; return key.replace(/\d+$/,""); }
 function combined(){
   let p = legs.reduce((a,l)=>a*l.p, 1), notes = [];
   for (let i=0;i<legs.length;i++) for (let j=i+1;j<legs.length;j++) {
@@ -98,6 +103,7 @@ function combined(){
     if (a.game !== b.game) continue;
     if (a.team === b.team && a.player === b.player) {
       const s1 = statOf(a.key), s2 = statOf(b.key);
+      if (s1.startsWith("p_") || s2.startsWith("p_")) { notes.push(`${a.player}: ${a.label} + ${b.label} overlap - the builder can't price that pair, use one or the other`); continue; }
       if (s1 === s2) { notes.push(`${a.player}: two rungs of the same stat - only the higher one matters`); p = p / Math.max(a.p, b.p); continue; }
       const f = LIFT[`${s1}|${s2}`] ?? LIFT[`${s2}|${s1}`];
       if (f) p *= f; else notes.push(`${a.player} ${a.label} + ${b.label}: no measured link, treated as independent`);

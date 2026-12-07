@@ -13,14 +13,14 @@ main{padding:0 16px 60px;max-width:900px}
 .pick{font-weight:600}.meta{color:var(--muted);font-size:12px}
 .right{text-align:right;flex-shrink:0}.odds{font-size:18px;font-weight:700;color:var(--orange)}
 .tier{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;margin-right:6px}
-.tA{background:#2a1a0e;color:var(--orange);border:1px solid var(--orange)}.tB{background:#0e1a2a;color:var(--blue);border:1px solid var(--blue)}
+.tA{background:#2a1a0e;color:var(--orange);border:1px solid var(--orange)}.tS{background:#0e2a17;color:var(--ok);border:1px solid var(--ok)}.tB{background:#0e1a2a;color:var(--blue);border:1px solid var(--blue)}
 .res{font-size:12px;font-weight:700}.win{color:var(--ok)}.loss{color:var(--bad)}.pend{color:var(--muted)}
 table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}th{color:var(--muted);font-weight:500}
 .empty{color:var(--muted);padding:12px 0}
 </style></head><body>
 <header><a href="./" style="color:var(--blue);text-decoration:none;font-size:13px">&larr; ClaudioPunts board</a><h1>Bottom-up bets</h1>
 <div class="sub" id="asof"></div>
-<div class="sub">The bottom-up props model's staked bets, from the 7 Dec 2026 slate. Tier A = 2u: core pick (odds 2.50 or shorter, 3+ books on the line, price beats the sharp no-margin price) with nothing against it and tracking, matchup or a strong-opponent under agreeing. Tier B = 1u: core pick with nothing against it (1u / 0.5u on the 7 Dec morning runs). Role-player overs at half stake. One bet per player / stat / side, 20u per slate. Prices are the first price seen at an Australian bookie. Information only, not advice.</div></header>
+<div class="sub">The bottom-up props model's staked bets, from the 7 Dec 2026 slate. Tier A = 2u: core pick (odds 2.50 or shorter, 3+ books on the line, price beats the sharp no-margin price) with nothing against it and tracking, matchup or a strong-opponent under agreeing. Tier B = 1u: core pick with nothing against it (1u / 0.5u on the 7 Dec morning runs). Role-player overs at half stake. One bet per player / stat / side, 20u per slate. TAB SGM = a same-game multi at TAB (two 10+ legs, 8+ reb &amp; 8+ ast, or a 10/10/10 triple-double) where our fair price beats TAB&#39;s by 20%+ on a player projected 28+ minutes: 0.5u (triple-double 0.25u), 3u per slate. TAB&#39;s single Double-Double / Triple-Double markets are not bet. Prices are the first price seen at an Australian bookie. Information only, not advice.</div></header>
 <main>
 <div class="tiles" id="tiles"></div>
 <table id="bytier"></table>
@@ -36,11 +36,11 @@ const num=x=>{const v=parseFloat(x);return isNaN(v)?0:v};
 const u=x=>(x>=0?"+":"")+x.toFixed(2)+"u";
 const pl=b=>{const s=num(b.stake_u),o=num(b.odds);return b.result=="win"?s*(o-1):b.result=="loss"?-s:0};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function card(b){const t=b.tier=="A"?"tA":"tB";const r=b.result;
+function card(b){const t=b.tier=="A"?"tA":b.tier=="SGM"?"tS":"tB";const r=b.result;
  const res=r=="win"?`<span class="res win">WON ${u(pl(b))}</span>`:r=="loss"?`<span class="res loss">LOST ${u(pl(b))}</span>`:r=="void"||r=="push"?`<span class="res pend">${r.toUpperCase()}</span>`:`<span class="res pend">pending</span>`;
  const act=b.actual!==""&&r!="pending"?` · actual ${esc(b.actual)}`:"";
- return `<div class="bet"><div><div class="pick"><span class="tier ${t}">TIER ${esc(b.tier)}</span>${esc(b.player)} ${esc(b.market)} ${esc(b.side)} ${esc(b.line)}</div>
- <div class="meta">${esc(b.game)} · ${esc(b.date)} · posted ${esc(b.posted.slice(11))} (${esc(b.trigger)}) · model edge ${num(b.ev_pct).toFixed(1)}%${act}</div></div>
+ return `<div class="bet"><div><div class="pick"><span class="tier ${t}">${b.tier=="SGM"?"TAB SGM":"TIER "+esc(b.tier)}</span>${esc(b.player)} ${esc(b.market)} ${esc(b.side)} ${esc(b.line)}</div>
+ <div class="meta">${esc(b.game)} · ${esc(b.date)} · posted ${esc(b.posted.slice(11))} (${esc(b.trigger)}) · model edge ${num(b.ev_pct).toFixed(1)}%${b.tier=="SGM"&&b.flags?" · "+esc(b.flags):""}${act}</div></div>
  <div class="right"><div class="odds">${num(b.odds).toFixed(2)}</div><div class="meta">${esc(b.book)} · ${num(b.stake_u)}u</div>${res}</div></div>`}
 function summ(L){const s=L.filter(b=>b.result=="win"||b.result=="loss");const st=s.reduce((a,b)=>a+num(b.stake_u),0),p=s.reduce((a,b)=>a+pl(b),0);
  return {n:L.length,settled:s.length,w:s.filter(b=>b.result=="win").length,l:s.filter(b=>b.result=="loss").length,st,p,roi:st?p/st*100:null}}
@@ -53,7 +53,7 @@ fetch("data/bottomup_bets.csv?t="+Date.now()).then(r=>r.ok?r.text():"").then(t=>
  const S=summ(B);
  document.getElementById("tiles").innerHTML=[["Bets",S.n],["Record",S.settled?`${S.w}W-${S.l}L`:"-"],["Staked (settled)",S.st.toFixed(1)+"u"],["Profit",S.settled?u(S.p):"-"],["Return",S.roi==null?"-":S.roi.toFixed(1)+"%"]]
   .map(([k,v])=>`<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
- const rows=["A","B"].map(k=>{const x=summ(B.filter(b=>b.tier==k));return `<tr><td>Tier ${k}</td><td>${x.n}</td><td>${x.settled?x.w+"W-"+x.l+"L":"-"}</td><td>${x.st.toFixed(1)}u</td><td>${x.settled?u(x.p):"-"}</td><td>${x.roi==null?"-":x.roi.toFixed(1)+"%"}</td></tr>`});
+ const rows=["A","B","SGM"].map(k=>{const x=summ(B.filter(b=>b.tier==k));return `<tr><td>${k=="SGM"?"TAB SGM":"Tier "+k}</td><td>${x.n}</td><td>${x.settled?x.w+"W-"+x.l+"L":"-"}</td><td>${x.st.toFixed(1)}u</td><td>${x.settled?u(x.p):"-"}</td><td>${x.roi==null?"-":x.roi.toFixed(1)+"%"}</td></tr>`});
  document.getElementById("bytier").innerHTML=`<tr><th>Tier</th><th>Bets</th><th>Record</th><th>Staked</th><th>Profit</th><th>Return</th></tr>`+rows.join("");
  document.getElementById("open").innerHTML=open.length?open.map(card).join(""):`<div class="empty">No open bets right now.</div>`;
  document.getElementById("done").innerHTML=done.length?done.map(card).join(""):`<div class="empty">Nothing settled yet.</div>`;

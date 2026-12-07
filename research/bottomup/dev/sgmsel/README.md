@@ -19,3 +19,16 @@ No historical SGM prices exist, so this tests which FAIR PRICE to trust; the pri
    agreement is the filter.
 4. Forward test: every quote logs model_ev and anch_ev; `python3 tabsgm.py report` splits by both, pair, minutes, spread.
    Review after ~3 weeks (~600 quotes). Next to add if needed: DK / FanDuel DD prices (lower margin) as the anchor instead of TAB's.
+
+## Bench bigs (7 Dec 2026 12:14, Andrew: "look at players like Mara double double for OKC, I think there is value at big men off the bench")
+- For bigs (model rebounds per minute >= 0.28), 98.2% of double-doubles are 10+ pts & 10+ reb, so TAB's pts&reb SGM is nearly the
+  same bet as TAB's own Double-Double. TAB's 7 Dec quotes: bench bigs' SGM paid 2.0-2.7x their DD price (Mara 9.0 vs 3.30, Hayes
+  10.0 vs 4.50, Bitadze 12.0 vs 5.50, Nurkic 5.0 vs 2.50); starters ~1.0-1.5x (Sabonis 1.52 vs 1.52, Kessler 1.75 vs 1.72).
+- Three seasons of DD closes (best AU price), pts&reb hit rate by projected minutes and the ROI if the SGM paid 1.3 / 1.5 / 2.0x
+  the DD price (per season 2024-25 / 2026-27):
+  12-18 min: hit 3.9% vs DD implied 11.4%: -65% / -59% / -45% (loses)
+  18-22 min: hit 12.4% vs 16.2%: +16% / +34% (+44/+17) / +78%
+  22-26 min: hit 24.8% vs 25.6%: +24% / +43% (+24/+69) / +91%
+  The DD singles themselves lose (bench bigs -27% at DD 2.50+): the edge is only in TAB's SGM paying more than its DD.
+- Rule in tabsgm.py ("bench big"): pts&reb pair, rebounds per minute >= 0.28, 18-26 projected min, TAB SGM >= 1.5x TAB DD, SGM <= 26:
+  1u. Model-free. SGM slate cap raised to 5u. On 7 Dec it picks Mara, Nurkic and Bitadze (Hayes 0.26 reb/min, Lopez 0.20 miss).

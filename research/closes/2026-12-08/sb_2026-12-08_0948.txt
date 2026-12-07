@@ -1,0 +1,639 @@
+###GAMES
+date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
+2026-12-08,11:40,Charlotte Hornets,Toronto Raptors,2.88,1.44,-6.5,1.94,1.86,207.5,1.95,1.86
+2026-12-08,12:10,Golden State Warriors,New Orleans Pelicans,1.68,2.24,3.5,1.85,1.96,235.5,1.95,1.86
+2026-12-08,12:10,Brooklyn Nets,Chicago Bulls,2.28,1.66,-2.5,1.88,1.92,228.5,1.91,1.89
+2026-12-08,11:10,Miami Heat,Indiana Pacers,2.35,1.62,-3.5,1.85,1.96,234.5,1.95,1.86
+###PROPS
+game|player|stat|line|over|under
+CHO@TOR|Scottie Barnes|Points|25.5|1.96|1.80
+CHO@TOR|Scottie Barnes|PRA|37.5|1.86|1.90
+CHO@TOR|Scottie Barnes|Assists|5.5|1.96|1.80
+CHO@TOR|Scottie Barnes|Rebounds|6.5|1.96|1.80
+CHO@TOR|Brandon Miller|Assists|2.5|1.72|2.08
+CHO@TOR|Brandon Miller|PRA|26.5|1.80|1.96
+CHO@TOR|Brandon Miller|Threes|2.5|1.78|2.00
+CHO@TOR|Brandon Miller|Points|19.5|1.83|1.93
+CHO@TOR|Brandon Miller|Rebounds|4.5|2.15|1.64
+CHO@TOR|Immanuel Quickley|Rebounds|3.5|1.84|1.92
+CHO@TOR|Immanuel Quickley|Assists|6.5|1.80|1.96
+CHO@TOR|Immanuel Quickley|PRA|28.5|1.93|1.83
+CHO@TOR|Immanuel Quickley|Points|17.5|1.86|1.90
+CHO@TOR|Immanuel Quickley|Threes|2.5|1.68|2.10
+CHO@TOR|Coby White|Threes|2.5|2.08|1.72
+CHO@TOR|Coby White|Assists|3.5|1.74|2.05
+CHO@TOR|Coby White|PRA|25.5|1.92|1.84
+CHO@TOR|Coby White|Points|18.5|1.96|1.80
+CHO@TOR|Coby White|Rebounds|3.5|2.40|1.52
+CHO@TOR|Grayson Allen|Rebounds|2.5|1.64|2.15
+CHO@TOR|Grayson Allen|Points|12.5|1.96|1.80
+CHO@TOR|Grayson Allen|PRA|18.5|1.96|1.80
+CHO@TOR|Grayson Allen|Threes|2.5|2.10|1.68
+CHO@TOR|Grayson Allen|Assists|2.5|1.68|2.10
+CHO@TOR|Ja'Kobe Walter|Points|11.5|1.87|1.89
+CHO@TOR|Ja'Kobe Walter|PRA|17.5|1.89|1.87
+CHO@TOR|Ja'Kobe Walter|Rebounds|3.5|1.88|1.88
+CHO@TOR|Ja'Kobe Walter|Threes|2.5|2.30|1.56
+CHO@TOR|Jakob Poeltl|Rebounds|7.5|2.02|1.76
+CHO@TOR|Jakob Poeltl|Assists|1.5|1.64|2.15
+CHO@TOR|Jakob Poeltl|Points|9.5|1.88|1.87
+CHO@TOR|Jakob Poeltl|PRA|19.5|1.91|1.85
+CHO@TOR|Naz Reid|Points|15.5|1.80|1.96
+CHO@TOR|Moussa Diabaté|Rebounds|9.5|1.80|1.96
+CHO@TOR|Naz Reid|Rebounds|7.5|2.05|1.74
+CHO@TOR|Naz Reid|Assists|2.5|2.10|1.68
+CHO@TOR|Naz Reid|Threes|2.5|2.45|1.50
+CHO@TOR|Moussa Diabaté|Points|8.5|1.91|1.85
+CHO@TOR|Naz Reid|PRA|25.5|1.80|1.96
+CHO@TOR|Collin Murray-Boyles|Points|10.5|2.05|1.76
+CHO@TOR|Collin Murray-Boyles|Rebounds|5.5|2.08|1.72
+CHO@TOR|Ja'Kobe Walter|Steals|1.5|2.20|1.60
+CHO@TOR|Scottie Barnes|Steals|1.5|2.10|1.64
+CHO@TOR|Scottie Barnes|Blocks|1.5|2.75|1.40
+CHO@TOR|Moussa Diabaté|PRA|20.5|1.90|1.86
+CHO@TOR|Grant Williams|Points|7.5|1.96|1.80
+CHO@TOR|Grant Williams|Rebounds|3.5|2.08|1.72
+CHO@TOR|Grant Williams|Threes|1.5|2.15|1.64
+CHO@TOR|Allen Graves|Points|9.5|2.00|1.78
+CHO@TOR|Allen Graves|Rebounds|5.5|2.15|1.64
+CHO@TOR|Allen Graves|Threes|1.5|2.15|1.64
+CHO@TOR|Collin Murray-Boyles|Assists|1.5|2.08|1.72
+CHO@TOR|Collin Murray-Boyles|PRA|16.5|1.80|1.96
+GSW@NOP|Stephen Curry|Threes|3.5|1.88|1.88
+GSW@NOP|Stephen Curry|Rebounds|2.5|1.64|2.15
+GSW@NOP|Stephen Curry|Assists|3.5|1.68|2.10
+GSW@NOP|Stephen Curry|PRA|29.5|1.96|1.80
+GSW@NOP|Stephen Curry|Points|22.5|1.96|1.80
+GSW@NOP|Brandin Podziemski|Assists|3.5|1.88|1.88
+GSW@NOP|Brandin Podziemski|PRA|23.5|1.80|1.96
+GSW@NOP|Brandin Podziemski|Rebounds|4.5|1.68|2.10
+GSW@NOP|Brandin Podziemski|Points|14.5|1.78|2.00
+GSW@NOP|Brandin Podziemski|Threes|2.5|2.08|1.72
+GSW@NOP|Yaxel Lendeborg|Rebounds|7.5|2.15|1.64
+GSW@NOP|Yaxel Lendeborg|Assists|3.5|1.88|1.88
+GSW@NOP|Yaxel Lendeborg|Threes|1.5|1.80|1.96
+GSW@NOP|Yaxel Lendeborg|PRA|30.5|1.88|1.88
+GSW@NOP|Yaxel Lendeborg|Points|19.5|1.92|1.84
+GSW@NOP|Charles Bassey|Points|10.5|1.96|1.80
+GSW@NOP|Charles Bassey|Rebounds|8.5|2.15|1.64
+GSW@NOP|Draymond Green|Assists|5.5|1.72|2.08
+GSW@NOP|Draymond Green|Rebounds|4.5|1.78|2.00
+GSW@NOP|Draymond Green|Points|4.5|1.78|2.00
+GSW@NOP|Draymond Green|PRA|15.5|1.80|1.96
+GSW@NOP|Draymond Green|Threes|0.5|1.68|2.10
+GSW@NOP|De'Anthony Melton|Points|8.5|1.84|1.92
+GSW@NOP|De'Anthony Melton|Threes|1.5|1.78|2.00
+GSW@NOP|De'Anthony Melton|Rebounds|3.5|2.02|1.76
+GSW@NOP|De'Anthony Melton|Assists|2.5|1.60|2.20
+GSW@NOP|De'Anthony Melton|PRA|15.5|1.87|1.89
+GSW@NOP|Zion Williamson|PRA|30.5|1.92|1.84
+GSW@NOP|Zion Williamson|Rebounds|5.5|1.76|2.02
+GSW@NOP|Zion Williamson|Points|20.5|1.80|1.96
+GSW@NOP|Zion Williamson|Assists|3.5|2.15|1.64
+GSW@NOP|Jeremiah Fears|Points|16.5|1.93|1.83
+GSW@NOP|Jeremiah Fears|Rebounds|4.5|2.05|1.74
+GSW@NOP|Jeremiah Fears|PRA|27.5|1.96|1.80
+GSW@NOP|Jeremiah Fears|Assists|5.5|1.68|2.10
+GSW@NOP|Jeremiah Fears|Threes|1.5|2.15|1.64
+GSW@NOP|Trey Murphy III|Points|17.5|1.96|1.80
+GSW@NOP|Trey Murphy III|PRA|25.5|1.93|1.83
+GSW@NOP|Trey Murphy III|Assists|2.5|1.68|2.10
+GSW@NOP|Trey Murphy III|Threes|2.5|1.80|1.96
+GSW@NOP|Trey Murphy III|Rebounds|4.5|1.72|2.08
+GSW@NOP|Jalen Green|Points|12.5|1.84|1.92
+GSW@NOP|Jalen Green|Threes|1.5|2.25|1.58
+GSW@NOP|Jalen Green|Assists|2.5|1.64|2.15
+GSW@NOP|Jalen Green|PRA|19.5|1.96|1.80
+GSW@NOP|Jalen Green|Rebounds|3.5|2.25|1.58
+GSW@NOP|Yves Missi|Rebounds|6.5|1.78|2.00
+GSW@NOP|Yves Missi|Points|5.5|2.00|1.78
+GSW@NOP|Saddiq Bey|Rebounds|4.5|2.08|1.72
+GSW@NOP|Derik Queen|Rebounds|6.5|2.08|1.72
+GSW@NOP|Saddiq Bey|Points|13.5|2.05|1.74
+GSW@NOP|Saddiq Bey|PRA|19.5|1.80|1.96
+GSW@NOP|Derik Queen|Points|9.5|1.92|1.84
+GSW@NOP|Derik Queen|PRA|17.5|1.78|2.00
+GSW@NOP|Saddiq Bey|Threes|1.5|1.64|2.15
+GSW@NOP|Herbert Jones|Points|6.5|2.05|1.74
+GSW@NOP|Yves Missi|Blocks|1.5|2.75|1.40
+GSW@NOP|Yaxel Lendeborg|Steals|1.5|2.75|1.40
+GSW@NOP|Stephen Curry|Steals|0.5|1.58|2.25
+GSW@NOP|Charles Bassey|Blocks|1.5|2.60|1.45
+GSW@NOP|Brandin Podziemski|Steals|0.5|1.40|2.75
+GSW@NOP|De'Anthony Melton|Steals|1.5|2.10|1.68
+GSW@NOP|Jeremiah Fears|Steals|1.5|2.10|1.68
+BRK@CHI|Matas Buzelis|Threes|2.5|2.15|1.64
+BRK@CHI|Matas Buzelis|Points|19.5|1.92|1.84
+BRK@CHI|Matas Buzelis|Rebounds|5.5|1.96|1.80
+BRK@CHI|Matas Buzelis|PRA|26.5|1.80|1.96
+BRK@CHI|Josh Giddey|PRA|28.5|1.80|1.96
+BRK@CHI|Josh Giddey|Points|12.5|1.83|1.93
+BRK@CHI|Josh Giddey|Threes|1.5|2.15|1.64
+BRK@CHI|Josh Giddey|Assists|9.5|1.96|1.80
+BRK@CHI|Josh Giddey|Rebounds|6.5|1.80|1.96
+BRK@CHI|Jalen Smith|PRA|25.5|1.88|1.88
+BRK@CHI|Jalen Smith|Rebounds|8.5|2.15|1.64
+BRK@CHI|Jalen Smith|Points|14.5|1.80|1.96
+BRK@CHI|Jalen Smith|Threes|2.5|2.25|1.58
+BRK@CHI|Buddy Hield|Points|14.5|1.96|1.80
+BRK@CHI|Buddy Hield|Assists|2.5|1.80|1.96
+BRK@CHI|Buddy Hield|PRA|21.5|1.91|1.85
+BRK@CHI|Buddy Hield|Rebounds|4.5|2.15|1.64
+BRK@CHI|Buddy Hield|Threes|3.5|2.15|1.64
+BRK@CHI|Isaac Okoro|PRA|13.5|1.96|1.80
+BRK@CHI|Isaac Okoro|Threes|1.5|2.30|1.56
+BRK@CHI|Isaac Okoro|Rebounds|2.5|1.76|2.02
+BRK@CHI|Isaac Okoro|Points|8.5|1.88|1.88
+BRK@CHI|Tre Jones|Assists|4.5|1.68|2.10
+BRK@CHI|Tre Jones|Rebounds|2.5|1.96|1.80
+BRK@CHI|Tre Jones|PRA|20.5|1.92|1.84
+BRK@CHI|Tre Jones|Points|12.5|1.88|1.88
+BRK@CHI|Nic Claxton|Rebounds|4.5|1.80|1.96
+BRK@CHI|Nic Claxton|Points|6.5|1.80|1.96
+BRK@CHI|Patrick Williams|Points|5.5|1.96|1.80
+BRK@CHI|Patrick Williams|Rebounds|2.5|2.10|1.68
+BRK@CHI|Michael Porter Jr.|Threes|2.5|1.58|2.25
+BRK@CHI|Michael Porter Jr.|PRA|31.5|1.93|1.83
+BRK@CHI|Michael Porter Jr.|Assists|2.5|1.96|1.80
+BRK@CHI|Michael Porter Jr.|Rebounds|7.5|2.15|1.64
+BRK@CHI|Michael Porter Jr.|Points|21.5|1.92|1.84
+BRK@CHI|Julius Randle|Points|22.5|1.90|1.86
+BRK@CHI|Julius Randle|Assists|4.5|1.72|2.08
+BRK@CHI|Julius Randle|Rebounds|5.5|1.68|2.10
+BRK@CHI|Julius Randle|PRA|33.5|1.86|1.90
+BRK@CHI|Julius Randle|Threes|1.5|1.89|1.87
+BRK@CHI|Mikel Brown Jr.|Assists|4.5|1.96|1.80
+BRK@CHI|Mikel Brown Jr.|Rebounds|2.5|1.92|1.84
+BRK@CHI|Mikel Brown Jr.|PRA|22.5|1.84|1.92
+BRK@CHI|Mikel Brown Jr.|Points|15.5|1.88|1.88
+BRK@CHI|Mikel Brown Jr.|Threes|2.5|2.15|1.64
+BRK@CHI|Day'Ron Sharpe|PRA|24.5|1.93|1.83
+BRK@CHI|Day'Ron Sharpe|Rebounds|8.5|1.92|1.84
+BRK@CHI|Day'Ron Sharpe|Points|11.5|1.96|1.80
+BRK@CHI|Day'Ron Sharpe|Assists|3.5|1.68|2.10
+BRK@CHI|Danny Wolf|Rebounds|5.5|2.15|1.64
+BRK@CHI|Danny Wolf|Threes|1.5|2.25|1.58
+BRK@CHI|Danny Wolf|Points|9.5|2.05|1.74
+BRK@CHI|Noah Clowney|Points|8.5|1.89|1.86
+BRK@CHI|Noah Clowney|Threes|1.5|2.10|1.68
+BRK@CHI|Noah Clowney|PRA|14.5|1.90|1.86
+BRK@CHI|Noah Clowney|Rebounds|3.5|1.68|2.10
+BRK@CHI|Egor Demin|Threes|1.5|1.64|2.15
+BRK@CHI|Egor Demin|Points|9.5|1.90|1.86
+BRK@CHI|Egor Demin|Assists|2.5|1.89|1.87
+BRK@CHI|Egor Demin|PRA|14.5|1.85|1.91
+BRK@CHI|Egor Demin|Rebounds|2.5|2.20|1.60
+BRK@CHI|Day'Ron Sharpe|Steals|1.5|2.60|1.44
+MIA@IND|Pascal Siakam|Points|22.5|1.80|1.96
+MIA@IND|Aaron Nesmith|PRA|19.5|1.96|1.80
+MIA@IND|Aaron Nesmith|Rebounds|4.5|2.15|1.64
+MIA@IND|Obi Toppin|Threes|1.5|2.40|1.52
+MIA@IND|Pascal Siakam|Rebounds|6.5|2.00|1.78
+MIA@IND|Kelly Oubre Jr.|Rebounds|3.5|1.60|2.20
+MIA@IND|Kelly Oubre Jr.|PRA|17.5|1.96|1.80
+MIA@IND|Tyrese Haliburton|Points|12.5|1.89|1.87
+MIA@IND|Pascal Siakam|Threes|1.5|1.72|2.08
+MIA@IND|Pascal Siakam|PRA|33.5|1.96|1.80
+MIA@IND|Obi Toppin|Rebounds|3.5|1.96|1.80
+MIA@IND|Tyrese Haliburton|Threes|1.5|1.58|2.30
+MIA@IND|Aaron Nesmith|Points|12.5|1.85|1.91
+MIA@IND|Andrew Nembhard|Threes|1.5|1.64|2.15
+MIA@IND|Andrew Nembhard|PRA|23.5|1.80|1.96
+MIA@IND|Ivica Zubac|PRA|25.5|1.93|1.83
+MIA@IND|Aaron Nesmith|Threes|1.5|1.56|2.30
+MIA@IND|Ivica Zubac|Points|12.5|1.96|1.80
+MIA@IND|Tyrese Haliburton|Assists|6.5|1.72|2.08
+MIA@IND|Obi Toppin|Points|9.5|1.91|1.85
+MIA@IND|Pascal Siakam|Assists|3.5|1.96|1.80
+MIA@IND|Tyrese Haliburton|PRA|22.5|1.84|1.92
+MIA@IND|Tyrese Haliburton|Rebounds|2.5|1.86|1.90
+MIA@IND|Andrew Nembhard|Rebounds|2.5|1.84|1.92
+MIA@IND|Kelly Oubre Jr.|Threes|1.5|2.10|1.68
+MIA@IND|Andrew Nembhard|Points|14.5|1.83|1.93
+MIA@IND|Ivica Zubac|Rebounds|10.5|1.80|1.96
+MIA@IND|Kelly Oubre Jr.|Points|11.5|1.83|1.93
+MIA@IND|Andrew Nembhard|Assists|6.5|2.10|1.68
+MIA@IND|Davion Mitchell|Rebounds|3.5|2.40|1.52
+MIA@IND|Pelle Larsson|Assists|3.5|2.15|1.64
+MIA@IND|Klay Thompson|Points|15.5|1.76|2.02
+MIA@IND|Davion Mitchell|Assists|8.5|1.72|2.08
+MIA@IND|Pelle Larsson|Threes|1.5|2.15|1.64
+MIA@IND|Bam Adebayo|Assists|4.5|2.02|1.76
+MIA@IND|Klay Thompson|PRA|21.5|1.92|1.84
+MIA@IND|Pelle Larsson|Points|11.5|1.80|1.96
+MIA@IND|Klay Thompson|Rebounds|2.5|1.92|1.84
+MIA@IND|Pelle Larsson|PRA|19.5|1.91|1.85
+MIA@IND|Davion Mitchell|Points|15.5|2.05|1.74
+MIA@IND|Bam Adebayo|Threes|1.5|2.30|1.56
+MIA@IND|Bam Adebayo|Rebounds|10.5|1.87|1.89
+MIA@IND|Bam Adebayo|Points|22.5|2.00|1.78
+MIA@IND|Pelle Larsson|Rebounds|3.5|1.87|1.89
+MIA@IND|Klay Thompson|Assists|2.5|2.15|1.64
+MIA@IND|Davion Mitchell|PRA|27.5|1.86|1.90
+MIA@IND|Klay Thompson|Threes|3.5|1.80|1.96
+MIA@IND|Davion Mitchell|Threes|1.5|1.56|2.30
+MIA@IND|Bam Adebayo|PRA|37.5|1.88|1.88
+MIA@IND|Bam Adebayo|Steals|1.5|2.10|1.68
+MIA@IND|Davion Mitchell|Steals|1.5|2.60|1.44
+###ALT
+game|player|stat|rungs
+CHO@TOR|Brandon Miller|Threes|0.5=1.03 5.5=10 1.5=1.24 6.5=20 2.5=1.78 3.5=2.9 4.5=5.4
+CHO@TOR|Coby White|Threes|0.5=1.06 5.5=15 1.5=1.34 6.5=34 2.5=2.05 3.5=3.7 4.5=7.5
+CHO@TOR|Grant Williams|Threes|0.5=1.25 1.5=2.18 2.5=4.6 3.5=10.5 4.5=23
+CHO@TOR|Grayson Allen|Threes|0.5=1.05 5.5=15 1.5=1.35 6.5=36 2.5=2.1 3.5=3.8 4.5=8
+CHO@TOR|Naz Reid|Threes|0.5=1.09 5.5=23 1.5=1.51 2.5=2.45 3.5=4.8 4.5=10.5
+CHO@TOR|Allen Graves|Threes|0.5=1.24 1.5=2.18 2.5=4.5 3.5=10 4.5=19
+CHO@TOR|Immanuel Quickley|Threes|0.5=1.03 5.5=10 1.5=1.21 6.5=21 2.5=1.69 3.5=2.7 4.5=5
+CHO@TOR|Ja'Kobe Walter|Threes|0.5=1.07 5.5=15 1.5=1.45 6.5=34 2.5=2.3 3.5=4.2 4.5=8.25
+CHO@TOR|Scottie Barnes|Threes|0.5=1.43 1.5=3 3.5=21
+CHO@TOR|Brandon Miller|Steals|1.5=3.4 0.5=1.5
+CHO@TOR|Grayson Allen|Steals|1.5=3.15 0.5=1.45 2.5=8.25
+CHO@TOR|Ja'Kobe Walter|Steals|1.5=2.2 0.5=1.24 2.5=5
+CHO@TOR|Scottie Barnes|Steals|1.5=2.12 0.5=1.23 2.5=4.7
+CHO@TOR|Scottie Barnes|Blocks|2.5=6.25 0.5=1.36 1.5=2.7
+CHO@TOR|Moussa Diabaté|Blocks|0.5=1.53 1.5=3.5
+GSW@NOP|Stephen Curry|Points|12.5=1.08 13.5=1.11 14.5=1.16 15.5=1.2 16.5=1.27 17.5=1.32 18.5=1.44 19.5=1.52 20.5=1.68 21.5=1.8 22.5=1.96 23.5=2.15 24.5=2.4 25.5=2.6 26.5=2.9 27.5=3.2 28.5=3.6 29.5=4.1 30.5=4.6 31.5=5.2 32.5=5.8
+GSW@NOP|Brandin Podziemski|Points|7.5=1.07 8.5=1.11 9.5=1.16 10.5=1.24 11.5=1.32 12.5=1.44 13.5=1.58 14.5=1.78 15.5=2 16.5=2.25 17.5=2.6 18.5=3.1 19.5=3.4 20.5=4.1 21.5=5 22.5=5.8 23.5=6.5
+GSW@NOP|Yaxel Lendeborg|Points|10.5=1.06 11.5=1.1 12.5=1.13 13.5=1.2 14.5=1.27 15.5=1.36 16.5=1.45 17.5=1.6 18.5=1.74 19.5=1.92 20.5=2.1 21.5=2.4 22.5=2.6 23.5=2.9 24.5=3.2 25.5=3.8 26.5=4.6 27.5=5.2 28.5=5.5 29.5=6.5 30.5=7
+GSW@NOP|Charles Bassey|Points|4.5=1.08 5.5=1.13 6.5=1.22 7.5=1.36 8.5=1.5 9.5=1.68 10.5=1.96 11.5=2.25 12.5=2.6 13.5=3.1 14.5=3.8 15.5=4.6 16.5=5.5 17.5=6.5
+GSW@NOP|Draymond Green|Points|0.5=1.08 1.5=1.1 2.5=1.3 3.5=1.5 4.5=1.78 5.5=2.25 6.5=2.9 7.5=3.6 8.5=5.2 9.5=6.5
+GSW@NOP|De'Anthony Melton|Points|3.5=1.11 4.5=1.16 5.5=1.3 6.5=1.44 7.5=1.58 8.5=1.84 9.5=2.1 10.5=2.45 11.5=2.9 12.5=3.6 13.5=4.4 14.5=5.2 15.5=5.8 16.5=7
+GSW@NOP|Zion Williamson|Points|12.5=1.07 13.5=1.1 14.5=1.13 15.5=1.2 16.5=1.3 17.5=1.36 18.5=1.48 19.5=1.64 20.5=1.8 21.5=2.02 22.5=2.2 23.5=2.5 24.5=2.9 25.5=3.2 26.5=3.8 27.5=4.6 28.5=5.4 29.5=5.8 30.5=7
+GSW@NOP|Jeremiah Fears|Points|9.5=1.08 10.5=1.13 11.5=1.2 12.5=1.3 13.5=1.4 14.5=1.52 15.5=1.72 16.5=1.93 17.5=2.15 18.5=2.5 19.5=2.9 20.5=3.2 21.5=3.8 22.5=4.6 23.5=5.4 24.5=6.5 25.5=7.5
+GSW@NOP|Trey Murphy III|Points|9.5=1.08 10.5=1.13 11.5=1.18 12.5=1.25 13.5=1.32 14.5=1.45 15.5=1.58 16.5=1.78 17.5=1.96 18.5=2.15 19.5=2.45 20.5=2.75 21.5=3.2 22.5=3.8 23.5=4.6 24.5=5.2 25.5=5.8 26.5=7
+GSW@NOP|Jalen Green|Points|6.5=1.08 7.5=1.13 8.5=1.22 9.5=1.3 10.5=1.45 11.5=1.64 12.5=1.84 13.5=2.1 14.5=2.4 15.5=2.8 16.5=3.2 17.5=3.8 18.5=4.6 19.5=5.5 20.5=6.5
+GSW@NOP|Saddiq Bey|Points|6.5=1.1 7.5=1.14 8.5=1.22 9.5=1.3 10.5=1.4 11.5=1.58 12.5=1.8 13.5=2.05 14.5=2.3 15.5=2.75 16.5=3.2 17.5=3.6 18.5=4.6 19.5=5.4 20.5=6.5
+GSW@NOP|Derik Queen|Points|4.5=1.12 5.5=1.16 6.5=1.3 7.5=1.44 8.5=1.64 9.5=1.92 10.5=2.25 11.5=2.6 12.5=3.2 13.5=3.8 14.5=5.2 15.5=5.8 16.5=7.5
+GSW@NOP|Stephen Curry|Rebounds|1.5=1.2 2.5=1.64 3.5=2.6 4.5=4.6
+GSW@NOP|Brandin Podziemski|Rebounds|2.5=1.11 3.5=1.32 4.5=1.68 5.5=2.4 6.5=3.6 7.5=5.5
+GSW@NOP|Yaxel Lendeborg|Rebounds|3.5=1.08 4.5=1.2 5.5=1.4 6.5=1.72 7.5=2.15 8.5=2.9 9.5=3.6 10.5=5.2 11.5=6.5
+GSW@NOP|Charles Bassey|Rebounds|4.5=1.1 5.5=1.22 6.5=1.4 7.5=1.72 8.5=2.15 9.5=2.6 10.5=3.4 11.5=4.6 12.5=6.5
+GSW@NOP|Draymond Green|Rebounds|2.5=1.13 3.5=1.36 4.5=1.78 5.5=2.45 6.5=3.6 7.5=5.5
+GSW@NOP|De'Anthony Melton|Rebounds|1.5=1.13 2.5=1.44 3.5=2.02 4.5=2.9 5.5=4.6 6.5=7
+GSW@NOP|Zion Williamson|Rebounds|3.5=1.13 4.5=1.36 5.5=1.76 6.5=2.4 7.5=3.6 8.5=5.4 9.5=7
+GSW@NOP|Jeremiah Fears|Rebounds|2.5=1.16 3.5=1.48 4.5=2.05 5.5=3.1 6.5=4.6 7.5=7
+GSW@NOP|Trey Murphy III|Rebounds|2.5=1.1 3.5=1.3 4.5=1.72 5.5=2.45 6.5=3.6 7.5=5.5
+GSW@NOP|Jalen Green|Rebounds|1.5=1.16 2.5=1.52 3.5=2.25 4.5=3.6 5.5=6.5
+GSW@NOP|Yves Missi|Rebounds|3.5=1.1 4.5=1.22 5.5=1.44 6.5=1.78 7.5=2.2 8.5=2.9 9.5=3.6 10.5=5.2 11.5=6.5
+GSW@NOP|Saddiq Bey|Rebounds|2.5=1.18 3.5=1.48 4.5=2.08 5.5=3.1 6.5=5 7.5=7
+GSW@NOP|Stephen Curry|Assists|1.5=1.06 2.5=1.25 3.5=1.68 4.5=2.45 5.5=3.8 6.5=5.8
+GSW@NOP|Brandin Podziemski|Assists|1.5=1.08 2.5=1.32 3.5=1.88 4.5=2.8 5.5=4.6 6.5=7.5
+GSW@NOP|Yaxel Lendeborg|Assists|1.5=1.1 2.5=1.36 3.5=1.88 4.5=2.75 5.5=4.6 6.5=7
+GSW@NOP|Draymond Green|Assists|3.5=1.13 4.5=1.32 5.5=1.72 6.5=2.25 7.5=3.1 8.5=4.6 9.5=5.8
+GSW@NOP|De'Anthony Melton|Assists|1.5=1.2 2.5=1.6 3.5=2.25 4.5=3.6 5.5=5.8
+GSW@NOP|Zion Williamson|Assists|1.5=1.13 2.5=1.48 3.5=2.15 4.5=3.4 5.5=5.8
+GSW@NOP|Jeremiah Fears|Assists|3.5=1.12 4.5=1.3 5.5=1.68 6.5=2.25 7.5=3.2 8.5=5 9.5=6.5
+GSW@NOP|Trey Murphy III|Assists|1.5=1.2 2.5=1.68 3.5=2.6 4.5=4.6
+GSW@NOP|Jalen Green|Assists|1.5=1.2 2.5=1.64 3.5=2.6 4.5=4.6 5.5=7.5
+GSW@NOP|Stephen Curry|Threes|2.5=1.32 3.5=1.88 4.5=2.8 5.5=4.6
+GSW@NOP|Brandin Podziemski|Threes|1.5=1.32 2.5=2.08 3.5=3.6
+GSW@NOP|Yaxel Lendeborg|Threes|0.5=1.13 1.5=1.8 2.5=3.4
+GSW@NOP|Draymond Green|Threes|0.5=1.68 1.5=4.6
+GSW@NOP|De'Anthony Melton|Threes|0.5=1.13 1.5=1.78 2.5=3.2 3.5=5.8
+GSW@NOP|Jeremiah Fears|Threes|0.5=1.22 1.5=2.15 2.5=4.6
+GSW@NOP|Trey Murphy III|Threes|1.5=1.24 2.5=1.8 3.5=2.9 4.5=5.2
+GSW@NOP|Jalen Green|Threes|0.5=1.25 1.5=2.25 2.5=5.2
+GSW@NOP|Saddiq Bey|Threes|0.5=1.11 1.5=1.64 2.5=2.9 3.5=5.8
+GSW@NOP|Stephen Curry|PRA|18.5=1.08 19.5=1.11 20.5=1.14 21.5=1.18 22.5=1.25 23.5=1.3 24.5=1.36 25.5=1.45 26.5=1.52 27.5=1.64 28.5=1.8 29.5=1.96 30.5=2.1 31.5=2.25 32.5=2.5 33.5=2.75 34.5=3.1 35.5=3.4 36.5=3.6 37.5=4.1 38.5=4.6 39.5=5.2 40.5=5.8
+GSW@NOP|B Podziemski|PRA|15.5=1.1 16.5=1.12 17.5=1.16 18.5=1.24 19.5=1.32 20.5=1.4 21.5=1.5 22.5=1.64 23.5=1.8 24.5=2.02 25.5=2.2 26.5=2.5 27.5=2.75 28.5=3.2 29.5=3.6 30.5=4.1 31.5=5 32.5=5.5
+GSW@NOP|Yaxel Lendeborg|PRA|19.5=1.07 20.5=1.1 21.5=1.13 22.5=1.16 23.5=1.22 24.5=1.27 25.5=1.32 26.5=1.4 27.5=1.5 28.5=1.64 29.5=1.74 30.5=1.88 31.5=2.08 32.5=2.15 33.5=2.45 34.5=2.75 35.5=2.9 36.5=3.2 37.5=3.6 38.5=4.1 39.5=4.6 40.5=5.2 41.5=5.8
+GSW@NOP|Draymond Green|PRA|9.5=1.08 10.5=1.13 11.5=1.2 12.5=1.3 13.5=1.44 14.5=1.6 15.5=1.8 16.5=2.08 17.5=2.4 18.5=2.75 19.5=3.2 20.5=3.8 21.5=4.6 22.5=5.5
+GSW@NOP|D Melton|PRA|8.5=1.1 9.5=1.13 10.5=1.2 11.5=1.3 12.5=1.38 13.5=1.52 14.5=1.68 15.5=1.87 16.5=2.08 17.5=2.3 18.5=2.6 19.5=3.1 20.5=3.4 21.5=4.1 22.5=5 23.5=5.5
+GSW@NOP|Zion Williamson|PRA|20.5=1.08 21.5=1.1 22.5=1.13 23.5=1.2 24.5=1.25 25.5=1.3 26.5=1.4 27.5=1.48 28.5=1.6 29.5=1.74 30.5=1.92 31.5=2.1 32.5=2.25 33.5=2.6 34.5=2.9 35.5=3.2 36.5=3.6 37.5=4.4 38.5=5 39.5=5.4 40.5=5.8
+GSW@NOP|Jeremiah Fears|PRA|18.5=1.1 19.5=1.13 20.5=1.16 21.5=1.24 22.5=1.3 23.5=1.38 24.5=1.5 25.5=1.64 26.5=1.8 27.5=1.96 28.5=2.15 29.5=2.4 30.5=2.75 31.5=3.1 32.5=3.6 33.5=4.1 34.5=4.6 35.5=5.4 36.5=5.8
+GSW@NOP|Trey Murphy III|PRA|16.5=1.1 17.5=1.13 18.5=1.16 19.5=1.24 20.5=1.3 21.5=1.4 22.5=1.5 23.5=1.64 24.5=1.76 25.5=1.93 26.5=2.1 27.5=2.25 28.5=2.6 29.5=2.9 30.5=3.2 31.5=3.8 32.5=4.6 33.5=5.2 34.5=5.8
+GSW@NOP|Jalen Green|PRA|11.5=1.08 12.5=1.12 13.5=1.18 14.5=1.25 15.5=1.36 16.5=1.45 17.5=1.6 18.5=1.78 19.5=1.96 20.5=2.15 21.5=2.5 22.5=2.9 23.5=3.2 24.5=3.8 25.5=4.6 26.5=5.2 27.5=5.8
+GSW@NOP|Saddiq Bey|PRA|11.5=1.08 12.5=1.12 13.5=1.16 14.5=1.22 15.5=1.3 16.5=1.4 17.5=1.5 18.5=1.64 19.5=1.8 20.5=2.02 21.5=2.25 22.5=2.6 23.5=2.9 24.5=3.4 25.5=3.8 26.5=4.6 27.5=5.4
+GSW@NOP|Stephen Curry|Threes|9.5=56 5.5=4.5 1.5=1.1 3.5=1.88 6.5=7.5 2.5=1.34 7.5=14 0.5=1.01 4.5=2.85 8.5=23
+GSW@NOP|Brandin Podziemski|Threes|5.5=15 1.5=1.34 3.5=3.7 6.5=36 2.5=2.05 0.5=1.05 4.5=7.5
+GSW@NOP|De'Anthony Melton|Threes|5.5=31 1.5=1.78 3.5=6.5 2.5=3.25 0.5=1.17 4.5=14
+GSW@NOP|Trey Murphy III|Threes|5.5=10 1.5=1.24 3.5=2.9 6.5=20 2.5=1.8 0.5=1.04 4.5=5.1
+GSW@NOP|Yaxel Lendeborg|Threes|1.5=1.8 3.5=7.25 2.5=3.45 0.5=1.17 4.5=15
+GSW@NOP|Draymond Green|Threes|1.5=4.5 0.5=1.7
+GSW@NOP|Saddiq Bey|Threes|1.5=1.65 3.5=6.25 2.5=2.9 0.5=1.12 4.5=14
+GSW@NOP|Jalen Green|Threes|1.5=2.25 3.5=12.5 2.5=5 0.5=1.25
+GSW@NOP|Jeremiah Fears|Threes|1.5=2.2 3.5=12 2.5=4.8 0.5=1.23
+GSW@NOP|Herbert Jones|Threes|1.5=3 3.5=19 0.5=1.44
+GSW@NOP|Charles Bassey|Blocks|2.5=6 1.5=2.55 0.5=1.35
+GSW@NOP|Yves Missi|Blocks|2.5=6.25 1.5=2.7 0.5=1.37
+GSW@NOP|De'Anthony Melton|Steals|2.5=4.3 1.5=2.08 0.5=1.22
+GSW@NOP|Yaxel Lendeborg|Steals|2.5=7.25 1.5=2.7 0.5=1.37
+GSW@NOP|Brandin Podziemski|Steals|2.5=8 1.5=2.95 0.5=1.41
+GSW@NOP|Jeremiah Fears|Steals|2.5=4.5 1.5=2.08 0.5=1.2
+GSW@NOP|Herbert Jones|Steals|2.5=6 1.5=2.6 0.5=1.35
+GSW@NOP|Zion Williamson|Steals|2.5=6.25 1.5=2.6 0.5=1.34
+GSW@NOP|Stephen Curry|Steals|1.5=3.8 0.5=1.58
+BRK@CHI|Matas Buzelis|Points|11.5=1.08 12.5=1.12 13.5=1.16 14.5=1.25 15.5=1.32 16.5=1.44 17.5=1.56 18.5=1.72 19.5=1.92 20.5=2.1 21.5=2.45 22.5=2.75 23.5=3.1 24.5=3.6 25.5=4.4 26.5=5.2 27.5=5.8 28.5=6.5
+BRK@CHI|Josh Giddey|Points|6.5=1.08 7.5=1.13 8.5=1.2 9.5=1.3 10.5=1.44 11.5=1.6 12.5=1.83 13.5=2.1 14.5=2.4 15.5=2.9 16.5=3.4 17.5=4.1 18.5=5.2 19.5=5.8 20.5=7
+BRK@CHI|Jalen Smith|Points|7.5=1.06 8.5=1.1 9.5=1.16 10.5=1.22 11.5=1.32 12.5=1.44 13.5=1.58 14.5=1.8 15.5=2 16.5=2.25 17.5=2.6 18.5=3.1 19.5=3.6 20.5=4.4 21.5=5.2 22.5=5.8 23.5=7
+BRK@CHI|Buddy Hield|Points|7.5=1.1 8.5=1.16 9.5=1.22 10.5=1.3 11.5=1.44 12.5=1.58 13.5=1.74 14.5=1.96 15.5=2.2 16.5=2.6 17.5=2.9 18.5=3.4 19.5=3.8 20.5=4.6 21.5=5.5 22.5=6.5 23.5=7.5
+BRK@CHI|Isaac Okoro|Points|3.5=1.08 4.5=1.14 5.5=1.27 6.5=1.4 7.5=1.6 8.5=1.88 9.5=2.2 10.5=2.75 11.5=3.2 12.5=4.1 13.5=5.2 14.5=5.8 15.5=7.5
+BRK@CHI|Tre Jones|Points|6.5=1.1 7.5=1.14 8.5=1.25 9.5=1.32 10.5=1.48 11.5=1.64 12.5=1.88 13.5=2.1 14.5=2.45 15.5=2.9 16.5=3.4 17.5=4.1 18.5=5.2 19.5=5.8 20.5=7
+BRK@CHI|Nic Claxton|Points|2.5=1.1 3.5=1.13 4.5=1.3 5.5=1.48 6.5=1.8 7.5=2.1 8.5=2.6 9.5=3.2 10.5=4.1 11.5=5.2 12.5=6.5
+BRK@CHI|Patrick Williams|Points|0.5=1.06 1.5=1.07 2.5=1.2 3.5=1.4 4.5=1.56 5.5=1.96 6.5=2.3 7.5=2.8 8.5=3.6 9.5=4.6 10.5=5.8
+BRK@CHI|Michael Porter Jr.|Points|12.5=1.06 13.5=1.1 14.5=1.13 15.5=1.18 16.5=1.25 17.5=1.32 18.5=1.44 19.5=1.58 20.5=1.72 21.5=1.92 22.5=2.1 23.5=2.4 24.5=2.75 25.5=3.1 26.5=3.4 27.5=3.8 28.5=4.6 29.5=5.4 30.5=5.8 31.5=7
+BRK@CHI|Julius Randle|Points|13.5=1.06 14.5=1.1 15.5=1.13 16.5=1.18 17.5=1.25 18.5=1.32 19.5=1.44 20.5=1.58 21.5=1.72 22.5=1.9 23.5=2.1 24.5=2.3 25.5=2.6 26.5=3.1 27.5=3.4 28.5=4.1 29.5=4.6 30.5=5.5 31.5=6.5 32.5=7.5
+BRK@CHI|Mikel Brown Jr.|Points|8.5=1.08 9.5=1.13 10.5=1.2 11.5=1.3 12.5=1.36 13.5=1.5 14.5=1.68 15.5=1.88 16.5=2.1 17.5=2.4 18.5=2.75 19.5=3.2 20.5=3.6 21.5=4.4 22.5=5.2 23.5=5.8 24.5=7
+BRK@CHI|Day'Ron Sharpe|Points|5.5=1.08 6.5=1.13 7.5=1.22 8.5=1.32 9.5=1.48 10.5=1.68 11.5=1.96 12.5=2.2 13.5=2.6 14.5=3.1 15.5=3.6 16.5=4.6 17.5=5.5 18.5=6.5
+BRK@CHI|Danny Wolf|Points|3.5=1.07 4.5=1.13 5.5=1.24 6.5=1.36 7.5=1.52 8.5=1.78 9.5=2.05 10.5=2.4 11.5=2.8 12.5=3.4 13.5=4.4 14.5=5.4 15.5=6.5
+BRK@CHI|Noah Clowney|Points|3.5=1.1 4.5=1.16 5.5=1.3 6.5=1.44 7.5=1.64 8.5=1.89 9.5=2.15 10.5=2.6 11.5=3.2 12.5=3.8 13.5=5 14.5=5.8 15.5=7
+BRK@CHI|Egor Demin|Points|3.5=1.08 4.5=1.12 5.5=1.22 6.5=1.32 7.5=1.45 8.5=1.64 9.5=1.9 10.5=2.1 11.5=2.5 12.5=3.1 13.5=3.6 14.5=4.4 15.5=5.2 16.5=5.8 17.5=7.5
+BRK@CHI|Matas Buzelis|Rebounds|2.5=1.06 3.5=1.2 4.5=1.48 5.5=1.96 6.5=2.75 7.5=4.1 8.5=5.8
+BRK@CHI|Josh Giddey|Rebounds|3.5=1.07 4.5=1.2 5.5=1.44 6.5=1.8 7.5=2.45 8.5=3.2 9.5=4.4 10.5=6.5
+BRK@CHI|Jalen Smith|Rebounds|4.5=1.08 5.5=1.16 6.5=1.36 7.5=1.72 8.5=2.15 9.5=2.6 10.5=3.6 11.5=5.2 12.5=7.5
+BRK@CHI|Buddy Hield|Rebounds|2.5=1.18 3.5=1.52 4.5=2.15 5.5=3.2 6.5=5.4
+BRK@CHI|Isaac Okoro|Rebounds|1.5=1.22 2.5=1.76 3.5=2.9 4.5=5.2
+BRK@CHI|Tre Jones|Rebounds|1.5=1.3 2.5=1.96 3.5=3.2 4.5=5.8
+BRK@CHI|Nic Claxton|Rebounds|2.5=1.16 3.5=1.4 4.5=1.8 5.5=2.5 6.5=3.6 7.5=5.4
+BRK@CHI|Patrick Williams|Rebounds|0.5=1.07 1.5=1.36 2.5=2.1 3.5=3.6 4.5=6.5
+BRK@CHI|Michael Porter Jr.|Rebounds|4.5=1.14 5.5=1.36 6.5=1.68 7.5=2.15 8.5=3.1 9.5=3.8 10.5=5.8
+BRK@CHI|Julius Randle|Rebounds|3.5=1.12 4.5=1.3 5.5=1.68 6.5=2.25 7.5=3.2 8.5=5.2 9.5=6.5
+BRK@CHI|Mikel Brown Jr.|Rebounds|1.5=1.27 2.5=1.92 3.5=3.2 4.5=5.8
+BRK@CHI|Day'Ron Sharpe|Rebounds|4.5=1.06 5.5=1.14 6.5=1.3 7.5=1.52 8.5=1.92 9.5=2.15 10.5=2.9 11.5=3.8 12.5=5.2 13.5=7
+BRK@CHI|Matas Buzelis|Assists|0.5=1.1 1.5=1.6 2.5=2.9 3.5=5.8
+BRK@CHI|Josh Giddey|Assists|5.5=1.08 6.5=1.18 7.5=1.36 8.5=1.64 9.5=1.96 10.5=2.6 11.5=3.6 12.5=5.4 13.5=7.5
+BRK@CHI|Jalen Smith|Assists|0.5=1.06 1.5=1.4 2.5=2.25 3.5=4.4
+BRK@CHI|Buddy Hield|Assists|1.5=1.25 2.5=1.8 3.5=2.9 4.5=5.2
+BRK@CHI|Isaac Okoro|Assists|0.5=1.12 1.5=1.68 2.5=3.1 3.5=6.5
+BRK@CHI|Tre Jones|Assists|2.5=1.1 3.5=1.32 4.5=1.68 5.5=2.3 6.5=3.4 7.5=5.2 8.5=7.5
+BRK@CHI|Michael Porter Jr.|Assists|1.5=1.27 2.5=1.96 3.5=3.2 4.5=6.5
+BRK@CHI|Julius Randle|Assists|2.5=1.1 3.5=1.3 4.5=1.72 5.5=2.45 6.5=3.8 7.5=5.8
+BRK@CHI|Mikel Brown Jr.|Assists|2.5=1.13 3.5=1.4 4.5=1.96 5.5=2.9 6.5=4.6 7.5=7.5
+BRK@CHI|Day'Ron Sharpe|Assists|1.5=1.06 2.5=1.25 3.5=1.68 4.5=2.45 5.5=3.8 6.5=6.5
+BRK@CHI|Matas Buzelis|Threes|1.5=1.36 2.5=2.15 3.5=4.1
+BRK@CHI|Josh Giddey|Threes|0.5=1.22 1.5=2.15 2.5=4.6
+BRK@CHI|Jalen Smith|Threes|1.5=1.4 2.5=2.25 3.5=4.4
+BRK@CHI|Buddy Hield|Threes|1.5=1.13 2.5=1.45 3.5=2.15 4.5=3.6 5.5=5.8
+BRK@CHI|Isaac Okoro|Threes|0.5=1.25 1.5=2.3 2.5=5.2
+BRK@CHI|Patrick Williams|Threes|0.5=1.45 1.5=3.1
+BRK@CHI|Michael Porter Jr.|Threes|1.5=1.16 2.5=1.58 3.5=2.5 4.5=4.6
+BRK@CHI|Julius Randle|Threes|0.5=1.16 1.5=1.89 2.5=3.8
+BRK@CHI|Mikel Brown Jr.|Threes|1.5=1.36 2.5=2.15 3.5=3.8
+BRK@CHI|Danny Wolf|Threes|0.5=1.27 1.5=2.25 2.5=5.2
+BRK@CHI|Matas Buzelis|PRA|17.5=1.07 18.5=1.1 19.5=1.13 20.5=1.2 21.5=1.25 22.5=1.32 23.5=1.4 24.5=1.52 25.5=1.64 26.5=1.8 27.5=1.96 28.5=2.15 29.5=2.45 30.5=2.75 31.5=3.1 32.5=3.4 33.5=4.1 34.5=4.6 35.5=5.2 36.5=5.8
+BRK@CHI|Josh Giddey|PRA|19.5=1.07 20.5=1.1 21.5=1.13 22.5=1.16 23.5=1.24 24.5=1.3 25.5=1.4 26.5=1.5 27.5=1.64 28.5=1.8 29.5=1.96 30.5=2.15 31.5=2.45 32.5=2.75 33.5=3.1 34.5=3.6 35.5=4.1 36.5=4.6 37.5=5.4 38.5=5.8
+BRK@CHI|Jalen Smith|PRA|16.5=1.08 17.5=1.11 18.5=1.14 19.5=1.2 20.5=1.27 21.5=1.36 22.5=1.45 23.5=1.58 24.5=1.72 25.5=1.88 26.5=2.08 27.5=2.25 28.5=2.6 29.5=2.9 30.5=3.2 31.5=3.6 32.5=4.4 33.5=5 34.5=5.4 35.5=5.8
+BRK@CHI|Buddy Hield|PRA|12.5=1.07 13.5=1.1 14.5=1.14 15.5=1.2 16.5=1.27 17.5=1.36 18.5=1.45 19.5=1.58 20.5=1.74 21.5=1.91 22.5=2.1 23.5=2.3 24.5=2.6 25.5=3.1 26.5=3.4 27.5=4.1 28.5=4.6 29.5=5.4 30.5=5.8
+BRK@CHI|Isaac Okoro|PRA|7.5=1.1 8.5=1.14 9.5=1.22 10.5=1.32 11.5=1.5 12.5=1.68 13.5=1.96 14.5=2.2 15.5=2.6 16.5=3.1 17.5=3.6 18.5=4.6 19.5=5.4
+BRK@CHI|Tre Jones|PRA|12.5=1.1 13.5=1.13 14.5=1.18 15.5=1.25 16.5=1.32 17.5=1.44 18.5=1.58 19.5=1.74 20.5=1.92 21.5=2.1 22.5=2.45 23.5=2.75 24.5=3.1 25.5=3.6 26.5=4.1 27.5=5 28.5=5.5
+BRK@CHI|M Porter Jr.|PRA|21.5=1.08 22.5=1.12 23.5=1.16 24.5=1.2 25.5=1.25 26.5=1.32 27.5=1.4 28.5=1.5 29.5=1.64 30.5=1.78 31.5=1.93 32.5=2.1 33.5=2.25 34.5=2.6 35.5=2.9 36.5=3.2 37.5=3.6 38.5=4.1 39.5=4.6 40.5=5.2 41.5=5.8
+BRK@CHI|Julius Randle|PRA|23.5=1.08 24.5=1.11 25.5=1.13 26.5=1.2 27.5=1.25 28.5=1.3 29.5=1.36 30.5=1.48 31.5=1.58 32.5=1.72 33.5=1.86 34.5=2.05 35.5=2.15 36.5=2.45 37.5=2.75 38.5=3.1 39.5=3.4 40.5=3.8 41.5=4.6 42.5=5.2 43.5=5.8
+BRK@CHI|Mikel Brown Jr.|PRA|14.5=1.08 15.5=1.12 16.5=1.16 17.5=1.22 18.5=1.3 19.5=1.4 20.5=1.5 21.5=1.68 22.5=1.84 23.5=2.05 24.5=2.2 25.5=2.5 26.5=2.9 27.5=3.2 28.5=3.6 29.5=4.4 30.5=5.2 31.5=5.5
+BRK@CHI|Day'Ron Sharpe|PRA|15.5=1.08 16.5=1.11 17.5=1.16 18.5=1.22 19.5=1.27 20.5=1.36 21.5=1.45 22.5=1.6 23.5=1.76 24.5=1.93 25.5=2.1 26.5=2.4 27.5=2.6 28.5=3.1 29.5=3.4 30.5=3.8 31.5=4.6 32.5=5.2 33.5=5.8
+BRK@CHI|Michael Porter Jr.|Threes|4.5=4.4 0.5=1.03 7.5=36 1.5=1.17 6.5=17 2.5=1.59 5.5=8.5 3.5=2.5
+BRK@CHI|Mikel Brown Jr.|Threes|4.5=8 0.5=1.06 1.5=1.38 2.5=2.2 5.5=15 3.5=4
+BRK@CHI|Egor Demin|Threes|4.5=13 0.5=1.12 1.5=1.64 2.5=2.85 5.5=26 3.5=5.8
+BRK@CHI|Julius Randle|Threes|4.5=21 0.5=1.16 1.5=1.89 2.5=3.8 3.5=9
+BRK@CHI|Noah Clowney|Threes|4.5=26 0.5=1.23 1.5=2.12 2.5=4.5 3.5=11
+BRK@CHI|Buddy Hield|Threes|4.5=3.5 0.5=1.02 7.5=23 1.5=1.14 6.5=12 2.5=1.48 5.5=6 3.5=2.2
+BRK@CHI|Matas Buzelis|Threes|4.5=8.75 0.5=1.06 1.5=1.38 2.5=2.2 5.5=19 3.5=4.1
+BRK@CHI|Jalen Smith|Threes|4.5=9 0.5=1.07 1.5=1.43 2.5=2.3 5.5=20 3.5=4.4
+BRK@CHI|Danny Wolf|Threes|0.5=1.28 1.5=2.3 2.5=5.3 3.5=13
+BRK@CHI|Isaac Okoro|Threes|0.5=1.27 1.5=2.3 2.5=5.4 3.5=14
+BRK@CHI|Josh Giddey|Threes|0.5=1.24 1.5=2.2 2.5=4.8 3.5=12
+BRK@CHI|Patrick Williams|Threes|0.5=1.48 1.5=3.15 3.5=21
+BRK@CHI|Day'Ron Sharpe|Blocks|2.5=8.25 1.5=3.1 0.5=1.45
+BRK@CHI|Nic Claxton|Blocks|2.5=7.25 1.5=2.85 0.5=1.41
+BRK@CHI|Day'Ron Sharpe|Steals|0.5=1.34 1.5=2.6 2.5=6.25
+BRK@CHI|Michael Porter Jr.|Steals|0.5=1.42 1.5=3.05 2.5=7.75
+BRK@CHI|Buddy Hield|Steals|0.5=1.42 1.5=2.9 2.5=7.5
+BRK@CHI|Josh Giddey|Steals|0.5=1.64 1.5=4.1
+BRK@CHI|Matas Buzelis|Blocks|1.5=3.3 0.5=1.49
+MIA@IND|Klay Thompson|Threes|6.5=7.5 7.5=13 2.5=1.32 9.5=46 3.5=1.8 0.5=1.01 4.5=2.7 8.5=23 5.5=4.33 1.5=1.09
+MIA@IND|Tyrese Haliburton|Threes|6.5=34 2.5=2.65 3.5=4.8 0.5=1.11 4.5=8.75 5.5=18 1.5=1.58
+MIA@IND|Davion Mitchell|Threes|2.5=2.7 3.5=5.4 0.5=1.09 4.5=11 5.5=23 1.5=1.57
+MIA@IND|Pelle Larsson|Threes|2.5=4.75 3.5=11.5 0.5=1.24 4.5=23 1.5=2.2
+MIA@IND|Bam Adebayo|Threes|2.5=5 3.5=11 0.5=1.27 4.5=26 1.5=2.35
+MIA@IND|Aaron Nesmith|Threes|2.5=2.75 3.5=5.7 0.5=1.1 4.5=12.5 5.5=31 1.5=1.56
+MIA@IND|Andrew Nembhard|Threes|2.5=2.95 3.5=6.25 0.5=1.12 4.5=14 1.5=1.63
+MIA@IND|Pascal Siakam|Threes|2.5=3.2 3.5=6.75 0.5=1.13 4.5=15 1.5=1.72
+MIA@IND|Kelly Oubre Jr.|Threes|2.5=4.4 3.5=11 0.5=1.23 4.5=26 1.5=2.1
+MIA@IND|Obi Toppin|Threes|2.5=5.1 3.5=11 0.5=1.32 4.5=23 1.5=2.4
+MIA@IND|Ivica Zubac|Blocks|0.5=1.55 1.5=3.5
+MIA@IND|Bam Adebayo|Steals|0.5=1.21 1.5=2.08 2.5=4.5
+MIA@IND|Davion Mitchell|Steals|0.5=1.32 1.5=2.6 2.5=6.25
+MIA@IND|Andrew Nembhard|Steals|0.5=1.39 1.5=2.9 2.5=7.5
+MIA@IND|Kelly Oubre Jr.|Steals|0.5=1.46 1.5=3.3 2.5=8.5
+###GALT
+game|kind|side|rungs
+CHO@TOR|sp|away|+28.5=1.02 +27.5=1.02 +26.5=1.03 +25.5=1.04 +24.5=1.04 +23.5=1.05 +22.5=1.06 +21.5=1.07 +20.5=1.1 +19.5=1.11 +18.5=1.13 +17.5=1.14 +16.5=1.17 +15.5=1.2 +14.5=1.23 +13.5=1.28 +12.5=1.31 +11.5=1.36 +10.5=1.43 +9.5=1.52 +8.5=1.59 +7.5=1.69 +6.5=1.82 +5.5=1.93 +4.5=2.06 +3.5=2.21 +2.5=2.34 +1.5=2.54 -1.5=2.9 -2.5=3.24 -3.5=3.45 -4.5=3.96 -5.5=4.25 -6.5=4.6 -7.5=5.2 -8.5=5.7 -9.5=6 -10.5=6.5 -11.5=7.75 -12.5=8.5 -13.5=9.5
+CHO@TOR|sp|home|-25.5=9.5 -24.5=9.5 -23.5=8.5 -22.5=7.75 -21.5=7 -20.5=6 -19.5=6 -18.5=5.4 -17.5=5.2 -16.5=4.6 -15.5=4.25 -14.5=3.92 -13.5=3.45 -12.5=3.25 -11.5=2.96 -10.5=2.68 -9.5=2.42 -8.5=2.25 -7.5=2.09 -6.5=1.91 -5.5=1.8 -4.5=1.71 -3.5=1.61 -2.5=1.56 -1.5=1.48 +1.5=1.38 +2.5=1.31 +3.5=1.28 +4.5=1.22 +5.5=1.2 +6.5=1.17 +7.5=1.14 +8.5=1.12 +9.5=1.1 +10.5=1.08 +11.5=1.06 +12.5=1.05 +13.5=1.04 +14.5=1.03 +15.5=1.03 +16.5=1.02 +17.5=1.02
+CHO@TOR|tot|Over|176.5=1.01 177.5=1.02 178.5=1.02 179.5=1.02 180.5=1.02 181.5=1.03 182.5=1.04 183.5=1.04 184.5=1.05 185.5=1.07 186.5=1.08 187.5=1.09 188.5=1.11 189.5=1.14 190.5=1.15 191.5=1.17 192.5=1.2 193.5=1.23 194.5=1.26 195.5=1.29 196.5=1.33 197.5=1.36 198.5=1.4 199.5=1.44 200.5=1.5 201.5=1.53 202.5=1.57 203.5=1.63 204.5=1.7 205.5=1.77 206.5=1.85 207.5=1.94 208.5=2.02 209.5=2.12 210.5=2.24 211.5=2.32 212.5=2.42 213.5=2.54 214.5=2.62 215.5=2.78 216.5=2.96 217.5=3.1 218.5=3.3 219.5=3.55 220.5=3.75 221.5=3.9 222.5=4.3 223.5=4.7 224.5=4.9 225.5=5.4
+CHO@TOR|tot|Under|189.5=5.5 190.5=5.2 191.5=4.8 192.5=4.4 193.5=4 194.5=3.75 195.5=3.45 196.5=3.25 197.5=3.05 198.5=2.9 199.5=2.74 200.5=2.58 201.5=2.5 202.5=2.4 203.5=2.28 204.5=2.16 205.5=2.06 206.5=1.96 207.5=1.86 208.5=1.79 209.5=1.72 210.5=1.65 211.5=1.61 212.5=1.57 213.5=1.52 214.5=1.49 215.5=1.43 216.5=1.38 217.5=1.36 218.5=1.32 219.5=1.28 220.5=1.26 221.5=1.24 222.5=1.21 223.5=1.18 224.5=1.17 225.5=1.14 226.5=1.12 227.5=1.1 228.5=1.09 229.5=1.08 230.5=1.07 231.5=1.05 232.5=1.04 233.5=1.04 234.5=1.04 235.5=1.03 236.5=1.02 237.5=1.02 238.5=1.02 239.5=1.02 240.5=1.01 241.5=1.01
+GSW@NOP|tot|Over|200.5=1.01 201.5=1.01 202.5=1.02 203.5=1.02 204.5=1.02 205.5=1.02 206.5=1.03 207.5=1.04 208.5=1.04 209.5=1.04 210.5=1.05 211.5=1.07 212.5=1.08 213.5=1.09 214.5=1.1 215.5=1.13 216.5=1.14 217.5=1.17 218.5=1.18 219.5=1.22 220.5=1.24 221.5=1.27 222.5=1.3 223.5=1.34 224.5=1.36 225.5=1.4 226.5=1.43 227.5=1.49 228.5=1.52 229.5=1.57 230.5=1.61 231.5=1.67 232.5=1.71 233.5=1.78 234.5=1.86 235.5=1.94 236.5=2.02 237.5=2.1 238.5=2.18 239.5=2.3 240.5=2.38 241.5=2.46 242.5=2.58 243.5=2.7 244.5=2.86 245.5=3 246.5=3.15 247.5=3.3 248.5=3.55 249.5=3.7 250.5=3.9 251.5=4.3 252.5=4.7 253.5=4.9 254.5=5.4 255.5=5.8
+GSW@NOP|tot|Under|215.5=5.8 216.5=5.4 217.5=4.9 218.5=4.7 219.5=4.2 220.5=3.9 221.5=3.65 222.5=3.4 223.5=3.2 224.5=3.05 225.5=2.9 226.5=2.76 227.5=2.62 228.5=2.54 229.5=2.42 230.5=2.32 231.5=2.22 232.5=2.14 233.5=2.04 234.5=1.94 235.5=1.86 236.5=1.79 237.5=1.73 238.5=1.68 239.5=1.63 240.5=1.58 241.5=1.55 242.5=1.5 243.5=1.45 244.5=1.41 245.5=1.38 246.5=1.34 247.5=1.32 248.5=1.28 249.5=1.26 250.5=1.24 251.5=1.21 252.5=1.18 253.5=1.17 254.5=1.14 255.5=1.13 256.5=1.1 257.5=1.09 258.5=1.08 259.5=1.07 260.5=1.05 261.5=1.05 262.5=1.04 263.5=1.04 264.5=1.03 265.5=1.02 266.5=1.02 267.5=1.02 268.5=1.02 269.5=1.02 270.5=1.01
+GSW@NOP|sp|away|+21.5=1.02 +20.5=1.02 +19.5=1.02 +18.5=1.03 +17.5=1.04 +16.5=1.05 +15.5=1.06 +14.5=1.07 +13.5=1.09 +12.5=1.11 +11.5=1.13 +10.5=1.14 +9.5=1.17 +8.5=1.2 +7.5=1.25 +6.5=1.3 +5.5=1.34 +4.5=1.39 +3.5=1.46 +2.5=1.5 +1.5=1.58 -1.5=1.72 -2.5=1.83 -3.5=1.92 -4.5=2.07 -5.5=2.22 -6.5=2.35 -7.5=2.61 -8.5=2.87 -9.5=3.09 -10.5=3.32 -11.5=3.75 -12.5=4.25 -13.5=4.6 -14.5=4.8 -15.5=5.2 -16.5=5.9 -17.5=6 -18.5=6.5 -19.5=7.5 -20.5=8.5 -21.5=9.5 -22.5=9.5
+GSW@NOP|sp|home|-17.5=9.5 -16.5=8.5 -15.5=7.75 -14.5=7 -13.5=6.5 -12.5=6 -11.5=5.4 -10.5=5.2 -9.5=4.6 -8.5=4.2 -7.5=3.7 -6.5=3.33 -5.5=3.1 -4.5=2.85 -3.5=2.61 -2.5=2.47 -1.5=2.28 +1.5=2.04 +2.5=1.89 +3.5=1.81 +4.5=1.7 +5.5=1.61 +6.5=1.55 +7.5=1.45 +8.5=1.38 +9.5=1.34 +10.5=1.3 +11.5=1.25 +12.5=1.2 +13.5=1.17 +14.5=1.16 +15.5=1.14 +16.5=1.11 +17.5=1.1 +18.5=1.08 +19.5=1.06 +20.5=1.05 +21.5=1.04 +22.5=1.04 +23.5=1.03 +24.5=1.02 +25.5=1.02
+BRK@CHI|sp|away|+26.5=1.02 +25.5=1.02 +24.5=1.02 +23.5=1.03 +22.5=1.04 +21.5=1.04 +20.5=1.05 +19.5=1.06 +18.5=1.08 +17.5=1.1 +16.5=1.12 +15.5=1.14 +14.5=1.17 +13.5=1.2 +12.5=1.22 +11.5=1.25 +10.5=1.3 +9.5=1.35 +8.5=1.39 +7.5=1.46 +6.5=1.57 +5.5=1.63 +4.5=1.72 +3.5=1.83 +2.5=1.91 +1.5=2.04 -1.5=2.29 -2.5=2.5 -3.5=2.62 -4.5=2.88 -5.5=3.11 -6.5=3.32 -7.5=3.7 -8.5=4.25 -9.5=4.6 -10.5=5.2 -11.5=5.4 -12.5=6 -13.5=6.5 -14.5=7.5 -15.5=8.5 -16.5=9.5 -17.5=9.5
+BRK@CHI|sp|home|-22.5=9.5 -21.5=9.5 -20.5=8.5 -19.5=7.5 -18.5=6.5 -17.5=6 -16.5=5.7 -15.5=5.2 -14.5=4.65 -13.5=4.25 -12.5=4 -11.5=3.7 -10.5=3.32 -9.5=3.05 -8.5=2.84 -7.5=2.58 -6.5=2.31 -5.5=2.18 -4.5=2.04 -3.5=1.9 -2.5=1.82 -1.5=1.72 +1.5=1.58 +2.5=1.49 +3.5=1.45 +4.5=1.38 +5.5=1.34 +6.5=1.3 +7.5=1.25 +8.5=1.2 +9.5=1.17 +10.5=1.14 +11.5=1.13 +12.5=1.11 +13.5=1.08 +14.5=1.06 +15.5=1.05 +16.5=1.04 +17.5=1.04 +18.5=1.03 +19.5=1.02 +20.5=1.02
+BRK@CHI|tot|Over|194.5=1.01 195.5=1.01 196.5=1.01 197.5=1.02 198.5=1.02 199.5=1.02 200.5=1.03 201.5=1.04 202.5=1.04 203.5=1.04 204.5=1.05 205.5=1.07 206.5=1.08 207.5=1.09 208.5=1.1 209.5=1.13 210.5=1.15 211.5=1.17 212.5=1.2 213.5=1.23 214.5=1.26 215.5=1.28 216.5=1.31 217.5=1.34 218.5=1.38 219.5=1.41 220.5=1.44 221.5=1.5 222.5=1.53 223.5=1.57 224.5=1.63 225.5=1.68 226.5=1.76 227.5=1.83 228.5=1.91 229.5=2 230.5=2.08 231.5=2.18 232.5=2.3 233.5=2.4 234.5=2.5 235.5=2.58 236.5=2.7 237.5=2.86 238.5=3 239.5=3.15 240.5=3.3 241.5=3.6 242.5=3.8 243.5=4 244.5=4.4 245.5=4.8 246.5=5 247.5=5.5
+BRK@CHI|tot|Under|209.5=5.8 210.5=5.3 211.5=4.8 212.5=4.4 213.5=4 214.5=3.85 215.5=3.6 216.5=3.35 217.5=3.2 218.5=3 219.5=2.86 220.5=2.74 221.5=2.58 222.5=2.5 223.5=2.4 224.5=2.3 225.5=2.18 226.5=2.08 227.5=1.98 228.5=1.91 229.5=1.82 230.5=1.76 231.5=1.68 232.5=1.63 233.5=1.57 234.5=1.53 235.5=1.5 236.5=1.45 237.5=1.41 238.5=1.38 239.5=1.34 240.5=1.32 241.5=1.28 242.5=1.26 243.5=1.23 244.5=1.2 245.5=1.17 246.5=1.16 247.5=1.14 248.5=1.12 249.5=1.1 250.5=1.08 251.5=1.07 252.5=1.07 253.5=1.05 254.5=1.05 255.5=1.04 256.5=1.04 257.5=1.03 258.5=1.02 259.5=1.02 260.5=1.02 261.5=1.02 262.5=1.02 263.5=1.01 264.5=1.01
+MIA@IND|sp|away|+27.5=1.02 +26.5=1.02 +25.5=1.02 +24.5=1.03 +23.5=1.04 +22.5=1.04 +21.5=1.05 +20.5=1.06 +19.5=1.08 +18.5=1.1 +17.5=1.11 +16.5=1.13 +15.5=1.14 +14.5=1.17 +13.5=1.2 +12.5=1.22 +11.5=1.28 +10.5=1.33 +9.5=1.38 +8.5=1.43 +7.5=1.51 +6.5=1.63 +5.5=1.7 +4.5=1.79 +3.5=1.92 +2.5=2.01 +1.5=2.15 -1.5=2.42 -2.5=2.68 -3.5=2.83 -4.5=3.12 -5.5=3.32 -6.5=3.7 -7.5=4.25 -8.5=4.65 -9.5=5.2 -10.5=5.4 -11.5=6 -12.5=6.5 -13.5=7.5 -14.5=8 -15.5=9.5 -16.5=9.5
+MIA@IND|sp|home|-23.5=9.5 -22.5=9.5 -21.5=8.5 -20.5=7.75 -19.5=6.5 -18.5=6 -17.5=5.9 -16.5=5.4 -15.5=5.2 -14.5=4.65 -13.5=4.25 -12.5=3.98 -11.5=3.45 -10.5=3.14 -9.5=2.89 -8.5=2.69 -7.5=2.44 -6.5=2.2 -5.5=2.07 -4.5=1.94 -3.5=1.81 -2.5=1.74 -1.5=1.65 +1.5=1.52 +2.5=1.43 +3.5=1.39 +4.5=1.33 +5.5=1.3 +6.5=1.25 +7.5=1.2 +8.5=1.17 +9.5=1.14 +10.5=1.13 +11.5=1.11 +12.5=1.08 +13.5=1.06 +14.5=1.05 +15.5=1.04 +16.5=1.04 +17.5=1.03 +18.5=1.02 +19.5=1.02 +20.5=1.02
+MIA@IND|tot|Over|200.5=1.01 201.5=1.01 202.5=1.02 203.5=1.02 204.5=1.02 205.5=1.03 206.5=1.03 207.5=1.04 208.5=1.04 209.5=1.05 210.5=1.07 211.5=1.08 212.5=1.09 213.5=1.1 214.5=1.13 215.5=1.15 216.5=1.17 217.5=1.18 218.5=1.22 219.5=1.24 220.5=1.26 221.5=1.3 222.5=1.33 223.5=1.36 224.5=1.38 225.5=1.43 226.5=1.49 227.5=1.52 228.5=1.57 229.5=1.61 230.5=1.68 231.5=1.72 232.5=1.78 233.5=1.85 234.5=1.93 235.5=2.02 236.5=2.12 237.5=2.22 238.5=2.32 239.5=2.42 240.5=2.52 241.5=2.6 242.5=2.74 243.5=2.86 244.5=3 245.5=3.2 246.5=3.35 247.5=3.6 248.5=3.8 249.5=4 250.5=4.4 251.5=4.7 252.5=5 253.5=5.4
+MIA@IND|tot|Under|214.5=5.8 215.5=5.3 216.5=4.9 217.5=4.7 218.5=4.2 219.5=3.9 220.5=3.7 221.5=3.4 222.5=3.25 223.5=3.05 224.5=2.96 225.5=2.76 226.5=2.62 227.5=2.54 228.5=2.42 229.5=2.32 230.5=2.2 231.5=2.12 232.5=2.04 233.5=1.94 234.5=1.88 235.5=1.79 236.5=1.72 237.5=1.67 238.5=1.61 239.5=1.57 240.5=1.53 241.5=1.5 242.5=1.44 243.5=1.41 244.5=1.38 245.5=1.34 246.5=1.31 247.5=1.28 248.5=1.26 249.5=1.23 250.5=1.2 251.5=1.18 252.5=1.16 253.5=1.14 254.5=1.12 255.5=1.1 256.5=1.08 257.5=1.08 258.5=1.07 259.5=1.05 260.5=1.04 261.5=1.04 262.5=1.03 263.5=1.03 264.5=1.02 265.5=1.02 266.5=1.02 267.5=1.02 268.5=1.02 269.5=1.01 270.5=1.01 271.5=1.01
+###FB
+game|player|odds
+CHO@TOR|Brandon Miller|8.50
+CHO@TOR|Naz Reid|9.00
+CHO@TOR|Grayson Allen|11.00
+CHO@TOR|Coby White|11.00
+CHO@TOR|Moussa Diabaté|11.50
+CHO@TOR|Jakob Poeltl|7.25
+CHO@TOR|Allen Graves|8.50
+CHO@TOR|Scottie Barnes|6.50
+CHO@TOR|Immanuel Quickley|7.50
+CHO@TOR|Ja'Kobe Walter|9.00
+GSW@NOP|Stephen Curry|5.60
+GSW@NOP|Charles Bassey|7.50
+GSW@NOP|Brandin Podziemski|7.25
+GSW@NOP|Yaxel Lendeborg|7.50
+GSW@NOP|Draymond Green|13.00
+GSW@NOP|Zion Williamson|8.25
+GSW@NOP|Jeremiah Fears|9.50
+GSW@NOP|Trey Murphy III|9.25
+GSW@NOP|Jalen Green|11.50
+GSW@NOP|Yves Missi|14.00
+BRK@CHI|Michael Porter Jr.|6.00
+BRK@CHI|Julius Randle|6.25
+BRK@CHI|Day'Ron Sharpe|9.25
+BRK@CHI|Mikel Brown Jr.|10.00
+BRK@CHI|Danny Wolf|13.00
+BRK@CHI|Jalen Smith|6.75
+BRK@CHI|Matas Buzelis|8.75
+BRK@CHI|Josh Giddey|10.00
+BRK@CHI|Buddy Hield|10.00
+BRK@CHI|Isaac Okoro|12.00
+MIA@IND|Bobby Portis|8.00
+MIA@IND|Bam Adebayo|6.00
+MIA@IND|Klay Thompson|8.75
+MIA@IND|Pelle Larsson|10.00
+MIA@IND|Davion Mitchell|9.75
+MIA@IND|Pascal Siakam|7.25
+MIA@IND|Ivica Zubac|8.75
+MIA@IND|Andrew Nembhard|9.00
+MIA@IND|Tyrese Haliburton|10.00
+MIA@IND|Aaron Nesmith|12.50
+###TT
+book|game|team|line|over|under
+Sportsbet|CHO@TOR|CHO|101.5|1.96|1.84
+Sportsbet|CHO@TOR|TOR|106.5|1.90|1.90
+Sportsbet|GSW@NOP|NOP|116.5|1.88|1.92
+Sportsbet|GSW@NOP|GSW|118.5|1.84|1.96
+Sportsbet|BRK@CHI|CHI|115.5|1.90|1.90
+Sportsbet|BRK@CHI|BRK|113.5|1.94|1.86
+Sportsbet|MIA@IND|IND|118.5|1.85|1.95
+Sportsbet|MIA@IND|MIA|115.5|1.90|1.90
+###PAIRS
+game|player|stat|line|over|under
+CHO@TOR|Scottie Barnes|P+A|30.5|1.80|1.96
+CHO@TOR|Scottie Barnes|P+R|31.5|1.80|1.96
+CHO@TOR|Scottie Barnes|R+A|11.5|1.72|2.08
+CHO@TOR|Brandon Miller|R+A|7.5|2.10|1.68
+CHO@TOR|Brandon Miller|P+R|24.5|1.96|1.80
+CHO@TOR|Brandon Miller|P+A|22.5|1.84|1.92
+CHO@TOR|Immanuel Quickley|P+R|21.5|1.89|1.87
+CHO@TOR|Immanuel Quickley|P+A|24.5|1.88|1.88
+CHO@TOR|Immanuel Quickley|R+A|10.5|1.93|1.83
+CHO@TOR|Coby White|P+R|21.5|1.90|1.85
+CHO@TOR|Coby White|P+A|22.5|1.96|1.80
+CHO@TOR|Coby White|R+A|6.5|1.74|2.05
+CHO@TOR|Grayson Allen|P+R|15.5|1.93|1.83
+CHO@TOR|Grayson Allen|P+A|15.5|1.96|1.80
+CHO@TOR|Ja'Kobe Walter|P+A|13.5|1.86|1.90
+CHO@TOR|Ja'Kobe Walter|P+R|15.5|1.88|1.88
+CHO@TOR|Jakob Poeltl|R+A|9.5|2.02|1.76
+CHO@TOR|Jakob Poeltl|P+R|17.5|1.92|1.85
+CHO@TOR|Jakob Poeltl|P+A|11.5|1.87|1.89
+CHO@TOR|Naz Reid|P+R|23.5|1.93|1.83
+CHO@TOR|Moussa Diabaté|P+R|18.5|1.96|1.80
+CHO@TOR|Naz Reid|R+A|9.5|1.80|1.96
+CHO@TOR|Naz Reid|P+A|18.5|1.96|1.80
+CHO@TOR|Collin Murray-Boyles|P+R|15.5|1.90|1.86
+CHO@TOR|Moussa Diabaté|P+A|10.5|1.83|1.93
+CHO@TOR|Moussa Diabaté|R+A|11.5|1.80|1.96
+CHO@TOR|Grant Williams|P+R|10.5|1.85|1.90
+CHO@TOR|Allen Graves|P+R|14.5|1.91|1.85
+CHO@TOR|Collin Murray-Boyles|P+A|11.5|1.87|1.89
+CHO@TOR|Collin Murray-Boyles|R+A|6.5|1.80|1.96
+GSW@NOP|Stephen Curry|R+A|6.5|1.72|2.08
+GSW@NOP|Stephen Curry|P+R|25.5|1.96|1.80
+GSW@NOP|Stephen Curry|P+A|26.5|1.96|1.80
+GSW@NOP|Brandin Podziemski|P+R|19.5|1.80|1.96
+GSW@NOP|Brandin Podziemski|P+A|18.5|1.80|1.96
+GSW@NOP|Brandin Podziemski|R+A|8.5|1.88|1.88
+GSW@NOP|Yaxel Lendeborg|P+A|23.5|1.96|1.80
+GSW@NOP|Yaxel Lendeborg|P+R|26.5|1.86|1.90
+GSW@NOP|Yaxel Lendeborg|R+A|10.5|1.84|1.92
+GSW@NOP|Charles Bassey|P+R|18.5|1.87|1.89
+GSW@NOP|Draymond Green|P+A|10.5|1.78|2.00
+GSW@NOP|Draymond Green|R+A|10.5|1.80|1.96
+GSW@NOP|Draymond Green|P+R|9.5|1.85|1.91
+GSW@NOP|De'Anthony Melton|R+A|6.5|1.87|1.89
+GSW@NOP|De'Anthony Melton|P+A|11.5|1.78|2.00
+GSW@NOP|De'Anthony Melton|P+R|12.5|1.96|1.80
+GSW@NOP|Zion Williamson|R+A|9.5|2.10|1.68
+GSW@NOP|Zion Williamson|P+R|26.5|1.80|1.96
+GSW@NOP|Zion Williamson|P+A|24.5|1.92|1.84
+GSW@NOP|Jeremiah Fears|P+A|22.5|1.86|1.90
+GSW@NOP|Jeremiah Fears|R+A|10.5|1.96|1.80
+GSW@NOP|Jeremiah Fears|P+R|20.5|1.80|1.96
+GSW@NOP|Trey Murphy III|P+R|22.5|1.96|1.80
+GSW@NOP|Trey Murphy III|R+A|7.5|1.78|2.00
+GSW@NOP|Trey Murphy III|P+A|20.5|1.96|1.80
+GSW@NOP|Jalen Green|R+A|6.5|2.10|1.68
+GSW@NOP|Jalen Green|P+R|15.5|1.80|1.96
+GSW@NOP|Jalen Green|P+A|15.5|1.80|1.96
+GSW@NOP|Yves Missi|P+R|12.5|1.96|1.80
+GSW@NOP|Saddiq Bey|P+R|17.5|1.90|1.86
+GSW@NOP|Derik Queen|P+R|15.5|1.80|1.96
+BRK@CHI|Matas Buzelis|P+R|24.5|1.80|1.96
+BRK@CHI|Matas Buzelis|P+A|21.5|1.92|1.84
+BRK@CHI|Josh Giddey|P+A|22.5|1.96|1.80
+BRK@CHI|Josh Giddey|R+A|15.5|1.74|2.05
+BRK@CHI|Josh Giddey|P+R|19.5|1.87|1.89
+BRK@CHI|Jalen Smith|P+R|23.5|1.96|1.80
+BRK@CHI|Jalen Smith|P+A|17.5|1.93|1.83
+BRK@CHI|Jalen Smith|R+A|10.5|1.96|1.80
+BRK@CHI|Buddy Hield|P+A|16.5|1.80|1.96
+BRK@CHI|Buddy Hield|P+R|18.5|1.90|1.86
+BRK@CHI|Buddy Hield|R+A|6.5|1.72|2.08
+BRK@CHI|Isaac Okoro|P+A|10.5|1.92|1.84
+BRK@CHI|Isaac Okoro|P+R|11.5|1.92|1.84
+BRK@CHI|Tre Jones|P+R|15.5|1.96|1.80
+BRK@CHI|Tre Jones|P+A|17.5|1.84|1.92
+BRK@CHI|Tre Jones|R+A|7.5|1.92|1.84
+BRK@CHI|Nic Claxton|P+R|11.5|1.80|1.96
+BRK@CHI|Michael Porter Jr.|P+A|23.5|1.80|1.96
+BRK@CHI|Michael Porter Jr.|R+A|9.5|1.83|1.93
+BRK@CHI|Michael Porter Jr.|P+R|28.5|1.87|1.89
+BRK@CHI|Julius Randle|P+A|27.5|1.87|1.89
+BRK@CHI|Julius Randle|R+A|10.5|1.74|2.05
+BRK@CHI|Julius Randle|P+R|28.5|1.86|1.90
+BRK@CHI|Mikel Brown Jr.|P+A|20.5|1.96|1.80
+BRK@CHI|Mikel Brown Jr.|R+A|6.5|1.68|2.10
+BRK@CHI|Mikel Brown Jr.|P+R|18.5|1.96|1.80
+BRK@CHI|Day'Ron Sharpe|P+R|20.5|1.96|1.80
+BRK@CHI|Day'Ron Sharpe|R+A|12.5|1.85|1.91
+BRK@CHI|Day'Ron Sharpe|P+A|15.5|1.90|1.86
+BRK@CHI|Danny Wolf|P+R|14.5|1.96|1.80
+BRK@CHI|Noah Clowney|P+R|12.5|1.87|1.89
+BRK@CHI|Noah Clowney|P+A|10.5|1.92|1.84
+BRK@CHI|Egor Demin|P+R|11.5|1.80|1.96
+BRK@CHI|Egor Demin|P+A|12.5|1.96|1.80
+MIA@IND|Tyrese Haliburton|R+A|9.5|1.80|1.96
+MIA@IND|Ivica Zubac|P+R|23.5|1.96|1.80
+MIA@IND|Kelly Oubre Jr.|P+A|13.5|2.00|1.78
+MIA@IND|Pascal Siakam|P+A|26.5|1.88|1.88
+MIA@IND|Aaron Nesmith|R+A|6.5|2.02|1.76
+MIA@IND|Kelly Oubre Jr.|P+R|15.5|1.80|1.96
+MIA@IND|Andrew Nembhard|P+R|17.5|1.90|1.86
+MIA@IND|Tyrese Haliburton|P+A|19.5|1.80|1.96
+MIA@IND|Andrew Nembhard|P+A|21.5|1.96|1.80
+MIA@IND|Obi Toppin|P+R|13.5|1.96|1.80
+MIA@IND|Ivica Zubac|R+A|12.5|1.80|1.96
+MIA@IND|Pascal Siakam|P+R|29.5|1.90|1.86
+MIA@IND|Aaron Nesmith|P+A|14.5|1.80|1.96
+MIA@IND|Andrew Nembhard|R+A|8.5|1.74|2.05
+MIA@IND|Ivica Zubac|P+A|14.5|1.90|1.86
+MIA@IND|Aaron Nesmith|P+R|16.5|1.80|1.96
+MIA@IND|Tyrese Haliburton|P+R|15.5|1.93|1.83
+MIA@IND|Pascal Siakam|R+A|9.5|1.74|2.05
+MIA@IND|Klay Thompson|R+A|4.5|1.68|2.10
+MIA@IND|Davion Mitchell|P+A|24.5|1.91|1.85
+MIA@IND|Bam Adebayo|R+A|14.5|1.74|2.05
+MIA@IND|Bam Adebayo|P+A|26.5|1.87|1.88
+MIA@IND|Klay Thompson|P+R|18.5|1.80|1.96
+MIA@IND|Bam Adebayo|P+R|32.5|1.84|1.92
+MIA@IND|Davion Mitchell|P+R|18.5|1.96|1.80
+MIA@IND|Davion Mitchell|R+A|12.5|1.96|1.80
+MIA@IND|Klay Thompson|P+A|18.5|1.87|1.89
+MIA@IND|Pelle Larsson|R+A|7.5|2.08|1.72
+MIA@IND|Pelle Larsson|P+A|14.5|1.78|2.00
+MIA@IND|Pelle Larsson|P+R|15.5|1.85|1.91
+###PAIRNAMES
+To Record 20+ Pts + Ast
+To Record 10+ Pts + Reb
+To Record 45+ Pts + Reb
+To Record 15+ Pts + Ast
+To Record 15+ Reb + Ast
+To Record 35+ Pts + Ast
+To Record 50+ Pts + Ast
+To Record 40+ Pts + Reb
+To Record 15+ Pts + Reb
+To Record 25+ Pts + Ast
+To Record 20+ Reb + Ast
+To Record 45+ Pts + Ast
+To Record 35+ Pts + Reb
+To Record 20+ Pts + Reb
+To Record 30+ Pts + Ast
+To Record 50+ Pts + Reb
+To Record 40+ Pts + Ast
+To Record 10+ Pts + Ast
+To Record 25+ Pts + Reb
+To Record 30+ Pts + Reb
+To Record 10+ Reb + Ast
+To Record 5+ Reb + Ast
+To Record 25+ Reb + Ast
+Alt Pts + Reb
+Alt Pts + Ast

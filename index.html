@@ -474,6 +474,23 @@ window.dash = (() => {
   .cp-more-item, a.cp-more-item, a.cp-more-item:visited { box-sizing: border-box; color: #F2F2F5 !important; text-decoration: none !important; }
   .cp-more-item b { display: block; font-weight: 700; color: #F2F2F5; } .cp-more-item span { color: #8C8C99; font-size: .8rem; } .cp-more-item i { color: #8C8C99; font-style: normal; font-size: 1.2rem; }
   .cp-more-item[hidden] { display: none; }
+  /* games tab clean-up (7 Dec 2026) */
+  #game-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding-bottom: 6px; scrollbar-width: none; }
+  #game-tabs::-webkit-scrollbar { display: none; }
+  #game-tabs .mb-tab { flex: 0 0 auto; white-space: nowrap; }
+  .g-sum { display: grid; gap: 10px; margin: 10px 0 12px; }
+  .g-lines { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .g-box { background: #141419; border: 1px solid #25252D; border-radius: 12px; padding: 11px 13px; }
+  .g-box .k { color: #8C8C99; font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; }
+  .g-box .v { font-size: 1.05rem; font-weight: 800; margin-top: 3px; }
+  .g-box .s { color: #A6A6B2; font-size: .8rem; margin-top: 2px; }
+  .g-box .gap-hi { color: #FF8A3D; }
+  .g-bets h3 { margin: 4px 0 6px; font-size: .95rem; }
+  .g-sched { color: #8C8C99; font-size: .8rem; }
+  details.g-more { margin-top: 12px; background: #101015; border: 1px solid #25252D; border-radius: 12px; padding: 10px 12px; }
+  details.g-more > summary { cursor: pointer; font-weight: 700; color: #F2F2F5; }
+  details.g-more[open] > summary { margin-bottom: 10px; }
+  #games .mb-card > details.mb-why { margin: -2px 0 8px; }
   details.mb-why { margin: 0 0 10px; } details.mb-why summary { color: #8C8C99; font-size: .82rem; cursor: pointer; }
 </style>
 
@@ -978,16 +995,8 @@ window.dash = (() => {
       <p class="mb-note">"Legs multiplied" is that bookie's single prices multiplied, what an ordinary multi of the legs would pay; a combo price at or above it means the bookie is not charging for the link. "His log %" is the same combo from his own recent games (recency-weighted) and "Last 10" how many of his last 10 games it landed: shown so you can see when his form disagrees with the bookie's lines (often a role or minutes change, which the bookie knows about). "Opp combos" is how often players clear combos against tonight's opponent compared with their usual (above 1 = more), from this season and last; it is context only, because the bookies' single lines already allow for the matchup. Build these at the bookie with Same Game Multi.</p>
     </div>
   </section>
-  </div>
-
-  <div class="cp-panel" data-panel="games" role="tabpanel" aria-label="Games" hidden>
-  <section class="mb-sec" aria-labelledby="tg-h">
-    <div class="cp-sub"><h2 class="cp-h" id="tg-h">Games</h2><p>Tap a game for its lines, injuries and starters. <a href="fair.html" style="color:#5B8CFF">Fair odds for every player →</a></p></div>
-    <div class="cp-glist" id="today-games" data-source="games history"></div>
-  </section>
-  <div class="cp-dsw" role="group" aria-label="Which day" hidden><button type="button" data-day="cur" aria-pressed="true">Today</button><button type="button" data-day="next" aria-pressed="false">Tomorrow</button></div>
   <section class="mb-sec" id="lines">
-    <h2 class="mb-h2">Model vs Sportsbet line</h2>
+    <h2 class="mb-h2">Model vs Sportsbet line, every game</h2>
     <p class="mb-note">Home team's expected winning margin and total points. Where the dots sit close, the market and the player-based model agree; a wide gap is either an edge or news the model doesn't have.</p>
     <div class="mb-grid">
       <div class="mb-card"><h3>Home margin (points)</h3>
@@ -1000,49 +1009,6 @@ window.dash = (() => {
         <div class="mb-chart" id="chart-total" data-source="games"></div></div>
     </div>
   </section>
-
-  <section class="mb-sec" id="games">
-    <h2 class="mb-h2">Game by game</h2>
-    <div class="mb-tabs" id="game-tabs" role="group" aria-label="Choose a game"></div>
-    <div class="mb-card" id="gnews-card"><h3 id="gnews-h">Lineup &amp; injury news</h3>
-      <p class="mb-note">From NBA.com and ESPN, picked up within a minute of being posted (starting fives are confirmed about 30 minutes before tip). Latest first; the line under an item says what it means for our bets.</p>
-      <div class="cp-news" id="news-list" data-source="lineup_news"></div>
-      <p class="mb-note" id="gnews-none" hidden>No lineup or injury news for this game today.</p></div>
-    <div class="mb-grid">
-      <div class="mb-card"><h3 id="team-h">Team ratings</h3>
-        <p class="mb-note">Points per 100 possessions. Net now = this season's results blended with the player-based rating for tonight's roster; injury adj = how much the listed absences cost.</p>
-        <div class="mb-scroll"><table class="mb-table" id="team-table" data-source="teams" data-row-key="team">
-          <thead><tr><th data-field="team">Team</th><th data-field="ortg" class="num">Off rtg</th><th data-field="drtg" class="num">Def rtg</th>
-            <th data-field="net" class="num">Net now</th><th data-field="old_net" class="num">Net before</th><th data-field="injury_adj" class="num">Injury adj</th></tr></thead>
-          <tbody></tbody></table></div></div>
-      <div class="mb-card"><h3>Injuries in these rotations</h3>
-        <p class="mb-note">Players with minutes this season who are out or day-to-day (ESPN). Day-to-day players are counted at half their minutes.</p>
-        <div class="mb-scroll"><table class="mb-table" id="inj-table" data-source="injuries" data-row-key="player">
-          <thead><tr><th data-field="player">Player</th><th data-field="team">Team</th><th data-field="pos">Pos</th><th data-field="status">Status</th>
-            <th data-field="mpg" class="num">Min/g</th><th data-field="bpm" class="num">BPM</th></tr></thead>
-          <tbody></tbody></table></div>
-        <p class="mb-note" id="inj-none" hidden>No listed injuries among players who have played this season.</p></div>
-    </div>
-    <div class="mb-card" id="stk-card"><h3 id="stk-h">Stackers</h3>
-      <p class="mb-note">Two rungs of one player's ladder in one Sportsbet Same Game Multi (e.g. 6+ and 8+ rebounds). It only wins if the <b>top</b> rung lands, so it is the same bet as the top rung, at Sportsbet's stacked price. Shown when the stack pays more than the top rung on its own. "Our chance" is the top rung's chance (Sportsbet's single with the margin taken off, averaged with our model when it prices that rung). Logged at 0u until stackers prove they beat the close. Sportsbet can void multis whose legs depend on each other, or cap the payout, so check the slip before betting.</p>
-      <div class="mb-scroll"><table class="mb-table" id="stk-table" data-row-key="rid">
-        <thead><tr><th>Verdict</th><th>Stack</th><th class="num">Stacked price</th><th class="num">Top rung alone</th><th class="num">Pays more</th><th class="num">Our chance %</th><th class="num">Value %</th><th>Slip</th></tr></thead>
-        <tbody></tbody></table></div>
-      <p class="mb-note" id="stk-none" hidden>No stackers priced for this game yet.</p></div>
-    <div class="mb-card" id="dvp-card"><h3 id="dvp-h">Defence vs position</h3>
-      <p class="mb-note">What each defence allows a game to each position (RotoWire, this season), ranked 1&ndash;30: 1 = allows the most. <span class="dvp-soft">Blue</span> = soft matchup (top 5), <span class="dvp-tough">orange</span> = tough (bottom 5). The model applies it to points, rebounds, P+R+A and threes.</p>
-      <div id="dvp-body"></div>
-      <p class="mb-note" id="dvp-none" hidden>No defence-vs-position data yet (it comes with the RotoWire step of each run).</p></div>
-    <div class="mb-card"><h3>Starting five, position by position</h3>
-      <p class="mb-note">Off/Def are each player's points produced / allowed per 100 possessions (this season blended with last). Edge (next to each team) = how that player should go attacking the opposing starter at his position: his offence above league average plus his opponent's defence above average. Positive (blue) favours him, negative (orange) favours the defender. Efficient low-usage bigs score high on Off, so read big-man edges with care.</p>
-      <div class="mb-scroll"><table class="mb-table" id="mu-table" data-source="matchups" data-row-key="key">
-        <thead><tr>
-          <th data-field="away_player" id="mu-away">Away</th><th data-field="away_pos">Pos</th><th data-field="away_status">Status</th><th data-field="away_off" class="num">Off</th><th data-field="away_def" class="num">Def</th><th data-field="away_bpm" class="num">BPM</th><th data-field="away_edge" class="num">Edge</th>
-          <th data-field="home_player" class="side" id="mu-home">Home</th><th data-field="home_pos">Pos</th><th data-field="home_status">Status</th><th data-field="home_off" class="num">Off</th><th data-field="home_def" class="num">Def</th><th data-field="home_bpm" class="num">BPM</th><th data-field="home_edge" class="num">Edge</th>
-        </tr></thead>
-        <tbody></tbody></table></div></div>
-  </section>
-
   <section class="mb-sec" id="usage">
     <h2 class="mb-h2">Player usage vs points, assists and rebounds</h2>
     <p class="mb-note">Usage % is the share of team plays a player finishes (shot, free throws or turnover) while on court. Across <span data-source="usage_fit" data-where="stat=pts" data-field="players" class="dash-skeleton">—</span> players with 20+ minutes a game, usage alone lines up with points per 36 minutes at r = <b data-source="usage_fit" data-where="stat=pts" data-field="correlation" class="dash-skeleton">—</b>; the rest is shooting efficiency. Assists track AST% (share of teammates' baskets he assisted) at r = <b data-source="usage_fit" data-where="stat=ast" data-field="correlation" class="dash-skeleton">—</b> and rebounds track TRB% at r = <b data-source="usage_fit" data-where="stat=reb" data-field="correlation" class="dash-skeleton">—</b>, so for assists and rebounds the questions are minutes and role, not luck.</p>
@@ -1072,6 +1038,60 @@ window.dash = (() => {
         <tbody></tbody></table></div>
     </div>
   </section>
+  </div>
+
+  <div class="cp-panel" data-panel="games" role="tabpanel" aria-label="Games" hidden>
+  <section class="mb-sec" aria-labelledby="tg-h">
+    <div class="cp-sub"><h2 class="cp-h" id="tg-h">Games</h2><p>Tap a game for its lines, injuries and starters. <a href="fair.html" style="color:#5B8CFF">Fair odds for every player →</a></p></div>
+    <div class="cp-glist" id="today-games" data-source="games history"></div>
+  </section>
+  <div class="cp-dsw" role="group" aria-label="Which day" hidden><button type="button" data-day="cur" aria-pressed="true">Today</button><button type="button" data-day="next" aria-pressed="false">Tomorrow</button></div>
+
+  <section class="mb-sec" id="games">
+    <h2 class="mb-h2" id="g-title">Game</h2>
+    <div class="mb-tabs" id="game-tabs" role="group" aria-label="Choose a game"></div>
+    <div class="g-sum" id="g-sum"></div>
+    <div class="mb-card" id="gnews-card"><h3 id="gnews-h">Lineup &amp; injury news</h3>
+      <p class="mb-note">From NBA.com and ESPN, picked up within a minute of being posted (starting fives are confirmed about 30 minutes before tip). Latest first; the line under an item says what it means for our bets.</p>
+      <div class="cp-news" id="news-list" data-source="lineup_news"></div>
+      <p class="mb-note" id="gnews-none" hidden>No lineup or injury news for this game today.</p></div>
+      <div class="mb-card" id="ginj-card"><h3>Injuries</h3>
+        <p class="mb-note">Players with minutes this season who are out or day-to-day (ESPN). Day-to-day players are counted at half their minutes.</p>
+        <div class="mb-scroll"><table class="mb-table" id="inj-table" data-source="injuries" data-row-key="player">
+          <thead><tr><th data-field="player">Player</th><th data-field="team">Team</th><th data-field="pos">Pos</th><th data-field="status">Status</th>
+            <th data-field="mpg" class="num">Min/g</th><th data-field="bpm" class="num">BPM</th></tr></thead>
+          <tbody></tbody></table></div>
+        <p class="mb-note" id="inj-none" hidden>No listed injuries among players who have played this season.</p></div>
+    <details class="g-more"><summary>Matchup detail: team ratings, defence vs position, starters by position</summary>
+      <div class="mb-card"><h3 id="team-h">Team ratings</h3>
+        <p class="mb-note">Points per 100 possessions. Net now = this season's results blended with the player-based rating for tonight's roster; injury adj = how much the listed absences cost.</p>
+        <div class="mb-scroll"><table class="mb-table" id="team-table" data-source="teams" data-row-key="team">
+          <thead><tr><th data-field="team">Team</th><th data-field="ortg" class="num">Off rtg</th><th data-field="drtg" class="num">Def rtg</th>
+            <th data-field="net" class="num">Net now</th><th data-field="old_net" class="num">Net before</th><th data-field="injury_adj" class="num">Injury adj</th></tr></thead>
+          <tbody></tbody></table></div></div>
+    <div class="mb-card" id="dvp-card"><h3 id="dvp-h">Defence vs position</h3>
+      <p class="mb-note">What each defence allows a game to each position (RotoWire, this season), ranked 1&ndash;30: 1 = allows the most. <span class="dvp-soft">Blue</span> = soft matchup (top 5), <span class="dvp-tough">orange</span> = tough (bottom 5). The model applies it to points, rebounds, P+R+A and threes.</p>
+      <div id="dvp-body"></div>
+      <p class="mb-note" id="dvp-none" hidden>No defence-vs-position data yet (it comes with the RotoWire step of each run).</p></div>
+    <div class="mb-card"><h3>Starting five, position by position</h3>
+      <p class="mb-note">Off/Def are each player's points produced / allowed per 100 possessions (this season blended with last). Edge (next to each team) = how that player should go attacking the opposing starter at his position: his offence above league average plus his opponent's defence above average. Positive (blue) favours him, negative (orange) favours the defender. Efficient low-usage bigs score high on Off, so read big-man edges with care.</p>
+      <div class="mb-scroll"><table class="mb-table" id="mu-table" data-source="matchups" data-row-key="key">
+        <thead><tr>
+          <th data-field="away_player" id="mu-away">Away</th><th data-field="away_pos">Pos</th><th data-field="away_status">Status</th><th data-field="away_off" class="num">Off</th><th data-field="away_def" class="num">Def</th><th data-field="away_bpm" class="num">BPM</th><th data-field="away_edge" class="num">Edge</th>
+          <th data-field="home_player" class="side" id="mu-home">Home</th><th data-field="home_pos">Pos</th><th data-field="home_status">Status</th><th data-field="home_off" class="num">Off</th><th data-field="home_def" class="num">Def</th><th data-field="home_bpm" class="num">BPM</th><th data-field="home_edge" class="num">Edge</th>
+        </tr></thead>
+        <tbody></tbody></table></div></div>
+    </details>
+  </section>
+  <div hidden>
+    <div class="mb-card" id="stk-card"><h3 id="stk-h">Stackers</h3>
+      <p class="mb-note">Two rungs of one player's ladder in one Sportsbet Same Game Multi (e.g. 6+ and 8+ rebounds). It only wins if the <b>top</b> rung lands, so it is the same bet as the top rung, at Sportsbet's stacked price. Shown when the stack pays more than the top rung on its own. "Our chance" is the top rung's chance (Sportsbet's single with the margin taken off, averaged with our model when it prices that rung). Logged at 0u until stackers prove they beat the close. Sportsbet can void multis whose legs depend on each other, or cap the payout, so check the slip before betting.</p>
+      <div class="mb-scroll"><table class="mb-table" id="stk-table" data-row-key="rid">
+        <thead><tr><th>Verdict</th><th>Stack</th><th class="num">Stacked price</th><th class="num">Top rung alone</th><th class="num">Pays more</th><th class="num">Our chance %</th><th class="num">Value %</th><th>Slip</th></tr></thead>
+        <tbody></tbody></table></div>
+      <p class="mb-note" id="stk-none" hidden>No stackers priced for this game yet.</p></div>
+  </div>
+
   </div>
 
   <div class="cp-panel" data-panel="method" role="tabpanel" aria-label="How it works" hidden>
@@ -2912,6 +2932,38 @@ window.dash = (() => {
   loadBU(); setInterval(loadBU, 5 * 60 * 1000);
   // collapse the long notes under each section heading into a "How to read this" line
   $$('.cp-panel .mb-note').forEach(n => { if (n.textContent.length < 260 || n.closest('details')) return; const d = document.createElement('details'); d.className = 'mb-why'; d.innerHTML = '<summary>How to read this</summary>'; n.parentNode.insertBefore(d, n); d.appendChild(n); });
+
+  // ---------- Games tab: title, line vs model, our bets on the game ----------
+  const NICK = { Hawks: 'ATL', Celtics: 'BOS', Nets: 'BRK', Hornets: 'CHO', Bulls: 'CHI', Cavaliers: 'CLE', Mavericks: 'DAL', Nuggets: 'DEN', Pistons: 'DET', Warriors: 'GSW', Rockets: 'HOU', Pacers: 'IND', Clippers: 'LAC', Lakers: 'LAL', Grizzlies: 'MEM', Heat: 'MIA', Bucks: 'MIL', Timberwolves: 'MIN', Pelicans: 'NOP', Knicks: 'NYK', Thunder: 'OKC', Magic: 'ORL', '76ers': 'PHI', Suns: 'PHO', 'Trail Blazers': 'POR', Kings: 'SAC', Spurs: 'SAS', Raptors: 'TOR', Jazz: 'UTA', Wizards: 'WAS' };
+  let gSig = '';
+  function enhanceGames() {
+    const sum = $('#g-sum'); if (!sum) return;
+    const on = document.querySelector('#game-tabs .mb-tab[aria-pressed="true"]');
+    if (!on) { if (gSig) { sum.innerHTML = ''; gSig = ''; } return; }
+    const [game, tip] = on.textContent.split(' · ');
+    const pick = (n) => { const d = window.dash && dash.data(n); return d && d.status === 'ok' ? d.data : []; };
+    const g = pick('games').concat(pick('games_next')).find(r => r.game === game);
+    const sig = game + '|' + (BU ? BU.length : 0) + '|' + (g ? g.line_total + g.model_total : '');
+    if (sig === gSig) return; gSig = sig;
+    $('#g-title').textContent = game + (tip ? ' · ' + tip : '');
+    if (!g) { sum.innerHTML = ''; return; }
+    const [aw, hm] = game.split(' @ ');
+    const side = (m) => { const n = Number(m); return n === 0 ? 'level' : (n > 0 ? hm : aw) + ' by ' + Math.abs(n).toFixed(1); };
+    const lh = Number(g.line_home_margin), mg = Number(g.model_home_margin) - lh, tg = Number(g.model_total) - Number(g.line_total);
+    const code = (NICK[aw] || aw) + '@' + (NICK[hm] || hm), dates = [(pick('meta')[0] || {}).date, (pick('meta_next')[0] || {}).date].filter(Boolean);
+    const B = pick('best').concat(pick('best_next')).filter(r => (r.view || 'best') === 'best' && r.game === game && Number(r.stake_pct) > 0 && r.verdict === 'Bet');
+    const U = (BU || []).filter(r => r.game === code && (!dates.length || dates.includes(r.date)));
+    const rows = B.map(r => `<div class="bu-bet"><div><div class="bu-pick">${esc(r.pick)}</div><div class="bu-meta">${esc(r.category)}</div></div><div class="bu-r"><div class="bu-odds">${num(r.odds).toFixed(2)}</div><div class="bu-meta">${esc(r.book)} · ${num(r.stake_pct)}u</div></div></div>`).join('') + U.map(card).join('');
+    sum.innerHTML = `<div class="g-lines">
+        <div class="g-box"><div class="k">Line</div><div class="v">${esc((lh >= 0 ? hm : aw) + ' −' + Math.abs(lh))}</div><div class="s">Model: ${esc(side(g.model_home_margin))} <span class="${Math.abs(mg) >= 3 ? 'gap-hi' : ''}">· ${Math.abs(mg).toFixed(1)} pts off</span></div></div>
+        <div class="g-box"><div class="k">Total</div><div class="v">${esc(g.line_total)}</div><div class="s">Model: ${esc(g.model_total)} <span class="${Math.abs(tg) >= 4 ? 'gap-hi' : ''}">· ${tg >= 0 ? '+' : '−'}${Math.abs(tg).toFixed(1)}</span></div></div>
+      </div>
+      ${g.schedule_note ? `<div class="g-sched">Schedule: ${esc(g.schedule_note)}</div>` : ''}
+      <div class="g-bets"><h3>Our bets on this game</h3>${rows || '<div class="bu-empty">No staked bets on this game.</div>'}</div>`;
+  }
+  setInterval(enhanceGames, 1500);
+  document.addEventListener('click', () => setTimeout(() => { gSig = ''; enhanceGames(); }, 80));
+  $$('#games .mb-card > p.mb-note:first-of-type').forEach(n => { if (n.closest('details.mb-why')) return; const d = document.createElement('details'); d.className = 'mb-why'; d.innerHTML = '<summary>What this shows</summary>'; n.parentNode.insertBefore(d, n); d.appendChild(n); });
   go(cur, true);
 })();
 </script>

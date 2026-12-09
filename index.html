@@ -2943,7 +2943,7 @@ window.dash = (() => {
     const [game, tip] = on.textContent.split(' · ');
     const pick = (n) => { const d = window.dash && dash.data(n); return d && d.status === 'ok' ? d.data : []; };
     const g = pick('games').concat(pick('games_next')).find(r => r.game === game);
-    const sig = game + '|' + (BU ? BU.length : 0) + '|' + (g ? g.line_total + g.model_total : '');
+    const sig = game + '|' + (BU ? BU.length : 0) + '|' + (g ? g.line_total + g.model_total : '') + '|' + pick('history').length;
     if (sig === gSig) return; gSig = sig;
     $('#g-title').textContent = game + (tip ? ' · ' + tip : '');
     if (!g) { sum.innerHTML = ''; return; }
@@ -2951,9 +2951,12 @@ window.dash = (() => {
     const side = (m) => { const n = Number(m); return n === 0 ? 'level' : (n > 0 ? hm : aw) + ' by ' + Math.abs(n).toFixed(1); };
     const lh = Number(g.line_home_margin), mg = Number(g.model_home_margin) - lh, tg = Number(g.model_total) - Number(g.line_total);
     const code = (NICK[aw] || aw) + '@' + (NICK[hm] || hm), dates = [(pick('meta')[0] || {}).date, (pick('meta_next')[0] || {}).date].filter(Boolean);
-    const B = pick('best').concat(pick('best_next')).filter(r => (r.view || 'best') === 'best' && r.game === game && Number(r.stake_pct) > 0 && r.verdict === 'Bet');
+    // the ledger is the truth of what is staked (best + best_next both hold the same slate after midnight, and a card can show a pick
+    // grade.py did not log) - one row per ledger bet on this game for the board's date(s)
+    const seen = new Set(), B = pick('history').filter(r => r.game === game && dates.includes(r.date) && Number(r.stake_u) > 0 && r.category !== 'Multi leg' && !seen.has(r.pick) && seen.add(r.pick));
     const U = (BU || []).filter(r => r.game === code && (!dates.length || dates.includes(r.date)));
-    const rows = B.map(r => `<div class="bu-bet"><div><div class="bu-pick">${esc(r.pick)}</div><div class="bu-meta">${esc(r.category)}</div></div><div class="bu-r"><div class="bu-odds">${num(r.odds).toFixed(2)}</div><div class="bu-meta">${esc(r.book)} · ${num(r.stake_pct)}u</div></div></div>`).join('') + U.map(card).join('');
+    const res = (r) => r.result === 'win' ? `<span class="bu-res bu-win">WON ${u(num(r.profit_u))}</span>` : r.result === 'loss' ? `<span class="bu-res bu-loss">LOST ${u(num(r.profit_u))}</span>` : (r.result && r.result !== 'pending') ? `<span class="bu-res bu-pend">${esc(r.result).toUpperCase()}</span>` : '';
+    const rows = B.map(r => `<div class="bu-bet"><div><div class="bu-pick">${esc(r.pick)}</div><div class="bu-meta">${esc(r.category)}${r.posted ? ' · ' + esc(String(r.posted).slice(11, 16)) : ''}</div></div><div class="bu-r"><div class="bu-odds">${num(r.odds).toFixed(2)}</div><div class="bu-meta">${esc(r.book)} · ${num(r.stake_u)}u</div>${res(r)}</div></div>`).join('') + U.map(card).join('');
     sum.innerHTML = `<div class="g-lines">
         <div class="g-box"><div class="k">Line</div><div class="v">${esc((lh >= 0 ? hm : aw) + ' −' + Math.abs(lh))}</div><div class="s">Model: ${esc(side(g.model_home_margin))} <span class="${Math.abs(mg) >= 3 ? 'gap-hi' : ''}">· ${Math.abs(mg).toFixed(1)} pts off</span></div></div>
         <div class="g-box"><div class="k">Total</div><div class="v">${esc(g.line_total)}</div><div class="s">Model: ${esc(g.model_total)} <span class="${Math.abs(tg) >= 4 ? 'gap-hi' : ''}">· ${tg >= 0 ? '+' : '−'}${Math.abs(tg).toFixed(1)}</span></div></div>

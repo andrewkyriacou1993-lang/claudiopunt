@@ -1,0 +1,608 @@
+###GAMES
+date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
+2026-12-11,11:10,New York Knicks,Charlotte Hornets,1.51,2.63,4.5,1.90,1.90,207.5,1.86,1.94
+2026-12-11,12:10,Toronto Raptors,Milwaukee Bucks,1.37,3.20,6.5,1.94,1.86,225.5,1.90,1.90
+2026-12-11,11:10,Indiana Pacers,Washington Wizards,1.52,2.62,5.5,1.85,1.95,232.5,1.91,1.89
+2026-12-11,11:40,Cleveland Cavaliers,Miami Heat,1.95,1.89,-1.5,1.94,1.86,236.5,1.90,1.90
+2026-12-11,14:10,Denver Nuggets,Golden State Warriors,1.88,1.96,1.5,1.85,1.95,231.5,1.90,1.90
+2026-12-11,11:40,New Orleans Pelicans,Brooklyn Nets,1.96,1.88,-1.5,1.95,1.85,230.5,1.87,1.93
+2026-12-11,14:10,Minnesota Timberwolves,Sacramento Kings,1.26,4.05,9.5,1.90,1.90,217.5,1.90,1.90
+2026-12-11,13:10,Oklahoma City Thunder,Phoenix Suns,1.66,2.27,2.5,1.95,1.85,221.5,1.95,1.86
+2026-12-11,14:10,Utah Jazz,Los Angeles Lakers,2.91,1.44,-6.5,1.90,1.90,223.5,1.95,1.86
+2026-12-11,11:10,Chicago Bulls,Orlando Magic,3.60,1.31,-8.5,1.94,1.86,221.5,1.90,1.90
+2026-12-11,14:40,Houston Rockets,Los Angeles Clippers,1.25,4.15,9.5,1.88,1.92,221.5,1.94,1.86
+2026-12-11,12:10,Portland Trail Blazers,Dallas Mavericks,1.98,1.86,-1.5,1.92,1.88,225.5,1.90,1.90
+2026-12-11,11:10,Detroit Pistons,Philadelphia 76ers,2.69,1.49,-5.5,1.90,1.90,214.5,1.89,1.91
+###PROPS
+game|player|stat|line|over|under
+NYK@CHO|Jalen Brunson|Points|26.5|1.80|1.96
+NYK@CHO|Karl-Anthony Towns|Points|20.5|1.90|1.86
+NYK@CHO|Mikal Bridges|Points|11.5|1.80|1.96
+NYK@CHO|Josh Hart|Points|9.5|1.78|2.00
+NYK@CHO|Jalen Brunson|Rebounds|2.5|1.56|2.30
+NYK@CHO|Karl-Anthony Towns|Rebounds|12.5|1.84|1.92
+NYK@CHO|Mikal Bridges|Rebounds|3.5|1.88|1.88
+NYK@CHO|Josh Hart|Rebounds|7.5|2.00|1.78
+NYK@CHO|Jalen Brunson|Assists|6.5|2.15|1.64
+NYK@CHO|Karl-Anthony Towns|Assists|4.5|2.30|1.56
+NYK@CHO|Mikal Bridges|Assists|2.5|1.68|2.10
+NYK@CHO|Josh Hart|Assists|4.5|1.72|2.08
+NYK@CHO|Jalen Brunson|Threes|2.5|2.00|1.78
+NYK@CHO|Karl-Anthony Towns|Threes|1.5|1.78|2.00
+NYK@CHO|Mikal Bridges|Threes|1.5|2.00|1.78
+NYK@CHO|Josh Hart|Threes|1.5|2.05|1.74
+NYK@CHO|Jalen Brunson|PRA|36.5|1.88|1.87
+NYK@CHO|Karl-Anthony Towns|PRA|37.5|1.88|1.88
+NYK@CHO|Mikal Bridges|PRA|18.5|1.84|1.92
+NYK@CHO|Josh Hart|PRA|22.5|1.84|1.92
+NYK@CHO|Brandon Miller|Points|18.5|1.87|1.89
+NYK@CHO|Coby White|Points|19.5|1.96|1.80
+NYK@CHO|Brandon Miller|Rebounds|3.5|1.64|2.15
+NYK@CHO|Coby White|Rebounds|3.5|2.15|1.64
+NYK@CHO|Brandon Miller|Assists|2.5|1.68|2.10
+NYK@CHO|Coby White|Assists|3.5|1.72|2.08
+NYK@CHO|Brandon Miller|Threes|2.5|1.78|2.00
+NYK@CHO|Coby White|Threes|2.5|2.02|1.76
+NYK@CHO|Brandon Miller|PRA|25.5|1.83|1.93
+NYK@CHO|Coby White|PRA|26.5|1.88|1.88
+NYK@CHO|Naz Reid|Points|15.5|1.91|1.85
+NYK@CHO|Naz Reid|Rebounds|7.5|2.10|1.68
+NYK@CHO|Naz Reid|Assists|2.5|2.45|1.50
+NYK@CHO|Naz Reid|Threes|1.5|1.58|2.25
+NYK@CHO|Naz Reid|PRA|24.5|1.80|1.96
+NYK@CHO|Grayson Allen|Points|11.5|1.90|1.86
+NYK@CHO|Grayson Allen|Rebounds|3.5|2.40|1.52
+NYK@CHO|Grayson Allen|Assists|2.5|1.64|2.15
+NYK@CHO|Grayson Allen|Threes|2.5|2.20|1.60
+NYK@CHO|Grayson Allen|PRA|17.5|1.83|1.93
+NYK@CHO|Moussa Diabaté|Points|7.5|1.80|1.96
+NYK@CHO|Moussa Diabaté|Rebounds|9.5|1.74|2.05
+NYK@CHO|Moussa Diabaté|Assists|2.5|2.45|1.50
+NYK@CHO|Moussa Diabaté|PRA|20.5|1.96|1.80
+IND@WAS|Tyrese Haliburton|Points|15.5|1.89|1.87
+IND@WAS|Tyrese Haliburton|Rebounds|3.5|2.15|1.64
+IND@WAS|Tyrese Haliburton|Assists|7.5|2.02|1.76
+IND@WAS|Tyrese Haliburton|Threes|2.5|2.25|1.58
+IND@WAS|Tyrese Haliburton|PRA|26.5|1.86|1.90
+IND@WAS|Pascal Siakam|Points|22.5|1.96|1.80
+IND@WAS|Pascal Siakam|Rebounds|6.5|2.15|1.64
+IND@WAS|Pascal Siakam|Assists|3.5|2.20|1.60
+IND@WAS|Pascal Siakam|Threes|1.5|1.85|1.91
+IND@WAS|Pascal Siakam|PRA|31.5|1.80|1.96
+IND@WAS|Anthony Davis|Points|24.5|1.86|1.90
+IND@WAS|Anthony Davis|Rebounds|11.5|2.02|1.76
+IND@WAS|Anthony Davis|Assists|2.5|2.02|1.76
+IND@WAS|Anthony Davis|PRA|38.5|1.86|1.90
+IND@WAS|AJ Dybantsa|Points|18.5|1.88|1.88
+IND@WAS|AJ Dybantsa|Rebounds|7.5|2.15|1.64
+IND@WAS|AJ Dybantsa|Assists|3.5|2.10|1.68
+IND@WAS|AJ Dybantsa|Threes|1.5|2.15|1.64
+IND@WAS|AJ Dybantsa|PRA|29.5|1.92|1.84
+IND@WAS|Trae Young|Points|15.5|1.89|1.87
+IND@WAS|Trae Young|Rebounds|2.5|2.08|1.72
+IND@WAS|Trae Young|Assists|8.5|2.10|1.68
+IND@WAS|Trae Young|Threes|1.5|1.52|2.40
+IND@WAS|Trae Young|PRA|26.5|1.89|1.87
+IND@WAS|Kyshawn George|Points|15.5|1.80|1.96
+IND@WAS|Kyshawn George|Rebounds|4.5|1.72|2.08
+IND@WAS|Kyshawn George|Assists|4.5|2.05|1.74
+IND@WAS|Kyshawn George|Threes|2.5|2.30|1.56
+IND@WAS|Kyshawn George|PRA|25.5|1.90|1.86
+IND@WAS|Andrew Nembhard|Points|13.5|1.80|1.96
+IND@WAS|Andrew Nembhard|Rebounds|2.5|1.88|1.88
+IND@WAS|Andrew Nembhard|Assists|5.5|1.74|2.05
+IND@WAS|Andrew Nembhard|Threes|1.5|1.80|1.96
+IND@WAS|Andrew Nembhard|PRA|22.5|1.90|1.86
+IND@WAS|Aaron Nesmith|Points|12.5|1.91|1.85
+IND@WAS|Aaron Nesmith|Rebounds|4.5|2.15|1.64
+IND@WAS|Aaron Nesmith|Assists|1.5|1.58|2.25
+IND@WAS|Aaron Nesmith|Threes|1.5|1.60|2.20
+IND@WAS|Aaron Nesmith|PRA|18.5|1.83|1.93
+IND@WAS|Ivica Zubac|Points|11.5|1.80|1.96
+IND@WAS|Ivica Zubac|Rebounds|10.5|1.80|1.96
+IND@WAS|Ivica Zubac|Assists|1.5|1.60|2.20
+IND@WAS|Ivica Zubac|PRA|24.5|1.86|1.89
+IND@WAS|Alex Sarr|Points|8.5|2.00|1.78
+IND@WAS|Alex Sarr|Rebounds|5.5|1.96|1.80
+IND@WAS|Kelly Oubre Jr.|Points|12.5|2.00|1.78
+IND@WAS|Kelly Oubre Jr.|Rebounds|4.5|2.20|1.60
+IND@WAS|Kelly Oubre Jr.|Threes|1.5|2.00|1.78
+IND@WAS|Bilal Coulibaly|Points|6.5|1.80|1.96
+IND@WAS|Bilal Coulibaly|Rebounds|3.5|1.90|1.86
+IND@WAS|Obi Toppin|Points|9.5|1.85|1.91
+IND@WAS|Obi Toppin|Rebounds|3.5|1.86|1.90
+IND@WAS|Obi Toppin|Threes|1.5|2.40|1.52
+NOP@BRK|Zion Williamson|Points|22.5|2.02|1.76
+NOP@BRK|Zion Williamson|Rebounds|6.5|2.20|1.60
+NOP@BRK|Zion Williamson|Assists|3.5|1.92|1.83
+NOP@BRK|Zion Williamson|PRA|31.5|1.80|1.96
+NOP@BRK|Trey Murphy III|Points|17.5|1.88|1.87
+NOP@BRK|Trey Murphy III|Rebounds|4.5|1.80|1.96
+NOP@BRK|Trey Murphy III|Assists|2.5|1.68|2.10
+NOP@BRK|Trey Murphy III|Threes|2.5|1.86|1.90
+NOP@BRK|Trey Murphy III|PRA|25.5|1.90|1.86
+NOP@BRK|Jeremiah Fears|Points|15.5|1.85|1.91
+NOP@BRK|Jeremiah Fears|Rebounds|4.5|2.08|1.72
+NOP@BRK|Jeremiah Fears|Assists|5.5|1.96|1.80
+NOP@BRK|Jeremiah Fears|Threes|1.5|2.25|1.58
+NOP@BRK|Jeremiah Fears|PRA|25.5|1.83|1.93
+NOP@BRK|Jalen Green|Points|13.5|1.96|1.80
+NOP@BRK|Jalen Green|Rebounds|2.5|1.64|2.15
+NOP@BRK|Jalen Green|Assists|2.5|2.10|1.68
+NOP@BRK|Jalen Green|Threes|1.5|2.05|1.74
+NOP@BRK|Jalen Green|PRA|18.5|1.80|1.96
+NOP@BRK|Saddiq Bey|Points|12.5|1.88|1.88
+NOP@BRK|Saddiq Bey|Rebounds|4.5|2.25|1.58
+NOP@BRK|Saddiq Bey|Assists|2.5|2.45|1.50
+NOP@BRK|Saddiq Bey|Threes|1.5|1.60|2.20
+NOP@BRK|Saddiq Bey|PRA|18.5|1.80|1.96
+NOP@BRK|Derik Queen|Points|9.5|1.96|1.80
+NOP@BRK|Derik Queen|Rebounds|5.5|1.76|2.02
+NOP@BRK|Derik Queen|Assists|1.5|1.64|2.15
+NOP@BRK|Derik Queen|PRA|17.5|1.96|1.80
+NOP@BRK|Herbert Jones|Points|5.5|1.80|1.96
+NOP@BRK|Herbert Jones|Rebounds|2.5|1.90|1.86
+NOP@BRK|Herbert Jones|Threes|0.5|1.50|2.45
+NOP@BRK|Michael Porter Jr.|Points|21.5|1.88|1.88
+NOP@BRK|Michael Porter Jr.|Rebounds|7.5|2.10|1.68
+NOP@BRK|Michael Porter Jr.|Assists|2.5|2.10|1.68
+NOP@BRK|Michael Porter Jr.|Threes|3.5|2.10|1.68
+NOP@BRK|Michael Porter Jr.|PRA|31.5|1.90|1.86
+NOP@BRK|Julius Randle|Points|22.5|1.83|1.93
+NOP@BRK|Julius Randle|Rebounds|6.5|1.96|1.80
+NOP@BRK|Julius Randle|Assists|4.5|1.68|2.10
+NOP@BRK|Julius Randle|Threes|1.5|1.78|2.00
+NOP@BRK|Julius Randle|PRA|34.5|1.87|1.89
+NOP@BRK|Mikel Brown Jr.|Points|15.5|1.89|1.87
+NOP@BRK|Mikel Brown Jr.|Rebounds|2.5|1.96|1.80
+NOP@BRK|Mikel Brown Jr.|Assists|4.5|1.87|1.89
+NOP@BRK|Mikel Brown Jr.|Threes|2.5|2.10|1.68
+NOP@BRK|Mikel Brown Jr.|PRA|22.5|1.80|1.96
+NOP@BRK|Day'Ron Sharpe|Points|10.5|1.74|2.05
+NOP@BRK|Day'Ron Sharpe|Rebounds|8.5|1.68|2.10
+NOP@BRK|Day'Ron Sharpe|Assists|3.5|1.56|2.30
+NOP@BRK|Day'Ron Sharpe|PRA|24.5|1.84|1.92
+NOP@BRK|Danny Wolf|Points|9.5|1.92|1.84
+NOP@BRK|Danny Wolf|Rebounds|5.5|1.72|2.08
+NOP@BRK|Danny Wolf|Assists|1.5|1.50|2.45
+NOP@BRK|Danny Wolf|Threes|1.5|1.80|1.96
+NOP@BRK|Danny Wolf|PRA|17.5|1.85|1.91
+NOP@BRK|Noah Clowney|Points|9.5|2.05|1.74
+NOP@BRK|Noah Clowney|Rebounds|4.5|2.25|1.58
+NOP@BRK|Noah Clowney|Assists|1.5|1.96|1.80
+NOP@BRK|Noah Clowney|Threes|1.5|2.05|1.74
+NOP@BRK|Noah Clowney|PRA|14.5|1.80|1.96
+NOP@BRK|Egor Demin|Points|8.5|1.84|1.92
+NOP@BRK|Egor Demin|Rebounds|2.5|2.15|1.64
+NOP@BRK|Egor Demin|Assists|2.5|1.74|2.05
+NOP@BRK|Egor Demin|Threes|1.5|1.80|1.96
+NOP@BRK|Egor Demin|PRA|13.5|1.80|1.96
+NOP@BRK|Keon Ellis|Points|5.5|1.96|1.80
+NOP@BRK|Keon Ellis|Threes|1.5|2.60|1.44
+OKC@PHO|Shai Gilgeous-Alexander|Points|30.5|1.93|1.83
+OKC@PHO|Shai Gilgeous-Alexander|Assists|5.5|1.86|1.90
+OKC@PHO|Shai Gilgeous-Alexander|Threes|2.5|2.60|1.45
+OKC@PHO|Devin Booker|Points|23.5|1.92|1.85
+OKC@PHO|Devin Booker|Assists|5.5|2.08|1.72
+OKC@PHO|Devin Booker|Threes|2.5|2.40|1.52
+OKC@PHO|Ajay Mitchell|Points|17.5|2.02|1.76
+OKC@PHO|Ajay Mitchell|Assists|4.5|2.30|1.56
+OKC@PHO|Ajay Mitchell|Threes|1.5|2.60|1.45
+OKC@PHO|Dillon Brooks|Points|15.5|1.84|1.92
+OKC@PHO|Dillon Brooks|Threes|1.5|1.64|2.15
+OKC@PHO|Jared McCain|Points|14.5|1.96|1.80
+OKC@PHO|Jared McCain|Threes|2.5|1.96|1.80
+OKC@PHO|Miles Bridges|Points|13.5|1.96|1.80
+OKC@PHO|Miles Bridges|Threes|1.5|1.84|1.92
+OKC@PHO|Alex Caruso|Points|9.5|2.02|1.76
+OKC@PHO|Alex Caruso|Threes|1.5|1.80|1.96
+OKC@PHO|Khaman Maluach|Points|8.5|1.90|1.86
+OKC@PHO|Khaman Maluach|Rebounds|7.5|1.92|1.84
+OKC@PHO|Isaiah Hartenstein|Points|8.5|1.96|1.80
+OKC@PHO|Isaiah Hartenstein|Rebounds|11.5|2.00|1.78
+OKC@PHO|Dejounte Murray|Points|10.5|1.89|1.87
+OKC@PHO|Dejounte Murray|Assists|4.5|1.87|1.89
+OKC@PHO|Miles Bridges|Rebounds|6.5|1.96|1.80
+OKC@PHO|Shai Gilgeous-Alexander|Rebounds|4.5|2.15|1.64
+OKC@PHO|S Gilgeous-Alexander|PRA|40.5|1.91|1.85
+OKC@PHO|Ajay Mitchell|Rebounds|3.5|1.64|2.15
+OKC@PHO|Ajay Mitchell|PRA|25.5|1.93|1.83
+OKC@PHO|Alex Caruso|Rebounds|3.5|1.78|2.00
+OKC@PHO|Dejounte Murray|Rebounds|3.5|1.64|2.15
+OKC@PHO|Dejounte Murray|PRA|19.5|1.80|1.96
+OKC@PHO|Dillon Brooks|Rebounds|3.5|1.90|1.86
+OKC@PHO|Devin Booker|Rebounds|3.5|2.15|1.64
+OKC@PHO|Devin Booker|PRA|32.5|1.92|1.84
+OKC@PHO|Isaiah Hartenstein|Assists|3.5|1.80|1.96
+OKC@PHO|Isaiah Hartenstein|PRA|23.5|1.90|1.86
+OKC@PHO|Alex Caruso|Assists|2.5|1.64|2.15
+OKC@PHO|Alex Caruso|PRA|15.5|1.80|1.96
+OKC@PHO|Jared McCain|Rebounds|3.5|2.10|1.68
+OKC@PHO|Collin Gillespie|Points|10.5|1.96|1.80
+OKC@PHO|Collin Gillespie|Rebounds|3.5|1.80|1.96
+OKC@PHO|Collin Gillespie|Assists|3.5|1.83|1.93
+OKC@PHO|Collin Gillespie|Threes|2.5|1.91|1.85
+OKC@PHO|Collin Gillespie|PRA|17.5|1.83|1.93
+OKC@PHO|Aday Mara|Points|10.5|1.80|1.96
+OKC@PHO|Aday Mara|Rebounds|8.5|2.05|1.74
+OKC@PHO|Aday Mara|Assists|1.5|1.83|1.93
+OKC@PHO|Aday Mara|PRA|21.5|1.96|1.80
+HOU@LAC|Alperen Sengun|Points|20.5|1.83|1.92
+HOU@LAC|Kevin Durant|Points|20.5|1.90|1.86
+HOU@LAC|Fred VanVleet|Points|12.5|1.96|1.80
+HOU@LAC|Alperen Sengun|Rebounds|8.5|1.68|2.10
+HOU@LAC|Kevin Durant|Rebounds|5.5|2.20|1.60
+HOU@LAC|Fred VanVleet|Rebounds|2.5|1.88|1.88
+HOU@LAC|Alperen Sengun|Assists|6.5|1.80|1.96
+HOU@LAC|Kevin Durant|Assists|3.5|1.96|1.80
+HOU@LAC|Fred VanVleet|Assists|5.5|2.25|1.58
+HOU@LAC|Kevin Durant|Threes|1.5|1.76|2.02
+HOU@LAC|Fred VanVleet|Threes|2.5|1.96|1.80
+HOU@LAC|Alperen Sengun|PRA|36.5|1.80|1.96
+HOU@LAC|Kevin Durant|PRA|29.5|1.93|1.83
+HOU@LAC|Fred VanVleet|PRA|20.5|1.96|1.80
+HOU@LAC|Brandon Ingram|Points|19.5|1.89|1.87
+HOU@LAC|Darius Garland|Points|18.5|2.00|1.78
+HOU@LAC|Brandon Ingram|Rebounds|5.5|2.08|1.72
+HOU@LAC|Darius Garland|Rebounds|2.5|2.15|1.64
+HOU@LAC|Brandon Ingram|Assists|3.5|1.72|2.08
+HOU@LAC|Darius Garland|Assists|6.5|1.96|1.80
+HOU@LAC|Brandon Ingram|Threes|1.5|1.91|1.85
+HOU@LAC|Darius Garland|Threes|2.5|2.15|1.64
+HOU@LAC|Brandon Ingram|PRA|28.5|1.80|1.96
+HOU@LAC|Darius Garland|PRA|27.5|1.96|1.80
+HOU@LAC|Amen Thompson|Points|16.5|2.02|1.76
+HOU@LAC|Amen Thompson|Rebounds|6.5|1.80|1.96
+HOU@LAC|Amen Thompson|Assists|3.5|2.08|1.72
+HOU@LAC|Amen Thompson|PRA|26.5|1.90|1.86
+HOU@LAC|Jabari Smith|Points|13.5|1.93|1.83
+HOU@LAC|Jabari Smith|Rebounds|6.5|2.15|1.64
+HOU@LAC|Jabari Smith|Threes|1.5|1.56|2.30
+HOU@LAC|Jabari Smith|PRA|21.5|1.90|1.85
+HOU@LAC|Brook Lopez|Points|10.5|2.08|1.72
+HOU@LAC|Brook Lopez|Rebounds|4.5|1.80|1.96
+HOU@LAC|Brook Lopez|Assists|1.5|2.05|1.74
+HOU@LAC|Brook Lopez|Threes|1.5|2.25|1.58
+HOU@LAC|Brook Lopez|PRA|16.5|1.90|1.86
+HOU@LAC|Rui Hachimura|Points|12.5|1.80|1.96
+HOU@LAC|Rui Hachimura|Rebounds|5.5|2.15|1.64
+HOU@LAC|Rui Hachimura|Threes|1.5|1.68|2.10
+HOU@LAC|Tari Eason|Points|8.5|1.86|1.90
+HOU@LAC|Tari Eason|Rebounds|5.5|2.10|1.68
+HOU@LAC|Tari Eason|Threes|1.5|2.90|1.36
+HOU@LAC|Derrick Jones Jr.|Points|8.5|1.90|1.86
+HOU@LAC|Derrick Jones Jr.|Rebounds|3.5|1.68|2.10
+HOU@LAC|Max Strus|Points|7.5|1.78|2.00
+HOU@LAC|Max Strus|Rebounds|3.5|1.58|2.25
+HOU@LAC|Max Strus|Assists|2.5|1.84|1.92
+HOU@LAC|Max Strus|Threes|1.5|1.90|1.86
+HOU@LAC|Max Strus|PRA|14.5|1.80|1.96
+###ALT
+game|player|stat|rungs
+NYK@CHO|Jalen Brunson|Threes|0.5=1.05 1.5=1.31 2.5=2 3.5=3.5 4.5=7.25 5.5=15 6.5=36
+NYK@CHO|Josh Hart|Threes|0.5=1.2 1.5=2.05 2.5=4.4 3.5=10.5 4.5=26
+NYK@CHO|Karl-Anthony Towns|Threes|0.5=1.14 1.5=1.77 2.5=3.4 3.5=7.5 4.5=18
+NYK@CHO|Mikal Bridges|Threes|0.5=1.19 1.5=2 2.5=4.2 3.5=10 4.5=23
+NYK@CHO|Brandon Miller|Threes|0.5=1.04 1.5=1.24 2.5=1.78 3.5=2.95 4.5=5.5 5.5=11 6.5=23
+NYK@CHO|Coby White|Threes|0.5=1.05 1.5=1.33 2.5=2 3.5=3.5 4.5=6.75 5.5=14 6.5=34
+NYK@CHO|Grayson Allen|Threes|0.5=1.07 1.5=1.41 2.5=2.2 3.5=4.1 4.5=8.25 5.5=17
+NYK@CHO|Naz Reid|Threes|0.5=1.11 1.5=1.6 2.5=2.85 3.5=6 4.5=13 5.5=31
+TOR@MIL|Immanuel Quickley|Threes|0.5=1.04 1.5=1.25
+TOR@MIL|Ja'Kobe Walter|Threes|0.5=1.09 1.5=1.54
+TOR@MIL|RJ Barrett|Threes|0.5=1.3 1.5=2.5
+TOR@MIL|Scottie Barnes|Threes|0.5=1.39 1.5=2.9
+TOR@MIL|Jaime Jaquez Jr.|Threes|0.5=1.36 1.5=2.7
+TOR@MIL|Kel'el Ware|Threes|0.5=1.38 1.5=2.75
+TOR@MIL|Kyle Kuzma|Threes|0.5=1.2 1.5=2.03
+TOR@MIL|Ousmane Dieng|Threes|0.5=1.34 1.5=2.6
+TOR@MIL|Ryan Rollins|Threes|0.5=1.09 1.5=1.54
+TOR@MIL|Tyler Herro|Threes|0.5=1.05 1.5=1.33
+IND@WAS|Aaron Nesmith|Threes|0.5=1.11 1.5=1.61 2.5=2.85 3.5=5.8 4.5=13 5.5=31
+IND@WAS|Andrew Nembhard|Threes|0.5=1.16 1.5=1.82 2.5=3.5 3.5=7.75 4.5=18
+IND@WAS|Kelly Oubre Jr.|Threes|0.5=1.2 1.5=2 2.5=4.1 3.5=9.5 4.5=23
+IND@WAS|Obi Toppin|Threes|0.5=1.31 1.5=2.4 2.5=5 3.5=10.5 4.5=21
+IND@WAS|Pascal Siakam|Threes|0.5=1.16 1.5=1.86 2.5=3.7 3.5=8.5 4.5=19
+IND@WAS|Tyrese Haliburton|Threes|0.5=1.07 1.5=1.43 2.5=2.25 3.5=4 4.5=7.5 5.5=14 6.5=26
+IND@WAS|AJ Dybantsa|Threes|0.5=1.24 1.5=2.2 2.5=4.9 3.5=12.5
+IND@WAS|Anthony Davis|Threes|0.5=1.97 1.5=6.25
+IND@WAS|Bilal Coulibaly|Threes|0.5=1.58 1.5=3.6
+IND@WAS|Kyshawn George|Threes|0.5=1.07 1.5=1.42 2.5=2.3 3.5=4.4 4.5=9.25 5.5=21
+IND@WAS|Trae Young|Threes|0.5=1.09 1.5=1.53 2.5=2.6 3.5=5.25 4.5=11 5.5=23
+CLE@MIA|Donovan Mitchell|Threes|0.5=1.04 1.5=1.29
+CLE@MIA|Evan Mobley|Threes|0.5=1.42 1.5=3.05
+CLE@MIA|James Harden|Threes|0.5=1.05 1.5=1.3
+CLE@MIA|Jaylon Tyson|Threes|0.5=1.17 1.5=1.86
+CLE@MIA|Peyton Watson|Threes|0.5=1.2 1.5=2.03
+CLE@MIA|Sam Merrill|Threes|0.5=1.12 1.5=1.64
+CLE@MIA|Bam Adebayo|Threes|0.5=1.33 1.5=2.55
+CLE@MIA|Davion Mitchell|Threes|0.5=1.1 1.5=1.59
+CLE@MIA|Klay Thompson|Threes|0.5=1.02 1.5=1.12
+CLE@MIA|Pelle Larsson|Threes|0.5=1.33 1.5=2.6
+DEN@GSW|Aaron Gordon|Threes|0.5=1.31 1.5=2.5
+DEN@GSW|Cam Johnson|Threes|0.5=1.09 1.5=1.54
+DEN@GSW|Christian Braun|Threes|0.5=1.29 1.5=2.3
+DEN@GSW|Jamal Murray|Threes|0.5=1.04 1.5=1.23
+DEN@GSW|Julian Strawther|Threes|0.5=1.29 1.5=2.2
+DEN@GSW|Nikola Jokic|Threes|0.5=1.22 1.5=2.12
+DEN@GSW|Brandin Podziemski|Threes|0.5=1.06 1.5=1.37
+DEN@GSW|De'Anthony Melton|Threes|0.5=1.21 1.5=2.03
+DEN@GSW|Gui Santos|Threes|0.5=1.52 1.5=3.45
+DEN@GSW|Stephen Curry|Threes|0.5=1.01 1.5=1.08
+DEN@GSW|Yaxel Lendeborg|Threes|0.5=1.16 1.5=1.82
+NOP@BRK|Herbert Jones|Threes|0.5=1.53 1.5=3.35
+NOP@BRK|Jalen Green|Threes|0.5=1.21 1.5=2.03 2.5=4 3.5=9 4.5=19
+NOP@BRK|Jeremiah Fears|Threes|0.5=1.29 1.5=2.3 2.5=5.1 3.5=13
+NOP@BRK|Saddiq Bey|Threes|0.5=1.11 1.5=1.61 2.5=2.75 3.5=5.6 4.5=12 5.5=26
+NOP@BRK|Trey Murphy III|Threes|0.5=1.04 1.5=1.27 2.5=1.86 3.5=3.05 4.5=5.5 5.5=11 6.5=21
+NOP@BRK|Danny Wolf|Threes|0.5=1.16 1.5=1.83 2.5=3.5 3.5=7.5 4.5=17
+NOP@BRK|Egor Demin|Threes|0.5=1.17 1.5=1.82 2.5=3.35 3.5=7 4.5=15
+NOP@BRK|Julius Randle|Threes|0.5=1.14 1.5=1.77 2.5=3.3 3.5=7.25 4.5=17
+NOP@BRK|Keon Ellis|Threes|0.5=1.38 1.5=2.65 2.5=5.9 3.5=13
+NOP@BRK|Michael Porter Jr.|Threes|0.5=1.02 1.5=1.12 2.5=1.42 3.5=2.08 4.5=3.4 5.5=6 6.5=11 7.5=21 8.5=51
+NOP@BRK|Mikel Brown Jr.|Threes|0.5=1.06 1.5=1.37 2.5=2.1 3.5=3.75 4.5=7.5 5.5=15 6.5=34
+NOP@BRK|Noah Clowney|Threes|0.5=1.21 1.5=2.05 2.5=4.2 3.5=10 4.5=23
+MIN@SAC|Ayo Dosunmu|Threes|0.5=1.07 1.5=1.45
+MIN@SAC|Bones Hyland|Threes|0.5=1.04 1.5=1.23
+MIN@SAC|Jaden McDaniels|Threes|0.5=1.17 1.5=1.82
+MIN@SAC|Jonathan Kuminga|Threes|0.5=1.18 1.5=1.98
+MIN@SAC|Terrence Shannon Jr.|Threes|0.5=1.18 1.5=1.91
+MIN@SAC|Darius Acuff Jr.|Threes|0.5=1.03 1.5=1.22
+MIN@SAC|De'Andre Hunter|Threes|0.5=1.11 1.5=1.63
+MIN@SAC|Keegan Murray|Threes|0.5=1.2 1.5=2
+OKC@PHO|Ajay Mitchell|Threes|0.5=1.34 1.5=2.6 2.5=6.5 3.5=17
+OKC@PHO|Alex Caruso|Threes|0.5=1.15 1.5=1.82 2.5=3.45 3.5=7.75 4.5=18
+OKC@PHO|Jared McCain|Threes|0.5=1.04 1.5=1.32 2.5=1.96 3.5=3.4 4.5=6.5 5.5=14 6.5=31
+OKC@PHO|Shai Gilgeous-Alexander|Threes|0.5=1.08 1.5=1.52 2.5=2.6 3.5=5.25 4.5=11.5 5.5=26
+OKC@PHO|Collin Gillespie|Threes|0.5=1.05 1.5=1.3 2.5=1.91 3.5=3.3 4.5=6.25 5.5=13 6.5=26
+OKC@PHO|Dejounte Murray|Threes|0.5=1.47 1.5=3.2 3.5=18
+OKC@PHO|Devin Booker|Threes|0.5=1.07 1.5=1.46 2.5=2.4 3.5=4.8 4.5=10 5.5=23
+OKC@PHO|Dillon Brooks|Threes|0.5=1.12 1.5=1.65 2.5=3 3.5=6.25 4.5=14
+OKC@PHO|Miles Bridges|Threes|0.5=1.17 1.5=1.85 2.5=3.6 3.5=8 4.5=19
+UTA@LAL|Austin Reaves|Threes|0.5=1.03 1.5=1.23
+UTA@LAL|Quentin Grimes|Threes|0.5=1.13 1.5=1.75
+CHI@ORL|Isaac Okoro|Threes|0.5=1.36 1.5=2.75
+CHI@ORL|Jalen Smith|Threes|0.5=1.1 1.5=1.58
+CHI@ORL|Josh Giddey|Threes|0.5=1.25 1.5=2.2
+CHI@ORL|Matas Buzelis|Threes|0.5=1.07 1.5=1.42
+CHI@ORL|Norman Powell|Threes|0.5=1.1 1.5=1.53
+CHI@ORL|Anthony Black|Threes|0.5=1.28 1.5=2.35
+CHI@ORL|Desmond Bane|Threes|0.5=1.01 1.5=1.1
+CHI@ORL|Franz Wagner|Threes|0.5=1.22 1.5=2.15
+CHI@ORL|Jalen Suggs|Threes|0.5=1.16 1.5=1.86
+CHI@ORL|Tristan da Silva|Threes|0.5=1.03 1.5=1.22
+CHI@ORL|Wendell Carter Jr.|Threes|0.5=1.6 1.5=3.9
+HOU@LAC|Fred VanVleet|Threes|0.5=1.04 1.5=1.29 2.5=1.95 3.5=3.4 4.5=6.75 5.5=14 6.5=31
+HOU@LAC|Jabari Smith|Threes|0.5=1.1 1.5=1.56 2.5=2.75 3.5=5.7 4.5=13 5.5=31
+HOU@LAC|Kevin Durant|Threes|0.5=1.13 1.5=1.76 2.5=3.4 3.5=7.75 4.5=19
+HOU@LAC|Tari Eason|Threes|0.5=1.4 1.5=2.9 3.5=17
+HOU@LAC|Brandon Ingram|Threes|0.5=1.17 1.5=1.91 2.5=3.8 3.5=8.75 4.5=21
+HOU@LAC|Brook Lopez|Threes|0.5=1.27 1.5=2.25 2.5=5.2 3.5=13
+HOU@LAC|Darius Garland|Threes|0.5=1.06 1.5=1.39 2.5=2.18 3.5=4 4.5=8.25 5.5=17
+HOU@LAC|Derrick Jones Jr.|Threes|0.5=1.46 1.5=3.25
+HOU@LAC|Max Strus|Threes|0.5=1.18 1.5=1.9 2.5=3.75 3.5=8 4.5=18
+HOU@LAC|Rui Hachimura|Threes|0.5=1.13 1.5=1.68 2.5=3.1 3.5=6.5 4.5=14
+POR@DAL|Deni Avdija|Threes|0.5=1.09 1.5=1.52
+POR@DAL|Donovan Clingan|Threes|0.5=1.44 1.5=3.1
+POR@DAL|Ja Morant|Threes|0.5=1.15 1.5=1.78
+POR@DAL|Scoot Henderson|Threes|0.5=1.09 1.5=1.53
+POR@DAL|Sidy Cissoko|Threes|0.5=1.22 1.5=2.12
+POR@DAL|Toumani Camara|Threes|0.5=1.04 1.5=1.28
+POR@DAL|Caleb Martin|Threes|0.5=1.47 1.5=3.2
+POR@DAL|Cooper Flagg|Threes|0.5=1.14 1.5=1.79
+POR@DAL|Kyrie Irving|Threes|0.5=1.03 1.5=1.21
+POR@DAL|P.J. Washington|Threes|0.5=1.1 1.5=1.61
+POR@DAL|Zaccharie Risacher|Threes|0.5=1.43 1.5=3.05
+DET@PHI|Daniss Jenkins|Threes|0.5=1.14 1.5=1.77
+DET@PHI|Duncan Robinson|Threes|0.5=1.03 1.5=1.21
+DET@PHI|Isaiah Joe|Threes|0.5=1.02 1.5=1.12
+DET@PHI|John Collins|Threes|0.5=1.23 1.5=2.1
+DET@PHI|Kevin Huerter|Threes|0.5=1.25 1.5=2.2
+DET@PHI|Anfernee Simons|Threes|0.5=1.12 1.5=1.65
+DET@PHI|Joel Embiid|Threes|0.5=1.52 1.5=3.5
+DET@PHI|Kentavious Caldwell-Pope|Threes|0.5=1.44 1.5=3
+DET@PHI|LeBron James|Threes|0.5=1.24 1.5=2.2
+DET@PHI|Tyrese Maxey|Threes|0.5=1.08 1.5=1.49
+DET@PHI|VJ Edgecombe|Threes|0.5=1.15 1.5=1.81
+###GALT
+game|kind|side|rungs
+
+###FB
+game|player|odds
+OKC@PHO|Devin Booker|6.00
+OKC@PHO|Miles Bridges|8.50
+HOU@LAC|Alperen Sengun|7.00
+HOU@LAC|Amen Thompson|9.50
+HOU@LAC|Kevin Durant|9.50
+HOU@LAC|Jabari Smith|10.50
+HOU@LAC|Fred VanVleet|13.00
+HOU@LAC|Brandon Ingram|6.75
+HOU@LAC|Brook Lopez|7.50
+HOU@LAC|Darius Garland|7.75
+HOU@LAC|Rui Hachimura|8.00
+HOU@LAC|Derrick Jones Jr.|12.00
+###TT
+book|game|team|line|over|under
+
+###PAIRS
+game|player|stat|line|over|under
+NYK@CHO|Jalen Brunson|P+A|33.5|1.93|1.83
+NYK@CHO|Karl-Anthony Towns|P+A|24.5|1.84|1.92
+NYK@CHO|Mikal Bridges|P+A|14.5|1.80|1.96
+NYK@CHO|Josh Hart|P+A|14.5|1.76|2.02
+NYK@CHO|Jalen Brunson|P+R|30.5|1.96|1.80
+NYK@CHO|Karl-Anthony Towns|P+R|33.5|1.92|1.84
+NYK@CHO|Mikal Bridges|P+R|15.5|1.84|1.92
+NYK@CHO|Josh Hart|P+R|17.5|1.87|1.89
+NYK@CHO|Jalen Brunson|R+A|9.5|2.05|1.74
+NYK@CHO|Karl-Anthony Towns|R+A|16.5|1.80|1.96
+NYK@CHO|Mikal Bridges|R+A|6.5|1.90|1.86
+NYK@CHO|Josh Hart|R+A|12.5|1.93|1.83
+NYK@CHO|Brandon Miller|P+A|21.5|1.87|1.89
+NYK@CHO|Coby White|P+A|23.5|1.96|1.80
+NYK@CHO|Brandon Miller|P+R|22.5|1.84|1.92
+NYK@CHO|Coby White|P+R|22.5|1.88|1.87
+NYK@CHO|Brandon Miller|R+A|6.5|1.72|2.08
+NYK@CHO|Coby White|R+A|7.5|2.10|1.68
+NYK@CHO|Naz Reid|P+A|17.5|1.85|1.91
+NYK@CHO|Naz Reid|P+R|22.5|1.83|1.93
+NYK@CHO|Naz Reid|R+A|9.5|2.00|1.78
+NYK@CHO|Grayson Allen|P+A|14.5|1.87|1.89
+NYK@CHO|Grayson Allen|P+R|14.5|1.86|1.90
+NYK@CHO|Grayson Allen|R+A|5.5|1.64|2.15
+NYK@CHO|Moussa Diabaté|P+A|10.5|2.05|1.74
+NYK@CHO|Moussa Diabaté|P+R|17.5|1.80|1.96
+NYK@CHO|Moussa Diabaté|R+A|11.5|1.72|2.08
+IND@WAS|Tyrese Haliburton|P+A|23.5|1.92|1.84
+IND@WAS|Tyrese Haliburton|P+R|18.5|1.83|1.93
+IND@WAS|Tyrese Haliburton|R+A|10.5|1.87|1.89
+IND@WAS|Pascal Siakam|P+A|25.5|1.87|1.89
+IND@WAS|Pascal Siakam|P+R|28.5|1.89|1.87
+IND@WAS|Pascal Siakam|R+A|9.5|1.96|1.80
+IND@WAS|Anthony Davis|P+A|27.5|1.92|1.84
+IND@WAS|Anthony Davis|P+R|36.5|1.96|1.80
+IND@WAS|Anthony Davis|R+A|13.5|1.80|1.96
+IND@WAS|AJ Dybantsa|P+A|21.5|1.80|1.96
+IND@WAS|AJ Dybantsa|P+R|25.5|1.80|1.96
+IND@WAS|AJ Dybantsa|R+A|10.5|1.93|1.83
+IND@WAS|Trae Young|P+A|23.5|1.80|1.96
+IND@WAS|Trae Young|P+R|17.5|1.80|1.96
+IND@WAS|Trae Young|R+A|10.5|1.80|1.96
+IND@WAS|Kyshawn George|P+A|20.5|1.92|1.84
+IND@WAS|Kyshawn George|P+R|20.5|1.80|1.96
+IND@WAS|Kyshawn George|R+A|9.5|1.96|1.80
+IND@WAS|Andrew Nembhard|P+A|19.5|1.83|1.93
+IND@WAS|Andrew Nembhard|P+R|16.5|1.90|1.86
+IND@WAS|Andrew Nembhard|R+A|8.5|1.90|1.86
+IND@WAS|Aaron Nesmith|P+A|14.5|1.89|1.87
+IND@WAS|Aaron Nesmith|P+R|16.5|1.85|1.91
+IND@WAS|Aaron Nesmith|R+A|6.5|2.10|1.68
+IND@WAS|Ivica Zubac|P+A|13.5|1.83|1.93
+IND@WAS|Ivica Zubac|P+R|22.5|1.86|1.90
+IND@WAS|Ivica Zubac|R+A|12.5|1.80|1.93
+IND@WAS|Alex Sarr|P+R|13.5|1.80|1.96
+IND@WAS|Kelly Oubre Jr.|P+R|16.5|1.92|1.84
+IND@WAS|Bilal Coulibaly|P+R|10.5|1.88|1.88
+IND@WAS|Obi Toppin|P+R|13.5|1.89|1.87
+NOP@BRK|Zion Williamson|P+A|25.5|1.86|1.90
+NOP@BRK|Zion Williamson|P+R|28.5|1.96|1.80
+NOP@BRK|Zion Williamson|R+A|9.5|1.84|1.92
+NOP@BRK|Trey Murphy III|P+A|20.5|1.88|1.88
+NOP@BRK|Trey Murphy III|P+R|22.5|1.90|1.86
+NOP@BRK|Trey Murphy III|R+A|7.5|1.80|1.96
+NOP@BRK|Jeremiah Fears|P+A|21.5|1.93|1.83
+NOP@BRK|Jeremiah Fears|P+R|20.5|1.96|1.80
+NOP@BRK|Jeremiah Fears|R+A|9.5|1.76|2.02
+NOP@BRK|Jalen Green|P+A|15.5|1.80|1.96
+NOP@BRK|Jalen Green|P+R|16.5|1.90|1.86
+NOP@BRK|Jalen Green|R+A|5.5|2.00|1.78
+NOP@BRK|Saddiq Bey|P+A|14.5|1.80|1.96
+NOP@BRK|Saddiq Bey|P+R|16.5|1.80|1.96
+NOP@BRK|Saddiq Bey|R+A|6.5|2.08|1.72
+NOP@BRK|Derik Queen|P+A|11.5|1.96|1.80
+NOP@BRK|Derik Queen|P+R|15.5|1.96|1.80
+NOP@BRK|Derik Queen|R+A|7.5|1.80|1.96
+NOP@BRK|Herbert Jones|P+R|8.5|1.84|1.92
+NOP@BRK|Michael Porter Jr.|P+A|23.5|1.80|1.96
+NOP@BRK|Michael Porter Jr.|P+R|28.5|1.80|1.96
+NOP@BRK|Michael Porter Jr.|R+A|9.5|1.85|1.91
+NOP@BRK|Julius Randle|P+A|27.5|1.80|1.96
+NOP@BRK|Julius Randle|P+R|29.5|1.89|1.87
+NOP@BRK|Julius Randle|R+A|11.5|1.89|1.87
+NOP@BRK|Mikel Brown Jr.|P+A|20.5|1.92|1.84
+NOP@BRK|Mikel Brown Jr.|P+R|18.5|1.96|1.80
+NOP@BRK|Mikel Brown Jr.|R+A|7.5|2.10|1.68
+NOP@BRK|Day'Ron Sharpe|P+A|15.5|1.91|1.85
+NOP@BRK|Day'Ron Sharpe|P+R|20.5|1.91|1.85
+NOP@BRK|Day'Ron Sharpe|R+A|13.5|1.92|1.84
+NOP@BRK|Danny Wolf|P+A|11.5|1.87|1.89
+NOP@BRK|Danny Wolf|P+R|15.5|1.90|1.86
+NOP@BRK|Danny Wolf|R+A|7.5|1.68|2.10
+NOP@BRK|Noah Clowney|P+A|10.5|1.84|1.92
+NOP@BRK|Noah Clowney|P+R|13.5|1.96|1.80
+NOP@BRK|Noah Clowney|R+A|5.5|1.86|1.89
+NOP@BRK|Egor Demin|P+A|11.5|1.84|1.92
+NOP@BRK|Egor Demin|P+R|11.5|1.96|1.80
+NOP@BRK|Egor Demin|R+A|5.5|2.15|1.64
+OKC@PHO|Shai Gilgeous-Alexander|P+A|36.5|1.96|1.80
+OKC@PHO|Devin Booker|P+A|28.5|1.80|1.96
+OKC@PHO|Ajay Mitchell|P+A|21.5|1.96|1.80
+OKC@PHO|Khaman Maluach|P+R|16.5|1.96|1.80
+OKC@PHO|Isaiah Hartenstein|P+R|19.5|1.86|1.90
+OKC@PHO|Dejounte Murray|P+A|15.5|1.86|1.90
+OKC@PHO|Miles Bridges|P+R|19.5|1.80|1.96
+OKC@PHO|Shai Gilgeous-Alexander|P+R|34.5|1.88|1.88
+OKC@PHO|Shai Gilgeous-Alexander|R+A|9.5|1.80|1.96
+OKC@PHO|Ajay Mitchell|P+R|21.5|1.96|1.80
+OKC@PHO|Ajay Mitchell|R+A|8.5|2.10|1.68
+OKC@PHO|Alex Caruso|P+R|12.5|1.78|2.00
+OKC@PHO|Dejounte Murray|P+R|14.5|1.80|1.96
+OKC@PHO|Dejounte Murray|R+A|8.5|1.80|1.96
+OKC@PHO|Dillon Brooks|P+R|19.5|1.91|1.85
+OKC@PHO|Devin Booker|P+R|26.5|1.84|1.92
+OKC@PHO|Devin Booker|R+A|8.5|1.84|1.92
+OKC@PHO|Isaiah Hartenstein|P+A|12.5|2.02|1.76
+OKC@PHO|Isaiah Hartenstein|R+A|14.5|1.74|2.05
+OKC@PHO|Alex Caruso|P+A|12.5|2.00|1.78
+OKC@PHO|Alex Caruso|R+A|6.5|1.80|1.96
+OKC@PHO|Jared McCain|P+R|17.5|1.86|1.90
+OKC@PHO|Collin Gillespie|P+A|13.5|1.80|1.96
+OKC@PHO|Collin Gillespie|P+R|13.5|1.80|1.96
+OKC@PHO|Collin Gillespie|R+A|7.5|1.96|1.80
+OKC@PHO|Aday Mara|P+A|12.5|1.84|1.92
+OKC@PHO|Aday Mara|P+R|19.5|1.89|1.87
+OKC@PHO|Aday Mara|R+A|10.5|2.08|1.72
+HOU@LAC|Alperen Sengun|P+A|27.5|1.86|1.90
+HOU@LAC|Kevin Durant|P+A|24.5|1.96|1.80
+HOU@LAC|Fred VanVleet|P+A|17.5|1.92|1.83
+HOU@LAC|Alperen Sengun|P+R|30.5|1.96|1.80
+HOU@LAC|Kevin Durant|P+R|25.5|1.86|1.89
+HOU@LAC|Fred VanVleet|P+R|14.5|1.80|1.96
+HOU@LAC|Alperen Sengun|R+A|15.5|1.76|2.02
+HOU@LAC|Kevin Durant|R+A|8.5|1.84|1.92
+HOU@LAC|Fred VanVleet|R+A|7.5|1.80|1.96
+HOU@LAC|Brandon Ingram|P+A|23.5|1.88|1.88
+HOU@LAC|Darius Garland|P+A|24.5|1.84|1.92
+HOU@LAC|Brandon Ingram|P+R|24.5|1.80|1.96
+HOU@LAC|Darius Garland|P+R|20.5|1.91|1.85
+HOU@LAC|Brandon Ingram|R+A|9.5|2.05|1.74
+HOU@LAC|Darius Garland|R+A|8.5|1.80|1.96
+HOU@LAC|Amen Thompson|P+A|19.5|1.88|1.88
+HOU@LAC|Amen Thompson|P+R|22.5|1.80|1.96
+HOU@LAC|Amen Thompson|R+A|10.5|2.08|1.72
+HOU@LAC|Jabari Smith|P+A|15.5|1.96|1.80
+HOU@LAC|Jabari Smith|P+R|19.5|1.88|1.87
+HOU@LAC|Jabari Smith|R+A|7.5|1.72|2.08
+HOU@LAC|Brook Lopez|P+A|11.5|1.88|1.88
+HOU@LAC|Brook Lopez|P+R|14.5|1.80|1.96
+HOU@LAC|Brook Lopez|R+A|6.5|2.08|1.72
+HOU@LAC|Rui Hachimura|P+R|18.5|1.96|1.80
+HOU@LAC|Tari Eason|P+R|13.5|1.80|1.96
+HOU@LAC|Derrick Jones Jr.|P+R|12.5|1.88|1.88
+HOU@LAC|Max Strus|P+A|10.5|1.84|1.92
+HOU@LAC|Max Strus|P+R|12.5|1.96|1.80
+HOU@LAC|Max Strus|R+A|6.5|1.76|2.05
+###PAIRNAMES
+To Record 5+ Reb + Ast
+To Record 10+ Reb + Ast
+To Record 15+ Reb + Ast
+To Record 20+ Reb + Ast
+To Record 25+ Reb + Ast
+To Record 30+ Reb + Ast
+To Record 10+ Pts + Reb
+To Record 15+ Pts + Reb
+To Record 20+ Pts + Reb
+To Record 25+ Pts + Reb
+To Record 30+ Pts + Reb
+To Record 35+ Pts + Reb
+To Record 40+ Pts + Reb
+To Record 45+ Pts + Reb
+To Record 50+ Pts + Reb
+To Record 10+ Pts + Ast
+To Record 15+ Pts + Ast
+To Record 20+ Pts + Ast
+To Record 25+ Pts + Ast
+To Record 30+ Pts + Ast
+To Record 35+ Pts + Ast
+To Record 40+ Pts + Ast
+To Record 45+ Pts + Ast
+To Record 50+ Pts + Ast

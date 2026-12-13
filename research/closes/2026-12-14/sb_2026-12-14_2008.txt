@@ -1,0 +1,458 @@
+###GAMES
+date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
+2026-12-14,07:10,Boston Celtics,Brooklyn Nets,1.30,3.70,8.5,1.92,1.88,211.5,1.85,1.96
+2026-12-14,07:40,Toronto Raptors,Oklahoma City Thunder,2.50,1.56,-4.5,1.94,1.86,223.5,1.90,1.90
+2026-12-14,09:10,Detroit Pistons,Indiana Pacers,2.02,1.83,-1.5,1.90,1.90,218.5,1.95,1.86
+2026-12-14,10:10,Houston Rockets,Chicago Bulls,1.22,4.50,10.5,1.90,1.90,225.5,1.86,1.94
+2026-12-14,11:10,Los Angeles Clippers,San Antonio Spurs,2.88,1.44,-6.5,1.85,1.95,222.5,1.95,1.86
+2026-12-14,13:10,New Orleans Pelicans,Sacramento Kings,1.62,2.35,3.5,1.92,1.88,230.5,1.87,1.93
+###PROPS
+game|player|stat|line|over|under
+TOR@OKC|Scottie Barnes|Points|25.5|1.96|1.80
+TOR@OKC|RJ Barrett|Points|16.5|1.80|1.96
+TOR@OKC|Immanuel Quickley|Points|15.5|1.80|1.96
+TOR@OKC|Jakob Poeltl|Points|10.5|1.87|1.89
+TOR@OKC|Ja'Kobe Walter|Points|9.5|1.80|1.96
+TOR@OKC|Collin Murray-Boyles|Points|8.5|1.76|2.02
+TOR@OKC|Allen Graves|Points|7.5|1.85|1.91
+TOR@OKC|Scottie Barnes|Rebounds|6.5|1.91|1.85
+TOR@OKC|RJ Barrett|Rebounds|4.5|1.87|1.89
+TOR@OKC|Immanuel Quickley|Rebounds|3.5|1.68|2.10
+TOR@OKC|Jakob Poeltl|Rebounds|8.5|1.96|1.80
+TOR@OKC|Ja'Kobe Walter|Rebounds|3.5|2.25|1.58
+TOR@OKC|Collin Murray-Boyles|Rebounds|4.5|1.78|2.00
+TOR@OKC|Allen Graves|Rebounds|4.5|2.25|1.58
+TOR@OKC|Scottie Barnes|Assists|5.5|1.80|1.96
+TOR@OKC|RJ Barrett|Assists|3.5|2.10|1.68
+TOR@OKC|Immanuel Quickley|Assists|6.5|1.68|2.10
+TOR@OKC|Scottie Barnes|Threes|1.5|2.40|1.52
+TOR@OKC|RJ Barrett|Threes|1.5|1.87|1.89
+TOR@OKC|Immanuel Quickley|Threes|2.5|1.64|2.15
+TOR@OKC|Ja'Kobe Walter|Threes|1.5|1.52|2.40
+TOR@OKC|Allen Graves|Threes|1.5|2.40|1.52
+TOR@OKC|Scottie Barnes|PRA|37.5|1.85|1.91
+TOR@OKC|RJ Barrett|PRA|25.5|1.93|1.80
+TOR@OKC|Immanuel Quickley|PRA|27.5|1.96|1.80
+TOR@OKC|Jakob Poeltl|PRA|21.5|1.96|1.80
+TOR@OKC|Ja'Kobe Walter|PRA|14.5|1.80|1.96
+TOR@OKC|Collin Murray-Boyles|PRA|15.5|1.90|1.86
+TOR@OKC|Allen Graves|PRA|13.5|1.96|1.80
+TOR@OKC|Scottie Barnes|Steals|1.5|2.25|1.58
+TOR@OKC|Immanuel Quickley|Steals|0.5|1.52|2.40
+TOR@OKC|Scottie Barnes|Blocks|1.5|2.90|1.36
+TOR@OKC|Shai Gilgeous-Alexander|Points|30.5|1.86|1.90
+TOR@OKC|Ajay Mitchell|Points|17.5|1.96|1.80
+TOR@OKC|Jared McCain|Points|13.5|1.88|1.88
+TOR@OKC|Isaiah Hartenstein|Points|7.5|1.76|2.02
+TOR@OKC|Alex Caruso|Points|7.5|1.80|1.96
+TOR@OKC|Aday Mara|Points|10.5|1.96|1.80
+TOR@OKC|Kenrich Williams|Points|7.5|1.83|1.93
+TOR@OKC|Shai Gilgeous-Alexander|Rebounds|4.5|2.08|1.72
+TOR@OKC|Ajay Mitchell|Rebounds|3.5|1.80|1.96
+TOR@OKC|Jared McCain|Rebounds|2.5|1.58|2.25
+TOR@OKC|Isaiah Hartenstein|Rebounds|10.5|1.89|1.87
+TOR@OKC|Alex Caruso|Rebounds|3.5|1.76|2.02
+TOR@OKC|Aday Mara|Rebounds|7.5|1.86|1.89
+TOR@OKC|Kenrich Williams|Rebounds|3.5|1.64|2.15
+TOR@OKC|Shai Gilgeous-Alexander|Assists|5.5|2.10|1.68
+TOR@OKC|Ajay Mitchell|Assists|3.5|1.58|2.25
+TOR@OKC|Isaiah Hartenstein|Assists|2.5|1.56|2.30
+TOR@OKC|Alex Caruso|Assists|2.5|1.88|1.88
+TOR@OKC|Shai Gilgeous-Alexander|Threes|1.5|1.58|2.25
+TOR@OKC|Ajay Mitchell|Threes|1.5|2.75|1.40
+TOR@OKC|Jared McCain|Threes|2.5|2.20|1.60
+TOR@OKC|Alex Caruso|Threes|1.5|2.25|1.58
+TOR@OKC|Kenrich Williams|Threes|1.5|2.40|1.52
+TOR@OKC|S Gilgeous-Alexander|PRA|40.5|1.89|1.87
+TOR@OKC|Ajay Mitchell|PRA|25.5|1.93|1.83
+TOR@OKC|Jared McCain|PRA|18.5|1.96|1.80
+TOR@OKC|Isaiah Hartenstein|PRA|21.5|1.80|1.96
+TOR@OKC|Alex Caruso|PRA|14.5|1.88|1.88
+TOR@OKC|Aday Mara|PRA|20.5|1.96|1.80
+TOR@OKC|Kenrich Williams|PRA|13.5|1.92|1.84
+TOR@OKC|Shai Gilgeous-Alexander|Steals|0.5|1.45|2.60
+TOR@OKC|Ajay Mitchell|Steals|1.5|2.60|1.44
+TOR@OKC|Aday Mara|Blocks|1.5|2.30|1.56
+DET@IND|Tyrese Haliburton|Points|14.5|1.80|1.96
+DET@IND|Tyrese Haliburton|Rebounds|3.5|2.10|1.68
+DET@IND|Tyrese Haliburton|Assists|7.5|2.05|1.74
+DET@IND|Tyrese Haliburton|Threes|1.5|1.56|2.30
+DET@IND|Tyrese Haliburton|PRA|26.5|1.92|1.84
+DET@IND|Pascal Siakam|Points|20.5|1.93|1.83
+DET@IND|Pascal Siakam|Rebounds|5.5|1.80|1.96
+DET@IND|Pascal Siakam|Assists|2.5|1.58|2.25
+DET@IND|Pascal Siakam|Threes|1.5|2.10|1.68
+DET@IND|Pascal Siakam|PRA|29.5|1.92|1.84
+DET@IND|Isaiah Joe|Points|17.5|1.91|1.85
+DET@IND|Isaiah Joe|Rebounds|3.5|1.88|1.88
+DET@IND|Isaiah Joe|Assists|2.5|1.68|2.10
+DET@IND|Isaiah Joe|Threes|3.5|1.87|1.88
+DET@IND|Isaiah Joe|PRA|24.5|1.96|1.80
+DET@IND|Duncan Robinson|Points|14.5|1.96|1.80
+DET@IND|Duncan Robinson|Rebounds|2.5|1.96|1.80
+DET@IND|Duncan Robinson|Assists|2.5|2.40|1.52
+DET@IND|Duncan Robinson|Threes|3.5|2.20|1.60
+DET@IND|Duncan Robinson|PRA|19.5|1.96|1.80
+DET@IND|Daniss Jenkins|Points|14.5|2.08|1.72
+DET@IND|Daniss Jenkins|Rebounds|3.5|2.40|1.52
+DET@IND|Daniss Jenkins|Assists|4.5|2.05|1.74
+DET@IND|Daniss Jenkins|Threes|1.5|1.56|2.30
+DET@IND|Daniss Jenkins|PRA|21.5|1.86|1.90
+DET@IND|Ausar Thompson|Points|11.5|2.00|1.78
+DET@IND|Ausar Thompson|Rebounds|8.5|2.02|1.76
+DET@IND|Ausar Thompson|Assists|6.5|2.08|1.72
+DET@IND|Ausar Thompson|PRA|26.5|1.96|1.80
+DET@IND|John Collins|Points|13.5|2.08|1.72
+DET@IND|John Collins|Rebounds|5.5|1.78|2.00
+DET@IND|John Collins|Threes|1.5|2.05|1.74
+DET@IND|Ivica Zubac|Points|11.5|1.80|1.96
+DET@IND|Ivica Zubac|Rebounds|11.5|2.10|1.68
+DET@IND|Ivica Zubac|Assists|2.5|2.50|1.48
+DET@IND|Ivica Zubac|PRA|25.5|1.96|1.80
+DET@IND|Andrew Nembhard|Points|11.5|1.80|1.96
+DET@IND|Andrew Nembhard|Rebounds|2.5|1.88|1.88
+DET@IND|Andrew Nembhard|Assists|5.5|1.72|2.08
+DET@IND|Andrew Nembhard|Threes|1.5|2.10|1.68
+DET@IND|Andrew Nembhard|PRA|20.5|1.84|1.92
+DET@IND|Aaron Nesmith|Points|11.5|1.80|1.93
+DET@IND|Aaron Nesmith|Rebounds|4.5|2.30|1.56
+DET@IND|Aaron Nesmith|Assists|2.5|2.40|1.52
+DET@IND|Aaron Nesmith|Threes|1.5|1.68|2.10
+DET@IND|Aaron Nesmith|PRA|18.5|1.96|1.80
+DET@IND|Kevin Huerter|Points|10.5|2.08|1.72
+DET@IND|Kevin Huerter|Rebounds|3.5|1.80|1.96
+DET@IND|Kevin Huerter|Assists|3.5|2.05|1.74
+DET@IND|Kevin Huerter|Threes|1.5|2.05|1.74
+DET@IND|Kevin Huerter|PRA|17.5|1.91|1.85
+DET@IND|Tolu Smith|Points|7.5|1.87|1.89
+DET@IND|Tolu Smith|Rebounds|6.5|2.08|1.72
+HOU@CHI|Alperen Sengun|Points|22.5|1.96|1.80
+HOU@CHI|Kevin Durant|Points|20.5|1.92|1.84
+HOU@CHI|Amen Thompson|Points|16.5|1.88|1.88
+HOU@CHI|Jabari Smith|Points|13.5|1.92|1.84
+HOU@CHI|Fred VanVleet|Points|11.5|1.89|1.87
+HOU@CHI|Tari Eason|Points|8.5|1.80|1.96
+HOU@CHI|Reed Sheppard|Points|7.5|1.78|2.00
+HOU@CHI|Marcus Smart|Points|6.5|2.08|1.72
+HOU@CHI|Alperen Sengun|Rebounds|9.5|1.80|1.96
+HOU@CHI|Kevin Durant|Rebounds|5.5|2.15|1.64
+HOU@CHI|Amen Thompson|Rebounds|6.5|1.64|2.15
+HOU@CHI|Jabari Smith|Rebounds|5.5|1.64|2.15
+HOU@CHI|Fred VanVleet|Rebounds|2.5|1.96|1.80
+HOU@CHI|Tari Eason|Rebounds|5.5|1.89|1.87
+HOU@CHI|Marcus Smart|Rebounds|2.5|2.45|1.50
+HOU@CHI|Alperen Sengun|Assists|6.5|1.72|2.08
+HOU@CHI|Kevin Durant|Assists|3.5|1.72|2.08
+HOU@CHI|Amen Thompson|Assists|3.5|2.10|1.68
+HOU@CHI|Jabari Smith|Assists|1.5|1.72|2.08
+HOU@CHI|Fred VanVleet|Assists|5.5|1.96|1.80
+HOU@CHI|Tari Eason|Assists|1.5|2.15|1.64
+HOU@CHI|Marcus Smart|Assists|2.5|1.90|1.86
+HOU@CHI|Alperen Sengun|Threes|0.5|1.91|1.85
+HOU@CHI|Kevin Durant|Threes|1.5|1.78|2.00
+HOU@CHI|Jabari Smith|Threes|1.5|1.56|2.30
+HOU@CHI|Fred VanVleet|Threes|2.5|2.10|1.68
+HOU@CHI|Tari Eason|Threes|1.5|2.60|1.44
+HOU@CHI|Reed Sheppard|Threes|1.5|1.60|2.20
+HOU@CHI|Marcus Smart|Threes|0.5|1.44|2.60
+HOU@CHI|Alperen Sengun|PRA|38.5|1.80|1.96
+HOU@CHI|Kevin Durant|PRA|29.5|1.86|1.89
+HOU@CHI|Amen Thompson|PRA|27.5|1.96|1.80
+HOU@CHI|Jabari Smith|PRA|21.5|1.90|1.86
+HOU@CHI|Fred VanVleet|PRA|19.5|1.84|1.92
+HOU@CHI|Tari Eason|PRA|16.5|1.96|1.80
+HOU@CHI|Marcus Smart|PRA|10.5|1.76|2.02
+HOU@CHI|Amen Thompson|Steals|1.5|2.75|1.40
+HOU@CHI|Josh Giddey|Points|12.5|1.78|2.00
+HOU@CHI|Matas Buzelis|Points|16.5|1.85|1.91
+HOU@CHI|Jalen Smith|Points|12.5|1.96|1.80
+HOU@CHI|Isaac Okoro|Points|7.5|1.80|1.96
+HOU@CHI|Buddy Hield|Points|12.5|2.05|1.74
+HOU@CHI|Tre Jones|Points|12.5|1.96|1.80
+HOU@CHI|Nic Claxton|Points|6.5|1.87|1.89
+HOU@CHI|Josh Giddey|Rebounds|6.5|1.87|1.89
+HOU@CHI|Matas Buzelis|Rebounds|5.5|2.15|1.64
+HOU@CHI|Jalen Smith|Rebounds|6.5|1.80|1.96
+HOU@CHI|Isaac Okoro|Rebounds|2.5|1.68|2.10
+HOU@CHI|Buddy Hield|Rebounds|3.5|2.10|1.68
+HOU@CHI|Tre Jones|Rebounds|2.5|1.96|1.80
+HOU@CHI|Nic Claxton|Rebounds|4.5|1.96|1.80
+HOU@CHI|Josh Giddey|Assists|8.5|1.96|1.80
+HOU@CHI|Matas Buzelis|Assists|1.5|1.68|2.10
+HOU@CHI|Jalen Smith|Assists|1.5|1.68|2.10
+HOU@CHI|Isaac Okoro|Assists|1.5|1.80|1.96
+HOU@CHI|Buddy Hield|Assists|1.5|1.58|2.25
+HOU@CHI|Tre Jones|Assists|4.5|1.96|1.80
+HOU@CHI|Josh Giddey|Threes|1.5|2.25|1.58
+HOU@CHI|Matas Buzelis|Threes|1.5|1.50|2.45
+HOU@CHI|Jalen Smith|Threes|1.5|1.68|2.10
+HOU@CHI|Isaac Okoro|Threes|1.5|2.60|1.45
+HOU@CHI|Buddy Hield|Threes|2.5|1.90|1.86
+HOU@CHI|Josh Giddey|PRA|28.5|1.90|1.86
+HOU@CHI|Matas Buzelis|PRA|23.5|1.83|1.93
+HOU@CHI|Jalen Smith|PRA|21.5|1.96|1.80
+HOU@CHI|Isaac Okoro|PRA|12.5|1.92|1.84
+HOU@CHI|Buddy Hield|PRA|17.5|1.88|1.88
+HOU@CHI|Tre Jones|PRA|19.5|1.85|1.91
+HOU@CHI|Nic Claxton|PRA|12.5|1.80|1.96
+###ALT
+game|player|stat|rungs
+BOS@BRK|Derrick White|Threes|0.5=1.06 1.5=1.37
+BOS@BRK|Jayson Tatum|Threes|0.5=1.03 1.5=1.2
+BOS@BRK|Payton Pritchard|Threes|0.5=1.04 1.5=1.29
+BOS@BRK|Danny Wolf|Threes|0.5=1.13 1.5=1.68
+BOS@BRK|Julius Randle|Threes|0.5=1.17 1.5=1.84
+BOS@BRK|Mikel Brown Jr.|Threes|0.5=1.08 1.5=1.44
+BOS@BRK|Trey Murphy III|Threes|0.5=1.05 1.5=1.31
+TOR@OKC|Allen Graves|Threes|0.5=1.31 1.5=2.4 2.5=5.4 3.5=12.5
+TOR@OKC|Immanuel Quickley|Threes|0.5=1.03 1.5=1.19 2.5=1.65 3.5=2.55 4.5=4.6 5.5=8.5 6.5=17 7.5=41
+TOR@OKC|Ja'Kobe Walter|Threes|0.5=1.1 1.5=1.54 2.5=2.6 3.5=5.2 4.5=10.5 5.5=23
+TOR@OKC|RJ Barrett|Threes|0.5=1.17 1.5=1.87 2.5=3.6 3.5=7.75 4.5=17
+TOR@OKC|Scottie Barnes|Threes|0.5=1.29 1.5=2.4 2.5=5.7 3.5=15
+TOR@OKC|Ajay Mitchell|Threes|0.5=1.36 1.5=2.75 3.5=19
+TOR@OKC|Alex Caruso|Threes|0.5=1.29 1.5=2.3 2.5=5.25 3.5=13
+TOR@OKC|Jared McCain|Threes|0.5=1.07 1.5=1.41 2.5=2.2 3.5=4.3 4.5=9 5.5=20
+TOR@OKC|Kenrich Williams|Threes|0.5=1.28 1.5=2.35 2.5=5.5 3.5=13
+TOR@OKC|Shai Gilgeous-Alexander|Threes|0.5=1.11 1.5=1.6 2.5=2.85 3.5=6 4.5=14
+TOR@OKC|Immanuel Quickley|Steals|0.5=1.53 1.5=3.5
+TOR@OKC|Scottie Barnes|Steals|0.5=1.24 1.5=2.25 2.5=5
+TOR@OKC|Ajay Mitchell|Steals|0.5=1.33 1.5=2.6 2.5=6.5
+TOR@OKC|Shai Gilgeous-Alexander|Steals|0.5=1.45 1.5=3.25 2.5=8.5
+TOR@OKC|Scottie Barnes|Blocks|0.5=1.4 1.5=2.9 2.5=7.5
+TOR@OKC|Aday Mara|Blocks|0.5=1.27 1.5=2.3 2.5=5.25
+DET@IND|Daniss Jenkins|Threes|0.5=1.1 1.5=1.57 2.5=2.75 3.5=5.75 4.5=12 5.5=26
+DET@IND|Duncan Robinson|Threes|0.5=1.02 1.5=1.14 2.5=1.49 3.5=2.25 4.5=3.75 5.5=6.5 6.5=13 7.5=26
+DET@IND|Isaiah Joe|Threes|0.5=1.01 1.5=1.09 2.5=1.34 3.5=1.88 4.5=2.9 5.5=5 6.5=10 7.5=20 8.5=41
+DET@IND|John Collins|Threes|0.5=1.2 1.5=2.03 2.5=4.25 3.5=10 4.5=23
+DET@IND|Kevin Huerter|Threes|0.5=1.2 1.5=2.03 2.5=4.3 3.5=10.5 4.5=26
+DET@IND|Aaron Nesmith|Threes|0.5=1.12 1.5=1.67 2.5=3.1 3.5=6.5 4.5=15
+DET@IND|Andrew Nembhard|Threes|0.5=1.22 1.5=2.1 2.5=4.4 3.5=11
+DET@IND|Pascal Siakam|Threes|0.5=1.21 1.5=2.08 2.5=4.5 3.5=10.5 4.5=23
+DET@IND|Tyrese Haliburton|Threes|0.5=1.1 1.5=1.56 2.5=2.6 3.5=4.8 4.5=9.25 5.5=18 6.5=36
+HOU@CHI|Alperen Sengun|Threes|0.5=1.91 1.5=5.9
+HOU@CHI|Fred VanVleet|Threes|0.5=1.05 1.5=1.35 2.5=2.12 3.5=3.8 4.5=7.75 5.5=15
+HOU@CHI|Jabari Smith|Threes|0.5=1.1 1.5=1.57 2.5=2.75 3.5=5.7 4.5=13 5.5=31
+HOU@CHI|Kevin Durant|Threes|0.5=1.14 1.5=1.77 2.5=3.4 3.5=7.5 4.5=18
+HOU@CHI|Marcus Smart|Threes|0.5=1.44 1.5=2.9 3.5=19
+HOU@CHI|Reed Sheppard|Threes|0.5=1.12 1.5=1.61 2.5=2.7 3.5=5.3 4.5=11.5 5.5=23
+HOU@CHI|Tari Eason|Threes|0.5=1.37 1.5=2.65 2.5=6 3.5=14
+HOU@CHI|Buddy Hield|Threes|0.5=1.05 1.5=1.29 2.5=1.9 3.5=3.15 4.5=5.9 5.5=12 6.5=23
+HOU@CHI|Isaac Okoro|Threes|0.5=1.34 1.5=2.6 2.5=6.25 3.5=18
+HOU@CHI|Jalen Smith|Threes|0.5=1.13 1.5=1.71 2.5=3.1 3.5=6.5 4.5=15
+HOU@CHI|Josh Giddey|Threes|0.5=1.25 1.5=2.25 2.5=5 3.5=13
+HOU@CHI|Matas Buzelis|Threes|0.5=1.09 1.5=1.53 2.5=2.6 3.5=5.25 4.5=11.5 5.5=26
+HOU@CHI|Amen Thompson|Steals|0.5=1.36 1.5=2.7 2.5=6.75
+LAC@SAS|Brandon Ingram|Threes|0.5=1.15 1.5=1.77
+LAC@SAS|Brook Lopez|Threes|0.5=1.29 1.5=2.25
+LAC@SAS|Darius Garland|Threes|0.5=1.05 1.5=1.33
+LAC@SAS|Derrick Jones Jr.|Threes|0.5=1.44 1.5=3.05
+LAC@SAS|Keaton Wagler|Threes|0.5=1.44 1.5=2.95
+LAC@SAS|Max Strus|Threes|0.5=1.16 1.5=1.77
+LAC@SAS|Rui Hachimura|Threes|0.5=1.12 1.5=1.64
+LAC@SAS|Devin Vassell|Threes|0.5=1.09 1.5=1.53
+LAC@SAS|Julian Champagnie|Threes|0.5=1.03 1.5=1.21
+LAC@SAS|Stephon Castle|Threes|0.5=1.06 1.5=1.4
+LAC@SAS|Tobias Harris|Threes|0.5=1.6 1.5=3.6
+NOP@SAC|Herbert Jones|Threes|0.5=1.48 1.5=3.35
+NOP@SAC|Jalen Green|Threes|0.5=1.18 1.5=1.91
+NOP@SAC|Jeremiah Fears|Threes|0.5=1.31 1.5=2.5
+NOP@SAC|Michael Porter Jr.|Threes|0.5=1.03 1.5=1.18
+NOP@SAC|Saddiq Bey|Threes|0.5=1.12 1.5=1.65
+NOP@SAC|Darius Acuff Jr.|Threes|0.5=1.03 1.5=1.19
+NOP@SAC|De'Andre Hunter|Threes|0.5=1.13 1.5=1.71
+NOP@SAC|Keegan Murray|Threes|0.5=1.19 1.5=1.95
+NOP@SAC|Zach LaVine|Threes|0.5=1.11 1.5=1.64
+###GALT
+game|kind|side|rungs
+TOR@OKC|sp|away|+27.5=1.02 +26.5=1.02 +25.5=1.02 +24.5=1.03 +23.5=1.04 +22.5=1.04 +21.5=1.05 +20.5=1.06 +19.5=1.08 +18.5=1.1 +17.5=1.13 +16.5=1.14 +15.5=1.17 +14.5=1.17 +13.5=1.22 +12.5=1.25 +11.5=1.3 +10.5=1.33 +9.5=1.39 +8.5=1.44 +7.5=1.52 +6.5=1.63 +5.5=1.72 +4.5=1.82 +3.5=1.96 +2.5=2.05 +1.5=2.23 -1.5=2.55 -2.5=2.82 -3.5=3.01 -4.5=3.33 -5.5=3.5 -6.5=4 -7.5=4.6 -8.5=5 -9.5=5.4 -10.5=6 -11.5=6.5 -12.5=7 -13.5=8 -14.5=8.5 -15.5=9.5
+TOR@OKC|sp|home|-23.5=9.5 -22.5=9.5 -21.5=8.5 -20.5=7.5 -19.5=6.5 -18.5=6 -17.5=5.5 -16.5=5.2 -15.5=4.65 -14.5=4.6 -13.5=4 -12.5=3.7 -11.5=3.35 -10.5=3.13 -9.5=2.86 -8.5=2.66 -7.5=2.42 -6.5=2.18 -5.5=2.04 -4.5=1.91 -3.5=1.78 -2.5=1.71 -1.5=1.61 +1.5=1.47 +2.5=1.4 +3.5=1.35 +4.5=1.3 +5.5=1.28 +6.5=1.22 +7.5=1.17 +8.5=1.15 +9.5=1.13 +10.5=1.11 +11.5=1.08 +12.5=1.07 +13.5=1.06 +14.5=1.05 +15.5=1.04 +16.5=1.03 +17.5=1.02 +18.5=1.02
+TOR@OKC|tot|Over|191.5=1.01 192.5=1.01 193.5=1.02 194.5=1.02 195.5=1.02 196.5=1.03 197.5=1.03 198.5=1.04 199.5=1.05 200.5=1.06 201.5=1.07 202.5=1.08 203.5=1.09 204.5=1.12 205.5=1.14 206.5=1.15 207.5=1.18 208.5=1.21 209.5=1.24 210.5=1.26 211.5=1.29 212.5=1.33 213.5=1.36 214.5=1.4 215.5=1.43 216.5=1.5 217.5=1.53 218.5=1.57 219.5=1.63 220.5=1.68 221.5=1.76 222.5=1.82 223.5=1.91 224.5=1.96 225.5=2.06 226.5=2.16 227.5=2.28 228.5=2.36 229.5=2.48 230.5=2.58 231.5=2.74 232.5=2.86 233.5=3 234.5=3.2 235.5=3.3 236.5=3.55 237.5=3.75 238.5=4 239.5=4.3 240.5=4.7 241.5=5 242.5=5.4 243.5=5.8
+TOR@OKC|tot|Under|205.5=5.5 206.5=5.2 207.5=4.7 208.5=4.3 209.5=3.9 210.5=3.7 211.5=3.45 212.5=3.25 213.5=3.05 214.5=2.9 215.5=2.76 216.5=2.6 217.5=2.5 218.5=2.4 219.5=2.3 220.5=2.18 221.5=2.08 222.5=2 223.5=1.91 224.5=1.85 225.5=1.77 226.5=1.7 227.5=1.63 228.5=1.59 229.5=1.54 230.5=1.5 231.5=1.44 232.5=1.41 233.5=1.38 234.5=1.34 235.5=1.32 236.5=1.28 237.5=1.26 238.5=1.23 239.5=1.21 240.5=1.18 241.5=1.16 242.5=1.14 243.5=1.13 244.5=1.1 245.5=1.09 246.5=1.08 247.5=1.07 248.5=1.05 249.5=1.04 250.5=1.04 251.5=1.03 252.5=1.03 253.5=1.02 254.5=1.02 255.5=1.02 256.5=1.02 257.5=1.01 258.5=1.01 259.5=1.01
+DET@IND|sp|away|+23.5=1.02 +22.5=1.02 +21.5=1.03 +20.5=1.04 +19.5=1.04 +18.5=1.05 +17.5=1.06 +16.5=1.08 +15.5=1.1 +14.5=1.12 +13.5=1.14 +12.5=1.15 +11.5=1.17 +10.5=1.22 +9.5=1.25 +8.5=1.3 +7.5=1.35 +6.5=1.43 +5.5=1.49 +4.5=1.56 +3.5=1.66 +2.5=1.73 +1.5=1.86 -1.5=2.07 -2.5=2.25 -3.5=2.35 -4.5=2.58 -5.5=2.78 -6.5=2.98 -7.5=3.32 -8.5=3.7 -9.5=4 -10.5=4.6 -11.5=5.2 -12.5=5.4 -13.5=6 -14.5=6 -15.5=7 -16.5=8 -17.5=8.5 -18.5=9.5
+DET@IND|sp|home|-20.5=9.5 -19.5=9.5 -18.5=8.5 -17.5=7.5 -16.5=6.5 -15.5=6 -14.5=5.7 -13.5=5.2 -12.5=4.8 -11.5=4.6 -10.5=4 -9.5=3.69 -8.5=3.32 -7.5=3.03 -6.5=2.69 -5.5=2.5 -4.5=2.33 -3.5=2.13 -2.5=2.02 -1.5=1.87 +1.5=1.7 +2.5=1.6 +3.5=1.55 +4.5=1.46 +5.5=1.41 +6.5=1.36 +7.5=1.3 +8.5=1.25 +9.5=1.22 +10.5=1.17 +11.5=1.14 +12.5=1.13 +13.5=1.11 +14.5=1.1 +15.5=1.07 +16.5=1.06 +17.5=1.05 +18.5=1.04 +19.5=1.03 +20.5=1.02 +21.5=1.02
+DET@IND|tot|Over|185.5=1.01 186.5=1.01 187.5=1.02 188.5=1.02 189.5=1.02 190.5=1.02 191.5=1.03 192.5=1.04 193.5=1.04 194.5=1.05 195.5=1.06 196.5=1.07 197.5=1.09 198.5=1.1 199.5=1.13 200.5=1.14 201.5=1.17 202.5=1.18 203.5=1.22 204.5=1.26 205.5=1.28 206.5=1.31 207.5=1.34 208.5=1.38 209.5=1.42 210.5=1.49 211.5=1.52 212.5=1.56 213.5=1.6 214.5=1.65 215.5=1.71 216.5=1.78 217.5=1.85 218.5=1.93 219.5=2.02 220.5=2.1 221.5=2.2 222.5=2.32 223.5=2.42 224.5=2.52 225.5=2.6 226.5=2.74 227.5=2.9 228.5=3.05 229.5=3.2 230.5=3.35 231.5=3.65 232.5=3.85 233.5=4.2 234.5=4.5 235.5=4.9 236.5=5.3 237.5=5.8
+DET@IND|tot|Under|199.5=5.8 200.5=5.4 201.5=4.9 202.5=4.5 203.5=4.1 204.5=3.85 205.5=3.6 206.5=3.35 207.5=3.15 208.5=3 209.5=2.82 210.5=2.64 211.5=2.56 212.5=2.44 213.5=2.34 214.5=2.24 215.5=2.14 216.5=2.04 217.5=1.96 218.5=1.88 219.5=1.79 220.5=1.73 221.5=1.68 222.5=1.61 223.5=1.57 224.5=1.53 225.5=1.5 226.5=1.44 227.5=1.4 228.5=1.36 229.5=1.34 230.5=1.31 231.5=1.27 232.5=1.25 233.5=1.22 234.5=1.19 235.5=1.17 236.5=1.15 237.5=1.13 238.5=1.11 239.5=1.09 240.5=1.08 241.5=1.07 242.5=1.06 243.5=1.05 244.5=1.04 245.5=1.04 246.5=1.03 247.5=1.03 248.5=1.02 249.5=1.02 250.5=1.02 251.5=1.02 252.5=1.01 253.5=1.01
+HOU@CHI|sp|away|+12.5=1.02 +11.5=1.02 +10.5=1.03 +9.5=1.04 +8.5=1.05 +7.5=1.06 +6.5=1.08 +5.5=1.1 +4.5=1.13 +3.5=1.14 +2.5=1.14 +1.5=1.17 -1.5=1.22 -2.5=1.28 -3.5=1.3 -4.5=1.35 -5.5=1.41 -6.5=1.46 -7.5=1.56 -8.5=1.66 -9.5=1.74 -10.5=1.87 -11.5=2 -12.5=2.14 -13.5=2.31 -14.5=2.47 -15.5=2.68 -16.5=2.92 -17.5=3.14 -18.5=3.4 -19.5=3.7 -20.5=4 -21.5=4.25 -22.5=4.65 -23.5=5.2 -24.5=5.4 -25.5=5.9 -26.5=6 -27.5=6.5 -28.5=7.75 -29.5=8.5 -30.5=9.5 -31.5=9.5
+HOU@CHI|sp|home|-9.5=9.5 -8.5=8.5 -7.5=7.75 -6.5=6.5 -5.5=6 -4.5=5.5 -3.5=5.2 -2.5=5.2 -1.5=4.6 +1.5=4 +2.5=3.45 +3.5=3.31 +4.5=3.01 +5.5=2.78 +6.5=2.59 +7.5=2.34 +8.5=2.13 +9.5=2 +10.5=1.86 +11.5=1.74 +12.5=1.65 +13.5=1.57 +14.5=1.5 +15.5=1.43 +16.5=1.37 +17.5=1.33 +18.5=1.28 +19.5=1.25 +20.5=1.22 +21.5=1.2 +22.5=1.17 +23.5=1.14 +24.5=1.13 +25.5=1.11 +26.5=1.1 +27.5=1.08 +28.5=1.06 +29.5=1.05 +30.5=1.04 +31.5=1.04 +32.5=1.03 +33.5=1.02 +34.5=1.02 +35.5=1.02
+HOU@CHI|tot|Over|193.5=1.01 194.5=1.01 195.5=1.02 196.5=1.02 197.5=1.02 198.5=1.02 199.5=1.03 200.5=1.04 201.5=1.04 202.5=1.05 203.5=1.07 204.5=1.08 205.5=1.09 206.5=1.1 207.5=1.13 208.5=1.14 209.5=1.17 210.5=1.18 211.5=1.22 212.5=1.25 213.5=1.27 214.5=1.31 215.5=1.34 216.5=1.38 217.5=1.42 218.5=1.48 219.5=1.51 220.5=1.56 221.5=1.61 222.5=1.67 223.5=1.71 224.5=1.78 225.5=1.86 226.5=1.94 227.5=2.02 228.5=2.12 229.5=2.22 230.5=2.32 231.5=2.42 232.5=2.52 233.5=2.6 234.5=2.76 235.5=2.9 236.5=3.05 237.5=3.25 238.5=3.45 239.5=3.65 240.5=3.9 241.5=4.1 242.5=4.5 243.5=4.8 244.5=5.2 245.5=5.6
+HOU@CHI|tot|Under|207.5=5.8 208.5=5.4 209.5=4.9 210.5=4.7 211.5=4.2 212.5=3.85 213.5=3.6 214.5=3.35 215.5=3.15 216.5=3 217.5=2.82 218.5=2.64 219.5=2.56 220.5=2.44 221.5=2.32 222.5=2.22 223.5=2.14 224.5=2.04 225.5=1.94 226.5=1.86 227.5=1.79 228.5=1.72 229.5=1.67 230.5=1.61 231.5=1.57 232.5=1.53 233.5=1.5 234.5=1.43 235.5=1.4 236.5=1.36 237.5=1.33 238.5=1.29 239.5=1.27 240.5=1.24 241.5=1.22 242.5=1.19 243.5=1.17 244.5=1.15 245.5=1.13 246.5=1.11 247.5=1.1 248.5=1.08 249.5=1.08 250.5=1.06 251.5=1.05 252.5=1.04 253.5=1.04 254.5=1.03 255.5=1.03 256.5=1.02 257.5=1.02 258.5=1.02 259.5=1.02 260.5=1.01 261.5=1.01 262.5=1.01
+###FB
+game|player|odds
+TOR@OKC|Scottie Barnes|6.75
+TOR@OKC|RJ Barrett|8.00
+TOR@OKC|Jakob Poeltl|7.75
+TOR@OKC|Immanuel Quickley|8.50
+TOR@OKC|Allen Graves|11.50
+TOR@OKC|Shai Gilgeous-Alexander|6.25
+TOR@OKC|Ajay Mitchell|9.25
+TOR@OKC|Jared McCain|9.75
+TOR@OKC|Isaiah Hartenstein|10.50
+TOR@OKC|Alex Caruso|12.50
+DET@IND|John Collins|7.25
+DET@IND|Daniss Jenkins|9.75
+DET@IND|Duncan Robinson|10.00
+DET@IND|Isaiah Joe|10.50
+DET@IND|Ausar Thompson|11.00
+DET@IND|Ivica Zubac|6.75
+DET@IND|Pascal Siakam|7.25
+DET@IND|Tyrese Haliburton|7.00
+DET@IND|Andrew Nembhard|9.25
+DET@IND|Aaron Nesmith|11.50
+HOU@CHI|Alperen Sengun|5.50
+HOU@CHI|Amen Thompson|7.25
+HOU@CHI|Kevin Durant|7.75
+HOU@CHI|Jabari Smith|9.75
+HOU@CHI|Fred VanVleet|11.00
+HOU@CHI|Jalen Smith|8.25
+HOU@CHI|Matas Buzelis|9.00
+HOU@CHI|Josh Giddey|10.00
+HOU@CHI|Buddy Hield|10.50
+HOU@CHI|Isaac Okoro|13.00
+###TT
+book|game|team|line|over|under
+Sportsbet|TOR@OKC|TOR|110.5|1.96|1.84
+Sportsbet|TOR@OKC|OKC|113.5|1.84|1.96
+Sportsbet|DET@IND|DET|108.5|1.84|1.96
+Sportsbet|DET@IND|IND|109.5|1.88|1.92
+Sportsbet|HOU@CHI|HOU|118.5|1.90|1.90
+Sportsbet|HOU@CHI|CHI|107.5|1.85|1.95
+###PAIRS
+game|player|stat|line|over|under
+TOR@OKC|Scottie Barnes|P+A|30.5|1.80|1.96
+TOR@OKC|RJ Barrett|P+A|20.5|1.89|1.86
+TOR@OKC|Immanuel Quickley|P+A|23.5|1.96|1.80
+TOR@OKC|Jakob Poeltl|P+A|12.5|1.90|1.86
+TOR@OKC|Ja'Kobe Walter|P+A|11.5|1.84|1.92
+TOR@OKC|Collin Murray-Boyles|P+A|10.5|1.88|1.88
+TOR@OKC|Allen Graves|P+A|8.5|1.78|2.00
+TOR@OKC|Scottie Barnes|P+R|31.5|1.84|1.92
+TOR@OKC|RJ Barrett|P+R|21.5|1.84|1.92
+TOR@OKC|Immanuel Quickley|P+R|19.5|1.80|1.96
+TOR@OKC|Jakob Poeltl|P+R|19.5|1.96|1.80
+TOR@OKC|Ja'Kobe Walter|P+R|13.5|1.96|1.80
+TOR@OKC|Collin Murray-Boyles|P+R|13.5|1.80|1.96
+TOR@OKC|Allen Graves|P+R|11.5|1.80|1.96
+TOR@OKC|Scottie Barnes|R+A|12.5|1.96|1.80
+TOR@OKC|RJ Barrett|R+A|7.5|1.68|2.10
+TOR@OKC|Immanuel Quickley|R+A|10.5|1.74|2.05
+TOR@OKC|Jakob Poeltl|R+A|10.5|1.96|1.80
+TOR@OKC|Ja'Kobe Walter|R+A|4.5|1.72|2.08
+TOR@OKC|Collin Murray-Boyles|R+A|6.5|2.08|1.72
+TOR@OKC|Allen Graves|R+A|5.5|2.02|1.76
+TOR@OKC|Shai Gilgeous-Alexander|P+A|36.5|1.96|1.80
+TOR@OKC|Ajay Mitchell|P+A|21.5|1.88|1.88
+TOR@OKC|Jared McCain|P+A|15.5|1.96|1.80
+TOR@OKC|Isaiah Hartenstein|P+A|11.5|2.00|1.78
+TOR@OKC|Alex Caruso|P+A|10.5|1.85|1.91
+TOR@OKC|Aday Mara|P+A|12.5|1.96|1.80
+TOR@OKC|Kenrich Williams|P+A|9.5|2.00|1.78
+TOR@OKC|Shai Gilgeous-Alexander|P+R|35.5|1.96|1.80
+TOR@OKC|Ajay Mitchell|P+R|20.5|1.80|1.96
+TOR@OKC|Jared McCain|P+R|16.5|1.86|1.90
+TOR@OKC|Isaiah Hartenstein|P+R|18.5|1.87|1.89
+TOR@OKC|Alex Caruso|P+R|11.5|1.80|1.96
+TOR@OKC|Aday Mara|P+R|18.5|1.96|1.80
+TOR@OKC|Kenrich Williams|P+R|11.5|1.80|1.96
+TOR@OKC|Shai Gilgeous-Alexander|R+A|9.5|1.84|1.92
+TOR@OKC|Ajay Mitchell|R+A|7.5|1.76|2.02
+TOR@OKC|Jared McCain|R+A|4.5|1.83|1.93
+TOR@OKC|Isaiah Hartenstein|R+A|13.5|1.83|1.93
+TOR@OKC|Alex Caruso|R+A|6.5|1.96|1.80
+TOR@OKC|Aday Mara|R+A|9.5|1.92|1.84
+TOR@OKC|Kenrich Williams|R+A|5.5|1.90|1.86
+DET@IND|Tyrese Haliburton|P+A|22.5|1.80|1.96
+DET@IND|Tyrese Haliburton|P+R|18.5|1.91|1.85
+DET@IND|Tyrese Haliburton|R+A|10.5|1.83|1.93
+DET@IND|Pascal Siakam|P+A|23.5|1.88|1.88
+DET@IND|Pascal Siakam|P+R|26.5|1.96|1.80
+DET@IND|Pascal Siakam|R+A|8.5|1.78|2.00
+DET@IND|Isaiah Joe|P+A|20.5|1.92|1.84
+DET@IND|Isaiah Joe|P+R|21.5|1.96|1.80
+DET@IND|Isaiah Joe|R+A|6.5|1.96|1.80
+DET@IND|Duncan Robinson|P+A|16.5|1.90|1.86
+DET@IND|Duncan Robinson|P+R|16.5|1.80|1.96
+DET@IND|Duncan Robinson|R+A|4.5|1.78|2.00
+DET@IND|Daniss Jenkins|P+A|18.5|1.92|1.84
+DET@IND|Daniss Jenkins|P+R|16.5|1.78|2.00
+DET@IND|Daniss Jenkins|R+A|7.5|1.92|1.84
+DET@IND|Ausar Thompson|P+A|17.5|1.84|1.92
+DET@IND|Ausar Thompson|P+R|19.5|1.84|1.92
+DET@IND|Ausar Thompson|R+A|14.5|1.80|1.96
+DET@IND|John Collins|P+R|18.5|1.80|1.96
+DET@IND|Ivica Zubac|P+A|14.5|1.96|1.80
+DET@IND|Ivica Zubac|P+R|23.5|1.96|1.80
+DET@IND|Ivica Zubac|R+A|13.5|2.02|1.76
+DET@IND|Andrew Nembhard|P+A|17.5|1.80|1.96
+DET@IND|Andrew Nembhard|P+R|14.5|1.88|1.88
+DET@IND|Andrew Nembhard|R+A|8.5|1.86|1.90
+DET@IND|Aaron Nesmith|P+A|13.5|1.80|1.96
+DET@IND|Aaron Nesmith|P+R|15.5|1.80|1.96
+DET@IND|Aaron Nesmith|R+A|6.5|2.05|1.74
+DET@IND|Kevin Huerter|P+A|13.5|1.88|1.88
+DET@IND|Kevin Huerter|P+R|13.5|1.80|1.96
+DET@IND|Kevin Huerter|R+A|7.5|2.10|1.68
+DET@IND|Tolu Smith|P+R|13.5|1.80|1.96
+HOU@CHI|Alperen Sengun|P+A|29.5|1.93|1.83
+HOU@CHI|Kevin Durant|P+A|24.5|1.92|1.84
+HOU@CHI|Amen Thompson|P+A|19.5|1.80|1.96
+HOU@CHI|Jabari Smith|P+A|15.5|1.96|1.80
+HOU@CHI|Fred VanVleet|P+A|17.5|1.96|1.80
+HOU@CHI|Tari Eason|P+A|10.5|1.93|1.83
+HOU@CHI|Marcus Smart|P+A|8.5|1.80|1.96
+HOU@CHI|Alperen Sengun|P+R|31.5|1.80|1.96
+HOU@CHI|Kevin Durant|P+R|25.5|1.87|1.89
+HOU@CHI|Amen Thompson|P+R|23.5|1.84|1.92
+HOU@CHI|Jabari Smith|P+R|19.5|1.87|1.88
+HOU@CHI|Fred VanVleet|P+R|14.5|1.96|1.80
+HOU@CHI|Tari Eason|P+R|14.5|1.86|1.90
+HOU@CHI|Marcus Smart|P+R|8.5|1.96|1.80
+HOU@CHI|Alperen Sengun|R+A|16.5|1.88|1.87
+HOU@CHI|Kevin Durant|R+A|8.5|1.68|2.10
+HOU@CHI|Amen Thompson|R+A|10.5|1.92|1.83
+HOU@CHI|Jabari Smith|R+A|7.5|1.74|2.05
+HOU@CHI|Fred VanVleet|R+A|7.5|1.68|2.10
+HOU@CHI|Tari Eason|R+A|6.5|1.68|2.10
+HOU@CHI|Marcus Smart|R+A|4.5|1.80|1.96
+HOU@CHI|Josh Giddey|P+A|21.5|1.85|1.90
+HOU@CHI|Matas Buzelis|P+A|18.5|1.87|1.89
+HOU@CHI|Jalen Smith|P+A|14.5|1.96|1.80
+HOU@CHI|Isaac Okoro|P+A|9.5|1.90|1.86
+HOU@CHI|Buddy Hield|P+A|14.5|1.96|1.80
+HOU@CHI|Tre Jones|P+A|17.5|1.96|1.80
+HOU@CHI|Josh Giddey|P+R|19.5|1.80|1.96
+HOU@CHI|Matas Buzelis|P+R|21.5|1.80|1.96
+HOU@CHI|Jalen Smith|P+R|19.5|1.96|1.80
+HOU@CHI|Isaac Okoro|P+R|10.5|1.84|1.92
+HOU@CHI|Buddy Hield|P+R|15.5|1.91|1.85
+HOU@CHI|Tre Jones|P+R|14.5|1.80|1.96
+HOU@CHI|Nic Claxton|P+R|11.5|1.96|1.80
+HOU@CHI|Josh Giddey|R+A|15.5|1.96|1.80
+HOU@CHI|Matas Buzelis|R+A|6.5|1.68|2.10
+HOU@CHI|Jalen Smith|R+A|8.5|1.87|1.89
+HOU@CHI|Isaac Okoro|R+A|4.5|1.91|1.85
+HOU@CHI|Buddy Hield|R+A|5.5|2.02|1.76
+HOU@CHI|Tre Jones|R+A|6.5|1.68|2.10
+###PAIRNAMES
+To Record 5+ Reb + Ast
+To Record 10+ Reb + Ast
+To Record 15+ Reb + Ast
+To Record 20+ Reb + Ast
+To Record 25+ Reb + Ast
+To Record 10+ Pts + Reb
+To Record 15+ Pts + Reb
+To Record 20+ Pts + Reb
+To Record 25+ Pts + Reb
+To Record 30+ Pts + Reb
+To Record 35+ Pts + Reb
+To Record 40+ Pts + Reb
+To Record 45+ Pts + Reb
+To Record 50+ Pts + Reb
+To Record 10+ Pts + Ast
+To Record 15+ Pts + Ast
+To Record 20+ Pts + Ast
+To Record 25+ Pts + Ast
+To Record 30+ Pts + Ast
+To Record 35+ Pts + Ast
+To Record 40+ Pts + Ast
+To Record 45+ Pts + Ast
+To Record 50+ Pts + Ast

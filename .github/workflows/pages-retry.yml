@@ -1,0 +1,42 @@
+# Re-run a failed GitHub Pages deploy (Andrew, 14 Dec 2026: "we need to update the website every time a bet comes through").
+# On 14 Dec the 7:23am deploy failed on GitHub's side ("Deployment failed, try again later") and the site sat at the 6:53 version
+# with two new bets missing until the next push. This re-runs a failed "pages build and deployment" run as soon as it fails,
+# and a 10-minute check catches any it missed. It only re-runs GitHub's own deploy; it never changes a file.
+name: pages-retry
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+  pages: write
+  contents: read
+concurrency:
+  group: pages-retry
+  cancel-in-progress: false
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Re-run the latest Pages deploy if it failed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -u
+          for attempt in 1 2 3; do
+            run=$(gh api "repos/$REPO/actions/runs?per_page=20" --jq '[.workflow_runs[] | select(.name == "pages build and deployment")][0] | "\(.id) \(.status) \(.conclusion) \(.run_attempt) \(.head_sha)"')
+            echo "latest pages run: $run"
+            read -r id status concl tries sha <<< "$run"
+            if [ "$status" = "completed" ] && [ "$concl" = "failure" ]; then
+              if [ "$tries" -ge 4 ]; then echo "already re-run $tries times; requesting a fresh Pages build"; gh api -X POST "repos/$REPO/pages/builds" || true; exit 0; fi
+              echo "re-running failed deploy $id (attempt $tries) for $sha"
+              gh run rerun "$id" --repo "$REPO" --failed || gh api -X POST "repos/$REPO/pages/builds" || true
+              exit 0
+            fi
+            [ "$status" = "completed" ] && { echo "latest deploy ok ($concl)"; exit 0; }
+            sleep 60   # still running: look again
+          done

@@ -30,8 +30,8 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-13,2026-12-13 08:49,pretip,A,MIL@MEM,Tyler Herro,,Rebounds,Over,4.5,TABtouch,2.18,2.0,6.0,beats Pinnacle,tier A;core;tracking agrees;pace agrees,loss,1.0
 2026-12-13,2026-12-13 10:34,news,A,MIN@PHO,Bones Hyland,,Assists,Under,4.5,PointsBet,2.2,2.0,4.2,beats Pinnacle,tier A;core;defence agrees,loss,6.0
 2026-12-13,2026-12-13 13:41,news,A,ATL@POR,Donovan Clingan,,Rebounds,Over,11.5,Sportsbet,2.05,2.0,4.0,beats Pinnacle,tier A;core;tracking agrees;pace agrees,win,12.0
-2026-12-14,2026-12-14 10:13,news,A,LAC@SAS,Isaiah Jackson,,Pts+Reb,Under,11.5,Neds,2.1,2.0,7.4,beats US books,tier A;core,loss,12.0
-2026-12-14,2026-12-14 10:29,news,B,LAC@SAS,Luke Kornet,,Assists,Over,1.5,Dabble,2.4,0.5,10.8,beats US books,tier B;core;role over half,loss,1.0
+2026-12-14,2026-12-14 10:13,news,A,LAC@SAS,Isaiah Jackson,,Pts+Reb,Under,11.5,Neds,2.1,2.0,7.4,beats US books,tier A;core,pending,
+2026-12-14,2026-12-14 10:29,news,B,LAC@SAS,Luke Kornet,,Assists,Over,1.5,Dabble,2.4,0.5,10.8,beats US books,tier B;core;role over half,pending,
 2026-12-15,2026-12-14 16:25,propswatch,A,ATL@PHO,Jordan Goodwin,,Rebounds,Over,3.5,TABtouch,1.85,1.0,4.3,beats US books,tier A;core;role over half;tracking agrees;pace agrees,pending,
 2026-12-15,2026-12-14 17:56,propswatch,A,GSW@MEM,Zach Edey,,Rebounds,Over,7.5,Dabble,2.25,1.0,4.8,beats US books,tier A;core;role over half;tracking agrees,pending,
 2026-12-15,2026-12-14 18:26,propswatch,A,MIN@UTA,Jaden McDaniels,,Rebounds,Over,5.5,Neds,2.15,1.7,6.3,beats US books,tier A;core;pace agrees,pending,
@@ -57,9 +57,9 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-13,2026-12-13 13:07,tabsgm,SGM,ATL@POR,Jalen Johnson,,10+ reb & 10+ ast,SGM,,TAB,15.0,0.5,112.2,,fair 7.07,loss,reb 1 ast 2
 2026-12-13,2026-12-13 13:07,tabsgm,SGM,ATL@POR,Dyson Daniels,,10+ reb & 10+ ast,SGM,,TAB,26.0,0.5,116.8,,fair 11.99,loss,reb 4 ast 3
 2026-12-13,2026-12-13 13:07,tabsgm,SGM,ATL@POR,Deni Avdija,,10+ reb & 10+ ast,SGM,,TAB,19.0,0.5,61.3,,fair 11.78,loss,reb 8 ast 11
-2026-12-14,2026-12-14 06:49,tabsgm,SGM,BOS@BRK,Danny Wolf,,10+ pts & 10+ reb,SGM,,TAB,14.0,1.0,22.8,,fair 11.4,loss,pts 8 reb 6
-2026-12-14,2026-12-14 06:49,tabsgm,SGM,BOS@BRK,Mitchell Robinson,,10+ pts & 10+ reb,SGM,,TAB,4.2,0.5,24.0,,fair 3.39,loss,pts 7 reb 7
-2026-12-14,2026-12-14 07:18,tabsgm,SGM,TOR@OKC,RJ Barrett,,10+ pts & 10+ reb,SGM,,TAB,19.0,0.5,86.8,,fair 10.17,loss,pts 16 reb 2
-2026-12-14,2026-12-14 08:34,tabsgm,SGM,DET@IND,Ausar Thompson,,Triple-double 10/10/10,SGM,,TAB,23.0,0.25,34.8,,fair 17.06,loss,pts 9 reb 8 ast 2
-2026-12-14,2026-12-14 08:34,tabsgm,SGM,HOU@CHI,Josh Giddey,,10+ reb & 10+ ast,SGM,,TAB,17.0,0.5,112.8,,fair 7.99,loss,reb 3 ast 11
-2026-12-14,2026-12-14 08:34,tabsgm,SGM,LAC@SAS,Stephon Castle,,10+ reb & 10+ ast,SGM,,TAB,17.0,0.5,128.1,,fair 7.45,loss,reb 6 ast 6
+2026-12-14,2026-12-14 06:49,tabsgm,SGM,BOS@BRK,Danny Wolf,,10+ pts & 10+ reb,SGM,,TAB,14.0,1.0,22.8,,fair 11.4,pending,
+2026-12-14,2026-12-14 06:49,tabsgm,SGM,BOS@BRK,Mitchell Robinson,,10+ pts & 10+ reb,SGM,,TAB,4.2,0.5,24.0,,fair 3.39,pending,
+2026-12-14,2026-12-14 07:18,tabsgm,SGM,TOR@OKC,RJ Barrett,,10+ pts & 10+ reb,SGM,,TAB,19.0,0.5,86.8,,fair 10.17,pending,
+2026-12-14,2026-12-14 08:34,tabsgm,SGM,DET@IND,Ausar Thompson,,Triple-double 10/10/10,SGM,,TAB,23.0,0.25,34.8,,fair 17.06,pending,
+2026-12-14,2026-12-14 08:34,tabsgm,SGM,HOU@CHI,Josh Giddey,,10+ reb & 10+ ast,SGM,,TAB,17.0,0.5,112.8,,fair 7.99,pending,
+2026-12-14,2026-12-14 08:34,tabsgm,SGM,LAC@SAS,Stephon Castle,,10+ reb & 10+ ast,SGM,,TAB,17.0,0.5,128.1,,fair 7.45,pending,

@@ -32,12 +32,12 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-13,2026-12-13 13:41,news,A,ATL@POR,Donovan Clingan,,Rebounds,Over,11.5,Sportsbet,2.05,2.0,4.0,beats Pinnacle,tier A;core;tracking agrees;pace agrees,win,12.0
 2026-12-14,2026-12-14 10:13,news,A,LAC@SAS,Isaiah Jackson,,Pts+Reb,Under,11.5,Neds,2.1,2.0,7.4,beats US books,tier A;core,loss,12.0
 2026-12-14,2026-12-14 10:29,news,B,LAC@SAS,Luke Kornet,,Assists,Over,1.5,Dabble,2.4,0.5,10.8,beats US books,tier B;core;role over half,loss,1.0
-2026-12-15,2026-12-14 16:25,propswatch,A,ATL@PHO,Jordan Goodwin,,Rebounds,Over,3.5,TABtouch,1.85,1.0,4.3,beats US books,tier A;core;role over half;tracking agrees;pace agrees,pending,
-2026-12-15,2026-12-14 17:56,propswatch,A,GSW@MEM,Zach Edey,,Rebounds,Over,7.5,Dabble,2.25,1.0,4.8,beats US books,tier A;core;role over half;tracking agrees,pending,
-2026-12-15,2026-12-14 18:26,propswatch,A,MIN@UTA,Jaden McDaniels,,Rebounds,Over,5.5,Neds,2.15,1.7,6.3,beats US books,tier A;core;pace agrees,pending,
-2026-12-15,2026-12-14 18:57,propswatch,B,ATL@PHO,Devin Booker,,Assists,Over,4.5,TABtouch,1.72,1.0,4.4,beats US books,tier B;core,pending,
-2026-12-15,2026-12-15 09:43,late,A,PHI@ORL,LeBron James,,Assists,Over,6.5,TABtouch,2.3,2.0,7.5,beats Pinnacle,tier A;core;tracking agrees,pending,
-2026-12-15,2026-12-15 10:10,news,B,BRK@DET,Tolu Smith,,Pts+Reb,Under,13.5,Ladbrokes,2.02,1.0,5.3,beats US books,tier B;core,pending,
+2026-12-15,2026-12-14 16:25,propswatch,A,ATL@PHO,Jordan Goodwin,,Rebounds,Over,3.5,TABtouch,1.85,1.0,4.3,beats US books,tier A;core;role over half;tracking agrees;pace agrees,loss,3.0
+2026-12-15,2026-12-14 17:56,propswatch,A,GSW@MEM,Zach Edey,,Rebounds,Over,7.5,Dabble,2.25,1.0,4.8,beats US books,tier A;core;role over half;tracking agrees,loss,6.0
+2026-12-15,2026-12-14 18:26,propswatch,A,MIN@UTA,Jaden McDaniels,,Rebounds,Over,5.5,Neds,2.15,1.7,6.3,beats US books,tier A;core;pace agrees,win,13.0
+2026-12-15,2026-12-14 18:57,propswatch,B,ATL@PHO,Devin Booker,,Assists,Over,4.5,TABtouch,1.72,1.0,4.4,beats US books,tier B;core,loss,2.0
+2026-12-15,2026-12-15 09:43,late,A,PHI@ORL,LeBron James,,Assists,Over,6.5,TABtouch,2.3,2.0,7.5,beats Pinnacle,tier A;core;tracking agrees,loss,6.0
+2026-12-15,2026-12-15 10:10,news,B,BRK@DET,Tolu Smith,,Pts+Reb,Under,13.5,Ladbrokes,2.02,1.0,5.3,beats US books,tier B;core,win,13.0
 2026-12-08,2026-12-08 08:33,tabsgm,SGM,MIA@IND,Bam Adebayo,,8+ reb & 8+ ast,SGM,,TAB,15.0,0.5,37.3,,fair 10.93,loss,reb 1 ast 1
 2026-12-08,2026-12-08 08:33,tabsgm,SGM,CHO@TOR,Jakob Poeltl,,10+ pts & 10+ reb,SGM,,TAB,6.0,1.0,-2.9,,fair 6.18,win,pts 18 reb 10
 2026-12-08,2026-12-08 08:33,tabsgm,SGM,CHO@TOR,Moussa Diabate,,10+ pts & 10+ reb,SGM,,TAB,3.9,0.5,33.2,,fair 2.93,win,pts 19 reb 11
@@ -65,8 +65,8 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-14,2026-12-14 08:34,tabsgm,SGM,DET@IND,Ausar Thompson,,Triple-double 10/10/10,SGM,,TAB,23.0,0.25,34.8,,fair 17.06,loss,pts 9 reb 8 ast 2
 2026-12-14,2026-12-14 08:34,tabsgm,SGM,HOU@CHI,Josh Giddey,,10+ reb & 10+ ast,SGM,,TAB,17.0,0.5,112.8,,fair 7.99,loss,reb 3 ast 11
 2026-12-14,2026-12-14 08:34,tabsgm,SGM,LAC@SAS,Stephon Castle,,10+ reb & 10+ ast,SGM,,TAB,17.0,0.5,128.1,,fair 7.45,loss,reb 6 ast 6
-2026-12-15,2026-12-15 10:49,tabsgm,SGM,TOR@CHO,Scottie Barnes,,10+ reb & 10+ ast,SGM,,TAB,34.0,0.5,52.3,,fair 22.32,pending,
-2026-12-15,2026-12-15 10:49,tabsgm,SGM,BRK@DET,Danny Wolf,,10+ pts & 10+ reb,SGM,,TAB,8.5,0.5,24.9,,fair 6.81,pending,
-2026-12-15,2026-12-15 10:49,tabsgm,SGM,BRK@DET,Julius Randle,,8+ reb & 8+ ast,SGM,,TAB,31.0,0.5,134.0,,fair 13.25,pending,
-2026-12-15,2026-12-15 10:49,tabsgm,SGM,PHI@ORL,Goga Bitadze,,10+ pts & 10+ reb,SGM,,TAB,5.0,1.0,-40.3,,fair 8.38,pending,
-2026-12-15,2026-12-15 11:49,tabsgm,SGM,MIL@DAL,Daniel Gafford,,10+ pts & 10+ reb,SGM,,TAB,4.9,0.5,40.5,,fair 3.49,pending,
+2026-12-15,2026-12-15 10:49,tabsgm,SGM,TOR@CHO,Scottie Barnes,,10+ reb & 10+ ast,SGM,,TAB,34.0,0.5,52.3,,fair 22.32,loss,reb 6 ast 6
+2026-12-15,2026-12-15 10:49,tabsgm,SGM,BRK@DET,Danny Wolf,,10+ pts & 10+ reb,SGM,,TAB,8.5,0.5,24.9,,fair 6.81,loss,pts 0 reb 3
+2026-12-15,2026-12-15 10:49,tabsgm,SGM,BRK@DET,Julius Randle,,8+ reb & 8+ ast,SGM,,TAB,31.0,0.5,134.0,,fair 13.25,loss,reb 11 ast 1
+2026-12-15,2026-12-15 10:49,tabsgm,SGM,PHI@ORL,Goga Bitadze,,10+ pts & 10+ reb,SGM,,TAB,5.0,1.0,-40.3,,fair 8.38,loss,pts 16 reb 7
+2026-12-15,2026-12-15 11:49,tabsgm,SGM,MIL@DAL,Daniel Gafford,,10+ pts & 10+ reb,SGM,,TAB,4.9,0.5,40.5,,fair 3.49,win,pts 16 reb 11

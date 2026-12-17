@@ -1,121 +1,165 @@
 rid,game,code,tip,player,team,opp,combo,spec,legs,chance,fair_odds,log_chance,hits10,lift,best_book,best_price,sb_price,pb_price,sb_product,pb_product,ev_sb,ev_pb,ev_pct,stake_pct,verdict,min10,games,opp_factor,view
-1,Nuggets @ Blazers,DEN@POR,15:10,Deni Avdija,POR,DEN,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,88.7,1.13,66,8,1.12,Sportsbet,1.2,1.2,,1.16,,6.5,,6.5,0,Pass,32.9,120,1.01,best
-2,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,15+ pts & 4+ reb & 6+ ast,P15R4A6,3,47.8,2.09,41,6,1.14,Sportsbet,2.2,2.2,,2.13,,5.1,,5.1,0,Pass,34.5,120,1.03,best
-3,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,10+ pts & 4+ reb & 6+ ast,P10R4A6,3,62.8,1.59,46,6,1.06,Sportsbet,1.67,1.67,,1.62,,4.8,,4.8,0,Pass,34.5,120,1.03,best
-4,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,58.1,1.72,57,8,1.12,Sportsbet,1.8,1.8,,1.73,,4.6,,4.6,0,Pass,34.5,120,1.03,best
-5,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,60.1,1.66,50,5,1.16,Sportsbet,1.73,1.73,,1.69,,4.1,,4.1,0,Pass,30.7,120,1.02,best
-6,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,54.3,1.84,58,7,1.1,Sportsbet,1.91,1.91,,1.85,,3.7,,3.7,0,Pass,34.5,120,1.02,best
-7,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,77.5,1.29,67,9,1.1,Sportsbet,1.33,1.33,,1.31,,3.1,,3.1,0,Pass,34.5,120,1.03,best
-8,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,73.6,1.36,63,8,1.18,Sportsbet,1.4,1.4,,1.39,,3.1,,3.1,0,Pass,30.7,120,1.02,best
-9,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,49.0,2.04,48,5,1.17,Sportsbet,2.1,2.1,,2.03,,2.8,,2.8,0,Pass,30.7,120,1.02,best
-10,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,51.3,1.95,40,6,1.05,Sportsbet,2.0,2.0,,1.97,,2.6,,2.6,0,Pass,30.0,120,1.01,best
-11,Spurs @ Cavaliers,SAS@CLE,12:11,Dylan Harper,SAS,CLE,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,51.3,1.95,40,5,1.21,Sportsbet,2.0,2.0,,1.94,,2.6,,2.6,0,Pass,28.7,91,1.03,best
-12,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,59.2,1.69,56,7,1.09,Sportsbet,1.73,1.73,,1.72,,2.3,,2.3,0,Pass,34.7,120,1.02,best
-13,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,10+ pts & 10+ reb & 2+ ast,P10R10A2,3,46.4,2.16,38,6,1.1,Sportsbet,2.2,2.2,,2.19,,2.1,,2.1,0,Pass,30.0,120,1.01,best
-14,Nuggets @ Blazers,DEN@POR,15:10,Cameron Johnson,DEN,POR,2+ ast & 1+ threes,A2T1,2,61.1,1.64,59,8,1.09,Sportsbet,1.67,1.67,,1.57,,2.1,,2.1,0,Pass,28.3,120,0.95,best
-15,Spurs @ Cavaliers,SAS@CLE,12:11,Dylan Harper,SAS,CLE,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,53.4,1.87,36,5,1.13,Sportsbet,1.91,1.91,,1.86,,2.0,,2.0,0,Pass,28.7,91,1.03,best
-16,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,48.5,2.06,34,2,1.11,Sportsbet,2.1,2.1,,2.07,,1.7,,1.7,0,Pass,36.0,120,0.95,best
-17,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,10+ pts & 2+ ast,P10A2,2,53.2,1.88,50,7,1.04,Sportsbet,1.91,1.91,,1.79,,1.7,,1.7,0,Pass,30.0,120,1.01,best
-18,Nuggets @ Blazers,DEN@POR,15:10,Deni Avdija,POR,DEN,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,72.5,1.38,61,8,1.15,Sportsbet,1.4,1.4,,1.39,,1.5,,1.5,0,Pass,32.9,120,1.01,best
-19,Nuggets @ Blazers,DEN@POR,15:10,Deni Avdija,POR,DEN,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,74.6,1.34,63,8,1.14,Sportsbet,1.36,1.36,,1.36,,1.4,,1.4,0,Pass,32.9,120,1.01,best
-20,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,15+ pts & 2+ ast,P15A2,2,89.7,1.11,88,10,1.07,Sportsbet,1.13,1.13,,1.1,,1.4,,1.4,0,Pass,34.5,120,1.02,best
-21,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,49.3,2.03,32,3,1.12,Sportsbet,2.05,2.05,,1.99,,1.1,,1.1,0,Pass,36.0,120,0.95,best
-22,Nuggets @ Blazers,DEN@POR,15:10,Deni Avdija,POR,DEN,15+ pts & 4+ reb,P15R4,2,91.7,1.09,77,8,1.06,Sportsbet,1.1,1.1,,1.08,,0.9,,0.9,0,Pass,32.9,120,1.01,best
-23,Nuggets @ Blazers,DEN@POR,15:10,Nikola Jokić,DEN,POR,15+ pts & 6+ reb,P15R6,2,91.7,1.09,75,8,1.06,Sportsbet,1.1,1.1,,1.08,,0.9,,0.9,0,Pass,36.0,120,0.95,best
-24,Spurs @ Cavaliers,SAS@CLE,12:11,Dylan Harper,SAS,CLE,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,42.0,2.38,29,4,1.19,Sportsbet,2.4,2.4,,2.42,,0.9,,0.9,0,Pass,28.7,91,1.03,best
-25,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,15+ pts & 2+ ast,P15A2,2,91.6,1.09,76,8,1.06,Sportsbet,1.1,1.1,,1.08,,0.8,,0.8,0,Pass,36.0,120,0.95,best
-26,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,45.8,2.18,48,5,1.15,Sportsbet,2.2,2.2,,2.18,,0.8,,0.8,0,Pass,34.5,120,1.02,best
-27,Spurs @ Cavaliers,SAS@CLE,12:11,Victor Wembanyama,SAS,CLE,20+ pts & 1+ threes,P20T1,2,89.2,1.12,78,10,1.1,Sportsbet,1.13,1.13,,1.11,,0.8,,0.8,0,Pass,35.0,120,1.03,best
-28,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,4+ ast & 1+ threes,A4T1,2,86.1,1.16,78,10,1.06,Sportsbet,1.17,1.17,,1.14,,0.8,,0.8,0,Pass,34.5,120,1.03,best
-29,Spurs @ Cavaliers,SAS@CLE,12:11,Dylan Harper,SAS,CLE,10+ pts & 2+ ast,P10A2,2,91.6,1.09,73,8,1.1,Sportsbet,1.1,1.1,,1.08,,0.8,,0.8,0,Pass,28.7,91,1.03,best
-30,Nuggets @ Blazers,DEN@POR,15:10,Deni Avdija,POR,DEN,15+ pts & 4+ ast,P15A4,2,88.8,1.13,78,9,1.09,Sportsbet,1.13,1.13,,1.11,,0.3,,0.3,0,Pass,32.9,120,1.01,best
-31,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,2+ ast & 2+ threes,A2T2,2,77.7,1.29,56,5,1.03,Sportsbet,1.29,1.29,,1.25,,0.3,,0.3,0,Pass,36.0,120,0.95,best
-32,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,65.6,1.52,63,7,1.11,Sportsbet,1.53,1.53,,1.53,,0.3,,0.3,0,Pass,34.5,120,1.02,best
-33,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,57.9,1.73,39,3,1.04,Sportsbet,1.73,1.73,,1.69,,0.2,,0.2,0,Pass,36.0,120,0.95,best
-34,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,48.9,2.05,39,5,1.05,Sportsbet,2.05,2.05,,2.02,,0.2,,0.2,0,Pass,34.5,120,1.03,best
-35,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,41.7,2.4,27,2,1.19,Sportsbet,2.4,2.4,,2.44,,0.1,,0.1,0,Pass,36.0,120,0.95,best
-36,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,15+ pts & 1+ threes,P15T1,2,91.0,1.1,72,8,1.06,Sportsbet,1.1,1.1,,1.09,,0.1,,0.1,0,Pass,36.0,120,0.95,best
-37,Spurs @ Cavaliers,SAS@CLE,12:11,Dylan Harper,SAS,CLE,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,66.7,1.5,52,7,1.21,Sportsbet,1.5,1.5,,1.49,,0.1,,0.1,0,Pass,28.7,91,1.03,best
-38,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,44.5,2.25,42,5,1.04,Sportsbet,2.25,2.25,,2.29,,0.1,,0.1,0,Pass,34.7,120,1.02,best
-39,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,10+ pts & 4+ reb,P10R4,2,77.5,1.29,75,9,1.06,Sportsbet,1.29,1.29,,1.26,,-0.0,,-0.0,0,Pass,34.5,120,1.03,best
-40,Nuggets @ Blazers,DEN@POR,15:10,Christian Braun,DEN,POR,4+ reb & 1+ threes,R4T1,2,52.3,1.91,47,6,1.0,Sportsbet,1.91,1.91,,1.81,,-0.1,,-0.1,0,Pass,32.3,120,0.95,best
-41,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,15+ pts & 1+ threes,P15T1,2,88.3,1.13,87,10,1.07,Sportsbet,1.13,1.13,,1.12,,-0.2,,-0.2,0,Pass,34.5,120,1.02,best
-42,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,20+ pts & 2+ ast,P20A2,2,76.3,1.31,55,5,1.03,Sportsbet,1.3,1.3,,1.27,,-0.7,,-0.7,0,Pass,36.0,120,0.95,best
-43,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,10+ pts & 4+ ast,P10A4,2,87.9,1.14,81,10,1.06,Sportsbet,1.13,1.13,,1.12,,-0.7,,-0.7,0,Pass,34.5,120,1.03,best
-44,Nuggets @ Blazers,DEN@POR,15:10,Scoot Henderson,POR,DEN,10+ pts & 2+ ast,P10A2,2,61.2,1.63,49,7,1.08,Sportsbet,1.62,1.62,,1.57,,-0.9,,-0.9,0,Pass,27.8,120,1.01,best
-45,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,10+ pts & 4+ reb & 6+ ast,P10R4A6,3,41.5,2.41,37,4,1.13,Sportsbet,2.38,2.38,,2.41,,-1.1,,-1.1,0,Pass,34.7,120,1.02,best
-46,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,10+ pts & 4+ reb,P10R4,2,82.1,1.22,73,8,1.1,Sportsbet,1.2,1.2,,1.2,,-1.5,,-1.5,0,Pass,30.7,120,1.02,best
-47,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,2+ ast & 1+ threes,A2T1,2,94.6,1.06,75,8,1.06,Sportsbet,1.04,1.04,,1.05,,-1.6,,-1.6,0,Pass,36.0,120,0.95,best
-48,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,2+ ast & 1+ threes,A2T1,2,51.5,1.94,48,6,1.09,Sportsbet,1.91,1.91,,1.83,,-1.6,,-1.6,0,Pass,33.7,120,1.01,best
-49,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,10+ pts & 4+ ast,P10A4,2,78.7,1.27,82,9,1.06,Sportsbet,1.25,1.25,,1.24,,-1.6,,-1.6,0,Pass,34.7,120,1.02,best
-50,Nuggets @ Blazers,DEN@POR,15:10,Ja Morant,POR,DEN,10+ pts & 4+ ast,P10A4,2,87.0,1.15,61,6,1.06,Sportsbet,1.13,1.13,,1.13,,-1.7,,-1.7,0,Pass,29.1,89,1.01,best
-51,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,4+ ast & 1+ threes,A4T1,2,75.6,1.32,59,5,1.04,Sportsbet,1.3,1.3,,1.29,,-1.7,,-1.7,0,Pass,36.0,120,0.95,best
-52,Nuggets @ Blazers,DEN@POR,15:10,Aaron Gordon,DEN,POR,2+ ast & 1+ threes,A2T1,2,50.4,1.98,48,5,1.01,Sportsbet,1.95,1.95,,1.89,,-1.7,,-1.7,0,Pass,27.4,120,0.95,best
-53,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,4+ ast & 1+ threes,A4T1,2,81.9,1.22,88,10,1.07,Sportsbet,1.2,1.2,,1.2,,-1.7,,-1.7,0,Pass,34.7,120,1.02,best
-54,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,4+ reb & 1+ threes,R4T1,2,75.6,1.32,71,9,1.05,Sportsbet,1.3,1.3,,1.29,,-1.7,,-1.7,0,Pass,34.5,120,1.03,best
-55,Nuggets @ Blazers,DEN@POR,15:10,Christian Braun,DEN,POR,2+ ast & 1+ threes,A2T1,2,56.8,1.76,65,9,1.08,Sportsbet,1.73,1.73,,1.69,,-1.8,,-1.8,0,Pass,32.3,120,0.95,best
-56,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,20+ pts & 1+ threes,P20T1,2,76.1,1.31,54,6,1.08,Sportsbet,1.29,1.29,,1.29,,-1.8,,-1.8,0,Pass,36.0,120,0.95,best
-57,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,4+ reb & 4+ ast,R4A4,2,80.4,1.24,75,9,1.07,Sportsbet,1.22,1.22,,1.22,,-1.9,,-1.9,0,Pass,34.5,120,1.03,best
-58,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,10+ reb & 2+ ast,R10A2,2,56.6,1.77,57,7,1.06,Sportsbet,1.73,1.73,,1.68,,-2.0,,-2.0,0,Pass,30.0,120,1.01,best
-59,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,4+ reb & 2+ ast,R4A2,2,80.3,1.25,74,8,1.06,Sportsbet,1.22,1.22,,1.22,,-2.0,,-2.0,0,Pass,30.7,120,1.02,best
-60,Nuggets @ Blazers,DEN@POR,15:10,Christian Braun,DEN,POR,10+ pts & 2+ ast,P10A2,2,49.0,2.04,60,8,1.07,Sportsbet,2.0,2.0,,1.94,,-2.1,,-2.1,0,Pass,32.3,120,0.95,best
-61,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,10+ pts & 2+ ast,P10A2,2,73.6,1.36,70,8,1.1,Sportsbet,1.33,1.33,,1.32,,-2.1,,-2.1,0,Pass,30.7,120,1.02,best
-62,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,4+ reb & 2+ threes,R4T2,2,56.5,1.77,51,5,1.03,Sportsbet,1.73,1.73,,1.69,,-2.2,,-2.2,0,Pass,33.7,120,1.01,best
-63,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,33.9,2.95,28,3,1.09,Sportsbet,2.88,2.88,,2.98,,-2.3,,-2.3,0,Pass,33.7,120,1.01,best
-64,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,41.1,2.44,41,4,1.24,Sportsbet,2.38,2.38,,2.48,,-2.3,,-2.3,0,Pass,30.7,120,1.02,best
-65,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,10+ pts & 1+ threes,P10T1,2,83.4,1.2,81,10,1.09,Sportsbet,1.17,1.17,,1.19,,-2.4,,-2.4,0,Pass,34.5,120,1.03,best
-66,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,15+ pts & 4+ ast,P15A4,2,73.3,1.36,60,5,1.05,Sportsbet,1.33,1.33,,1.33,,-2.5,,-2.5,0,Pass,36.0,120,0.95,best
-67,Nuggets @ Blazers,DEN@POR,15:10,Scoot Henderson,POR,DEN,2+ ast & 1+ threes,A2T1,2,67.7,1.48,54,7,1.12,Sportsbet,1.44,1.44,,1.43,,-2.5,,-2.5,0,Pass,27.8,120,1.01,best
-68,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,15+ pts & 2+ threes,P15T2,2,75.5,1.32,56,6,1.08,Sportsbet,1.29,1.29,,1.3,,-2.6,,-2.6,0,Pass,36.0,120,0.95,best
-69,Nuggets @ Blazers,DEN@POR,15:10,Scoot Henderson,POR,DEN,10+ pts & 1+ threes,P10T1,2,75.5,1.32,53,7,1.09,Sportsbet,1.29,1.29,,1.31,,-2.6,,-2.6,0,Pass,27.8,120,1.01,best
-70,Spurs @ Cavaliers,SAS@CLE,12:11,Devin Vassell,SAS,CLE,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,36.9,2.71,30,3,1.08,Sportsbet,2.63,2.63,,2.77,,-2.9,,-2.9,0,Pass,33.5,120,1.03,best
-71,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,20+ pts & 2+ ast,P20A2,2,72.9,1.37,81,10,1.06,Sportsbet,1.33,1.33,,1.33,,-3.0,,-3.0,0,Pass,34.5,120,1.02,best
-72,Nuggets @ Blazers,DEN@POR,15:10,Deni Avdija,POR,DEN,20+ pts & 4+ ast,P20A4,2,74.6,1.34,74,9,1.11,Sportsbet,1.3,1.3,,1.31,,-3.1,,-3.1,0,Pass,32.9,120,1.01,best
-73,Nuggets @ Blazers,DEN@POR,15:10,Ja Morant,POR,DEN,10+ pts & 1+ threes,P10T1,2,85.7,1.17,71,9,1.07,Sportsbet,1.13,1.13,,1.15,,-3.1,,-3.1,0,Pass,29.1,89,1.01,best
-74,Nuggets @ Blazers,DEN@POR,15:10,Ja Morant,POR,DEN,4+ ast & 1+ threes,A4T1,2,79.5,1.26,52,6,1.08,Sportsbet,1.22,1.22,,1.23,,-3.1,,-3.1,0,Pass,29.1,89,1.01,best
-75,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,40.7,2.46,38,3,1.21,Sportsbet,2.38,2.38,,2.47,,-3.2,,-3.2,0,Pass,30.7,120,1.02,best
-76,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,10+ pts & 4+ reb,P10R4,2,57.9,1.73,51,5,1.03,Sportsbet,1.67,1.67,,1.67,,-3.4,,-3.4,0,Pass,33.7,120,1.01,best
-77,Nuggets @ Blazers,DEN@POR,15:10,Christian Braun,DEN,POR,4+ reb & 2+ ast,R4A2,2,48.3,2.07,51,7,1.04,Sportsbet,2.0,2.0,,1.96,,-3.4,,-3.4,0,Pass,32.3,120,0.95,best
-78,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,38.6,2.59,45,5,1.15,Sportsbet,2.5,2.5,,2.63,,-3.5,,-3.5,0,Pass,34.5,120,1.02,best
-79,Nuggets @ Blazers,DEN@POR,15:10,Aaron Gordon,DEN,POR,4+ reb & 2+ ast,R4A2,2,49.4,2.02,46,5,1.03,Sportsbet,1.95,1.95,,1.92,,-3.7,,-3.7,0,Pass,27.4,120,0.95,best
-80,Nuggets @ Blazers,DEN@POR,15:10,Cameron Johnson,DEN,POR,10+ pts & 2+ ast,P10A2,2,42.7,2.34,50,7,1.09,Sportsbet,2.25,2.25,,2.22,,-3.9,,-3.9,0,Pass,28.3,120,0.95,best
-81,Nuggets @ Blazers,DEN@POR,15:10,Cameron Johnson,DEN,POR,2+ ast & 2+ threes,A2T2,2,42.7,2.34,46,7,1.1,Sportsbet,2.25,2.25,,2.22,,-3.9,,-3.9,0,Pass,28.3,120,0.95,best
-82,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,10+ pts & 1+ threes,P10T1,2,85.0,1.18,85,9,1.06,Sportsbet,1.13,1.13,,1.17,,-4.0,,-4.0,0,Pass,34.7,120,1.02,best
-83,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,4+ reb & 1+ threes,R4T1,2,68.3,1.46,68,9,1.07,Sportsbet,1.4,1.4,,1.41,,-4.4,,-4.4,0,Pass,33.7,120,1.01,best
-84,Nuggets @ Blazers,DEN@POR,15:10,Christian Braun,DEN,POR,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,36.3,2.76,36,6,1.08,Sportsbet,2.63,2.63,,2.82,,-4.6,,-4.6,0,Pass,32.3,120,0.95,best
-85,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,10+ pts & 1+ threes,P10T1,2,78.2,1.28,58,5,1.11,Sportsbet,1.22,1.22,,1.26,,-4.7,,-4.7,0,Pass,33.7,120,1.01,best
-86,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,10+ pts & 8+ reb,P10R8,2,67.9,1.47,58,7,1.05,Sportsbet,1.4,1.4,,1.43,,-4.9,,-4.9,0,Pass,30.0,120,1.01,best
-87,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,4+ ast & 2+ threes,A4T2,2,62.1,1.61,78,9,1.06,Sportsbet,1.53,1.53,,1.55,,-5.0,,-5.0,0,Pass,34.7,120,1.02,best
-88,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,8+ reb & 2+ ast,R8A2,2,63.2,1.58,62,8,1.05,Sportsbet,1.5,1.5,,1.52,,-5.2,,-5.2,0,Pass,30.0,120,1.01,best
-89,Nuggets @ Blazers,DEN@POR,15:10,Ja Morant,POR,DEN,10+ pts & 6+ ast,P10A6,2,61.9,1.61,49,4,1.04,Sportsbet,1.53,1.53,,1.54,,-5.2,,-5.2,0,Pass,29.1,89,1.01,best
-90,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,35.9,2.78,35,5,1.16,Sportsbet,2.63,2.63,,2.73,,-5.6,,-5.6,0,Pass,30.7,120,1.02,best
-91,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,25+ pts & 4+ reb & 2+ ast,P25R4A2,3,37.7,2.65,41,5,1.08,Sportsbet,2.5,2.5,,2.65,,-5.7,,-5.7,0,Pass,34.5,120,1.02,best
-92,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,10+ pts & 4+ reb & 8+ ast,P10R4A8,3,39.3,2.55,34,5,1.14,Sportsbet,2.4,2.4,,2.53,,-5.7,,-5.7,0,Pass,34.5,120,1.03,best
-93,Spurs @ Cavaliers,SAS@CLE,12:11,Stephon Castle,SAS,CLE,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,33.6,2.97,33,5,1.14,Sportsbet,2.8,2.8,,2.92,,-5.8,,-5.8,0,Pass,34.5,120,1.03,best
-94,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,20+ pts & 1+ threes,P20T1,2,72.4,1.38,80,10,1.07,Sportsbet,1.3,1.3,,1.36,,-5.9,,-5.9,0,Pass,34.5,120,1.02,best
-95,Nuggets @ Blazers,DEN@POR,15:10,Julian Strawther,DEN,POR,2+ ast & 1+ threes,A2T1,2,45.8,2.18,44,7,1.12,Sportsbet,2.05,2.05,,2.07,,-6.0,,-6.0,0,Pass,21.3,120,0.95,best
-96,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,10+ pts & 10+ reb,P10R10,2,61.1,1.64,54,7,1.08,Sportsbet,1.53,1.53,,1.59,,-6.5,,-6.5,0,Pass,30.0,120,1.01,best
-97,Nuggets @ Blazers,DEN@POR,15:10,Ja Morant,POR,DEN,10+ pts & 2+ threes,P10T2,2,55.7,1.79,52,6,1.05,Sportsbet,1.67,1.67,,1.72,,-6.9,,-6.9,0,Pass,29.1,89,1.01,best
-98,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,25+ pts & 4+ reb & 4+ ast,P25R4A4,3,27.4,3.65,33,4,1.17,Sportsbet,3.4,3.4,,3.76,,-7.0,,-7.0,0,Pass,34.5,120,1.02,best
-99,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,12+ reb & 2+ ast,R12A2,2,42.0,2.38,45,6,1.1,Sportsbet,2.2,2.2,,2.24,,-7.6,,-7.6,0,Pass,30.0,120,1.01,best
-100,Nuggets @ Blazers,DEN@POR,15:10,Donovan Clingan,POR,DEN,10+ pts & 12+ reb & 2+ ast,P10R12A2,3,35.1,2.85,32,6,1.23,Sportsbet,2.63,2.63,,2.91,,-7.8,,-7.8,0,Pass,30.0,120,1.01,best
-101,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,15+ pts & 4+ reb & 6+ ast,P15R4A6,3,31.7,3.16,28,3,1.08,Sportsbet,2.88,2.88,,3.23,,-8.7,,-8.7,0,Pass,34.7,120,1.02,best
-102,Spurs @ Cavaliers,SAS@CLE,12:11,Dylan Harper,SAS,CLE,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,33.2,3.01,26,4,1.09,Sportsbet,2.75,2.75,,2.97,,-8.7,,-8.7,0,Pass,28.7,91,1.03,best
-103,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,4+ reb & 2+ ast,R4A2,2,38.3,2.61,45,6,1.07,Sportsbet,2.38,2.38,,2.44,,-8.8,,-8.8,0,Pass,33.7,120,1.01,best
-104,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,26.7,3.75,31,3,1.13,Sportsbet,3.4,3.4,,3.64,,-9.4,,-9.4,0,Pass,30.7,120,1.02,best
-105,Nuggets @ Blazers,DEN@POR,15:10,Jamal Murray,DEN,POR,20+ pts & 2+ threes,P20T2,2,64.6,1.55,46,6,1.2,Sportsbet,1.4,1.4,,1.54,,-9.6,,-9.6,0,Pass,36.0,120,0.95,best
-106,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,29.9,3.34,30,4,1.21,Sportsbet,3.0,3.0,,3.33,,-10.2,,-10.2,0,Pass,30.7,120,1.02,best
-107,Nuggets @ Blazers,DEN@POR,15:10,Christian Braun,DEN,POR,10+ pts & 1+ threes,P10T1,2,55.4,1.81,60,8,1.13,Sportsbet,1.62,1.62,,1.8,,-10.3,,-10.3,0,Pass,32.3,120,0.95,best
-108,Nuggets @ Blazers,DEN@POR,15:10,Cameron Johnson,DEN,POR,10+ pts & 1+ threes,P10T1,2,58.2,1.72,65,9,1.1,Sportsbet,1.53,1.53,,1.68,,-10.9,,-10.9,0,Pass,28.3,120,0.95,best
-109,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,10+ pts & 2+ threes,P10T2,2,65.3,1.53,76,8,1.07,Sportsbet,1.36,1.36,,1.51,,-11.2,,-11.2,0,Pass,34.7,120,1.02,best
-110,Spurs @ Cavaliers,SAS@CLE,12:11,Jarrett Allen,CLE,SAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,26.0,3.84,28,3,1.15,Sportsbet,3.4,3.4,,3.78,,-11.5,,-11.5,0,Pass,29.9,120,1.02,best
-111,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,15+ pts & 8+ reb & 2+ ast,P15R8A2,3,28.4,3.52,31,2,1.28,Sportsbet,3.1,3.1,,3.62,,-11.9,,-11.9,0,Pass,30.7,120,1.02,best
-112,Nuggets @ Blazers,DEN@POR,15:10,Toumani Camara,POR,DEN,10+ pts & 2+ threes,P10T2,2,66.1,1.51,51,5,1.27,Sportsbet,1.33,1.33,,1.5,,-12.0,,-12.0,0,Pass,33.7,120,1.01,best
-113,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,28.7,3.48,27,3,1.03,Sportsbet,3.0,3.0,,3.44,,-13.8,,-13.8,0,Pass,34.7,120,1.02,best
-114,Spurs @ Cavaliers,SAS@CLE,12:11,Peyton Watson,CLE,SAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,25.3,3.95,27,2,0.98,Sportsbet,3.4,3.4,,4.04,,-13.9,,-13.9,0,Pass,27.4,120,1.02,best
-115,Spurs @ Cavaliers,SAS@CLE,12:11,James Harden,CLE,SAS,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,25.3,3.95,30,4,1.1,Sportsbet,3.4,3.4,,4.04,,-14.0,,-14.0,0,Pass,34.7,120,1.02,best
-116,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,30+ pts & 4+ reb & 2+ ast,P30R4A2,3,21.3,4.69,29,4,1.17,Sportsbet,4.0,4.0,,4.65,,-14.7,,-14.7,0,Pass,34.5,120,1.02,best
-117,Spurs @ Cavaliers,SAS@CLE,12:11,Jarrett Allen,CLE,SAS,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,22.2,4.5,25,3,1.27,Sportsbet,3.75,3.75,,4.6,,-16.6,,-16.6,0,Pass,29.9,120,1.02,best
-118,Spurs @ Cavaliers,SAS@CLE,12:11,Donovan Mitchell,CLE,SAS,15+ pts & 4+ reb & 6+ ast,P15R4A6,3,19.8,5.04,26,2,1.12,Sportsbet,4.0,4.0,,4.89,,-20.7,,-20.7,0,Pass,34.5,120,1.02,best
-119,Nuggets @ Blazers,DEN@POR,15:10,Cameron Johnson,DEN,POR,10+ pts & 2+ threes,P10T2,2,42.9,2.33,53,8,1.17,Sportsbet,1.8,1.8,,2.37,,-22.9,,-22.9,0,Pass,28.3,120,0.95,best
-120,Spurs @ Cavaliers,SAS@CLE,12:11,Evan Mobley,CLE,SAS,15+ pts & 10+ reb & 2+ ast,P15R10A2,3,17.7,5.64,26,2,1.36,Sportsbet,4.33,4.33,,5.87,,-23.2,,-23.2,0,Pass,30.7,120,1.02,best
+1,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,57.4,1.74,44,5,1.13,Sportsbet,1.91,1.91,,1.77,,9.6,,9.6,0,Bet,33.8,101,0.98,best
+2,Blazers @ Pacers,POR@IND,11:10,Deni Avdija,POR,IND,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,76.0,1.32,59,7,1.12,Sportsbet,1.4,1.4,,1.35,,6.4,,6.4,0,Pass,33.0,120,1.03,best
+3,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,54.5,1.84,32,2,1.14,Sportsbet,1.95,1.95,,1.83,,6.2,,6.2,0,Pass,35.5,120,1.03,best
+4,Mavericks @ 76ers,DAL@PHI,11:10,Cooper Flagg,DAL,PHI,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,90.7,1.1,68,9,1.12,Sportsbet,1.17,1.17,,1.11,,6.1,,6.1,0,Pass,36.8,94,0.99,best
+5,Blazers @ Pacers,POR@IND,11:10,Deni Avdija,POR,IND,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,87.8,1.14,62,7,1.11,Sportsbet,1.2,1.2,,1.17,,5.3,,5.3,0,Pass,33.0,120,1.03,best
+6,Blazers @ Pacers,POR@IND,11:10,Ivica Zubac,IND,POR,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,54.9,1.82,28,3,0.99,Sportsbet,1.91,1.91,,1.8,,4.8,,4.8,0,Pass,28.0,120,0.94,best
+7,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,46.6,2.15,27,2,1.21,Sportsbet,2.25,2.25,,2.18,,4.8,,4.8,0,Pass,35.5,120,1.03,best
+8,Blazers @ Pacers,POR@IND,11:10,Andrew Nembhard,IND,POR,10+ pts & 4+ ast,P10A4,2,80.4,1.24,53,4,1.02,Sportsbet,1.29,1.29,,1.22,,3.7,,3.7,0,Pass,31.8,120,0.94,best
+9,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,91.6,1.09,71,9,1.12,Sportsbet,1.13,1.13,,1.1,,3.5,,3.5,0,Pass,31.9,116,0.98,best
+10,Blazers @ Pacers,POR@IND,11:10,Andrew Nembhard,IND,POR,4+ ast & 1+ threes,A4T1,2,86.1,1.16,64,6,1.04,Sportsbet,1.2,1.2,,1.14,,3.3,,3.3,0,Pass,31.8,120,0.94,best
+11,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,10+ pts & 4+ reb & 6+ ast,P10R4A6,3,50.3,1.99,41,4,1.05,Sportsbet,2.05,2.05,,1.99,,3.2,,3.2,0,Pass,32.6,120,0.98,best
+12,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,68.7,1.46,43,4,1.06,Sportsbet,1.5,1.5,,1.49,,3.0,,3.0,0,Pass,31.9,116,0.98,best
+13,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,51.4,1.95,48,6,1.11,Sportsbet,2.0,2.0,,1.96,,2.8,,2.8,0,Pass,32.6,120,0.98,best
+14,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,2+ ast & 1+ threes,A2T1,2,79.5,1.26,75,9,1.07,Sportsbet,1.29,1.29,,1.23,,2.6,,2.6,0,Pass,33.8,101,0.98,best
+15,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,78.7,1.27,65,8,1.14,Sportsbet,1.3,1.3,,1.27,,2.3,,2.3,0,Pass,31.9,116,0.98,best
+16,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,20+ pts & 4+ ast,P20A4,2,53.6,1.87,50,4,1.05,Sportsbet,1.91,1.91,,1.78,,2.3,,2.3,0,Pass,33.6,120,0.98,best
+17,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,4+ reb & 1+ threes,R4T1,2,68.2,1.47,54,6,1.01,Sportsbet,1.5,1.5,,1.42,,2.2,,2.2,0,Pass,33.8,101,0.98,best
+18,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,59.0,1.69,47,6,1.09,Sportsbet,1.73,1.73,,1.64,,2.1,,2.1,0,Pass,31.9,116,0.98,best
+19,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,46.3,2.16,44,6,1.06,Sportsbet,2.2,2.2,,2.18,,1.9,,1.9,0,Pass,29.6,120,1.03,best
+20,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,66.6,1.5,43,4,1.1,Sportsbet,1.53,1.53,,1.53,,1.9,,1.9,0,Pass,29.5,120,0.94,best
+21,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,76.6,1.3,48,5,1.06,Sportsbet,1.33,1.33,,1.3,,1.9,,1.9,0,Pass,31.9,116,0.98,best
+22,Blazers @ Pacers,POR@IND,11:10,Ivica Zubac,IND,POR,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,48.4,2.06,27,3,0.99,Sportsbet,2.1,2.1,,2.08,,1.7,,1.7,0,Pass,28.0,120,0.94,best
+23,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,49.6,2.02,36,3,1.07,Sportsbet,2.05,2.05,,2.05,,1.6,,1.6,0,Pass,29.5,120,0.94,best
+24,Blazers @ Pacers,POR@IND,11:10,Toumani Camara,POR,IND,10+ pts & 4+ reb,P10R4,2,58.7,1.7,54,6,1.03,Sportsbet,1.73,1.73,,1.65,,1.5,,1.5,0,Pass,33.7,120,1.03,best
+25,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,20+ pts & 6+ reb & 2+ ast,P20R6A2,3,46.1,2.17,37,4,1.06,Sportsbet,2.2,2.2,,2.18,,1.5,,1.5,0,Pass,31.9,116,0.98,best
+26,Blazers @ Pacers,POR@IND,11:10,Deni Avdija,POR,IND,15+ pts & 4+ ast,P15A4,2,89.7,1.11,80,9,1.09,Sportsbet,1.13,1.13,,1.1,,1.3,,1.3,0,Pass,33.0,120,1.03,best
+27,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,74.2,1.35,64,7,1.1,Sportsbet,1.36,1.36,,1.38,,1.0,,1.0,0,Pass,32.6,120,0.98,best
+28,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,49.2,2.03,48,7,1.1,Sportsbet,2.05,2.05,,1.97,,0.8,,0.8,0,Pass,29.6,120,1.03,best
+29,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,4+ reb & 2+ ast,R4A2,2,91.6,1.09,77,9,1.06,Sportsbet,1.1,1.1,,1.08,,0.8,,0.8,0,Pass,31.9,116,0.98,best
+30,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 2+ ast,P10A2,2,91.6,1.09,76,9,1.08,Sportsbet,1.1,1.1,,1.08,,0.8,,0.8,0,Pass,31.9,116,0.98,best
+31,Mavericks @ 76ers,DAL@PHI,11:10,Cooper Flagg,DAL,PHI,4+ reb & 4+ ast,R4A4,2,91.6,1.09,76,9,1.06,Sportsbet,1.1,1.1,,1.08,,0.8,,0.8,0,Pass,36.8,94,0.99,best
+32,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,2+ ast & 1+ threes,A2T1,2,91.6,1.09,66,6,1.05,Sportsbet,1.1,1.1,,1.08,,0.8,,0.8,0,Pass,33.6,120,0.98,best
+33,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,10+ pts & 4+ ast,P10A4,2,77.9,1.28,81,9,1.08,Sportsbet,1.29,1.29,,1.25,,0.5,,0.5,0,Pass,32.6,120,0.98,best
+34,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,52.6,1.9,48,5,1.07,Sportsbet,1.91,1.91,,1.92,,0.4,,0.4,0,Pass,32.6,120,0.98,best
+35,Blazers @ Pacers,POR@IND,11:10,Ja Morant,POR,IND,4+ ast & 1+ threes,A4T1,2,77.1,1.3,55,6,1.09,Sportsbet,1.3,1.3,,1.27,,0.3,,0.3,0,Pass,30.2,90,1.03,best
+36,Blazers @ Pacers,POR@IND,11:10,Toumani Camara,POR,IND,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,38.0,2.63,32,4,1.12,Sportsbet,2.63,2.63,,2.65,,0.1,,0.1,0,Pass,33.7,120,1.03,best
+37,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,15+ pts & 1+ threes,P15T1,2,91.0,1.1,75,8,1.06,Sportsbet,1.1,1.1,,1.09,,0.1,,0.1,0,Pass,35.5,120,1.03,best
+38,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,71.4,1.4,51,5,1.06,Sportsbet,1.4,1.4,,1.38,,-0.0,,-0.0,0,Pass,29.5,120,0.94,best
+39,Blazers @ Pacers,POR@IND,11:10,Ivica Zubac,IND,POR,10+ pts & 6+ reb,P10R6,2,76.9,1.3,51,6,1.09,Sportsbet,1.3,1.3,,1.27,,0.0,,0.0,0,Pass,28.0,120,0.94,best
+40,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,4+ reb & 2+ ast,R4A2,2,75.2,1.33,63,7,1.05,Sportsbet,1.33,1.33,,1.29,,-0.0,,-0.0,0,Pass,33.8,101,0.98,best
+41,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,10+ pts & 2+ ast,P10A2,2,85.3,1.17,84,9,1.06,Sportsbet,1.17,1.17,,1.15,,-0.2,,-0.2,0,Pass,29.5,120,0.94,best
+42,Mavericks @ 76ers,DAL@PHI,11:10,Cooper Flagg,DAL,PHI,15+ pts & 4+ reb,P15R4,2,90.7,1.1,77,9,1.06,Sportsbet,1.1,1.1,,1.09,,-0.2,,-0.2,0,Pass,36.8,94,0.99,best
+43,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,4+ ast & 1+ threes,A4T1,2,76.8,1.3,58,5,1.03,Sportsbet,1.3,1.3,,1.27,,-0.2,,-0.2,0,Pass,35.5,120,1.03,best
+44,Hawks @ Nuggets,ATL@DEN,13:10,Christian Braun,DEN,ATL,4+ reb & 1+ threes,R4T1,2,59.8,1.67,52,6,1.01,Sportsbet,1.67,1.67,,1.6,,-0.2,,-0.2,0,Pass,32.0,120,1.03,best
+45,Blazers @ Pacers,POR@IND,11:10,Scoot Henderson,POR,IND,10+ pts & 2+ ast,P10A2,2,55.4,1.81,52,8,1.09,Sportsbet,1.8,1.8,,1.72,,-0.3,,-0.3,0,Pass,28.4,120,1.03,best
+46,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,51.1,1.96,45,6,1.15,Sportsbet,1.95,1.95,,1.89,,-0.3,,-0.3,0,Pass,31.9,116,0.98,best
+47,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,4+ ast & 1+ threes,A4T1,2,49.8,2.01,58,8,1.04,Sportsbet,2.0,2.0,,1.9,,-0.3,,-0.3,0,Pass,33.8,101,0.98,best
+48,Blazers @ Pacers,POR@IND,11:10,Deni Avdija,POR,IND,20+ pts & 4+ ast,P20A4,2,76.6,1.3,76,9,1.11,Sportsbet,1.3,1.3,,1.27,,-0.4,,-0.4,0,Pass,33.0,120,1.03,best
+49,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,36.9,2.71,35,5,1.13,Sportsbet,2.7,2.7,,2.74,,-0.4,,-0.4,0,Pass,33.8,101,0.98,best
+50,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,4+ reb & 1+ threes,R4T1,2,74.9,1.34,61,7,1.04,Sportsbet,1.33,1.33,,1.3,,-0.4,,-0.4,0,Pass,32.6,120,0.98,best
+51,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 4+ reb,P10R4,2,95.7,1.05,87,10,1.07,Sportsbet,1.04,1.04,,1.04,,-0.5,,-0.5,0,Pass,31.9,116,0.98,best
+52,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,10+ pts & 2+ ast,P10A2,2,66.3,1.51,61,6,1.05,Sportsbet,1.5,1.5,,1.45,,-0.5,,-0.5,0,Pass,33.8,101,0.98,best
+53,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,2+ ast & 1+ threes,A2T1,2,76.4,1.31,70,8,1.05,Sportsbet,1.3,1.3,,1.28,,-0.7,,-0.7,0,Pass,29.5,120,0.94,best
+54,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,15+ pts & 2+ ast,P15A2,2,76.4,1.31,66,6,1.05,Sportsbet,1.3,1.3,,1.28,,-0.7,,-0.7,0,Pass,29.5,120,0.94,best
+55,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,15+ pts & 2+ ast,P15A2,2,87.9,1.14,86,9,1.06,Sportsbet,1.13,1.13,,1.12,,-0.7,,-0.7,0,Pass,33.6,120,0.98,best
+56,Mavericks @ 76ers,DAL@PHI,11:10,Cooper Flagg,DAL,PHI,15+ pts & 4+ ast,P15A4,2,94.6,1.06,79,10,1.08,Sportsbet,1.05,1.05,,1.05,,-0.7,,-0.7,0,Pass,36.8,94,0.99,best
+57,Hawks @ Nuggets,ATL@DEN,13:10,Onyeka Okongwu,ATL,DEN,4+ reb & 1+ threes,R4T1,2,87.9,1.14,68,7,1.04,Sportsbet,1.13,1.13,,1.12,,-0.7,,-0.7,0,Pass,30.6,120,1.01,best
+58,Blazers @ Pacers,POR@IND,11:10,Ja Morant,POR,IND,10+ pts & 1+ threes,P10T1,2,84.8,1.18,73,9,1.07,Sportsbet,1.17,1.17,,1.16,,-0.8,,-0.8,0,Pass,30.2,90,1.03,best
+59,Hawks @ Nuggets,ATL@DEN,13:10,Dyson Daniels,ATL,DEN,6+ reb & 4+ ast,R6A4,2,82.6,1.21,66,8,1.11,Sportsbet,1.2,1.2,,1.19,,-0.8,,-0.8,0,Pass,34.2,120,1.01,best
+60,Hawks @ Nuggets,ATL@DEN,13:10,Onyeka Okongwu,ATL,DEN,6+ reb & 1+ threes,R6T1,2,76.3,1.31,51,5,1.06,Sportsbet,1.3,1.3,,1.28,,-0.8,,-0.8,0,Pass,30.6,120,1.01,best
+61,Blazers @ Pacers,POR@IND,11:10,Deni Avdija,POR,IND,15+ pts & 1+ threes,P15T1,2,90.1,1.11,73,7,1.09,Sportsbet,1.1,1.1,,1.1,,-0.9,,-0.9,0,Pass,33.0,120,1.03,best
+62,Blazers @ Pacers,POR@IND,11:10,Andrew Nembhard,IND,POR,10+ pts & 1+ threes,P10T1,2,76.8,1.3,52,5,1.16,Sportsbet,1.29,1.29,,1.29,,-0.9,,-0.9,0,Pass,31.8,120,0.94,best
+63,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,4+ ast & 1+ threes,A4T1,2,72.9,1.37,65,8,1.06,Sportsbet,1.36,1.36,,1.33,,-0.9,,-0.9,0,Pass,32.6,120,0.98,best
+64,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,15+ pts & 4+ ast,P15A4,2,76.0,1.32,59,5,1.04,Sportsbet,1.3,1.3,,1.28,,-1.2,,-1.2,0,Pass,35.5,120,1.03,best
+65,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,50.6,1.98,41,5,1.07,Sportsbet,1.95,1.95,,1.9,,-1.3,,-1.3,0,Pass,31.9,116,0.98,best
+66,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 6+ reb,P10R6,2,82.2,1.22,78,8,1.06,Sportsbet,1.2,1.2,,1.19,,-1.4,,-1.4,0,Pass,31.9,116,0.98,best
+67,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 4+ ast,P10A4,2,59.1,1.69,51,6,1.06,Sportsbet,1.67,1.67,,1.61,,-1.4,,-1.4,0,Pass,31.9,116,0.98,best
+68,Blazers @ Pacers,POR@IND,11:10,Deni Avdija,POR,IND,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,68.4,1.46,58,7,1.14,Sportsbet,1.44,1.44,,1.47,,-1.5,,-1.5,0,Pass,33.0,120,1.03,best
+69,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 2+ ast,P10A2,2,49.2,2.03,53,7,1.05,Sportsbet,2.0,2.0,,1.93,,-1.6,,-1.6,0,Pass,29.6,120,1.03,best
+70,Blazers @ Pacers,POR@IND,11:10,Ja Morant,POR,IND,10+ pts & 4+ ast,P10A4,2,87.0,1.15,63,6,1.06,Sportsbet,1.13,1.13,,1.13,,-1.7,,-1.7,0,Pass,30.2,90,1.03,best
+71,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,4+ ast & 1+ threes,A4T1,2,70.2,1.42,58,5,1.07,Sportsbet,1.4,1.4,,1.38,,-1.7,,-1.7,0,Pass,33.6,120,0.98,best
+72,Blazers @ Pacers,POR@IND,11:10,Toumani Camara,POR,IND,2+ ast & 1+ threes,A2T1,2,56.8,1.76,52,7,1.09,Sportsbet,1.73,1.73,,1.67,,-1.8,,-1.8,0,Pass,33.7,120,1.03,best
+73,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,4+ reb & 4+ ast,R4A4,2,78.5,1.27,70,7,1.05,Sportsbet,1.25,1.25,,1.24,,-1.8,,-1.8,0,Pass,32.6,120,0.98,best
+74,Hawks @ Nuggets,ATL@DEN,13:10,Nikola Jokić,DEN,ATL,15+ pts & 1+ threes,P15T1,2,76.1,1.31,76,9,1.06,Sportsbet,1.29,1.29,,1.29,,-1.8,,-1.8,0,Pass,35.6,120,1.03,best
+75,Blazers @ Pacers,POR@IND,11:10,Scoot Henderson,POR,IND,2+ ast & 1+ threes,A2T1,2,63.9,1.56,57,8,1.12,Sportsbet,1.53,1.53,,1.5,,-2.2,,-2.2,0,Pass,28.4,120,1.03,best
+76,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,15+ pts & 4+ reb,P15R4,2,71.9,1.39,52,5,1.09,Sportsbet,1.36,1.36,,1.36,,-2.2,,-2.2,0,Pass,29.5,120,0.94,best
+77,Mavericks @ 76ers,DAL@PHI,11:10,Cooper Flagg,DAL,PHI,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,67.9,1.47,58,9,1.13,Sportsbet,1.44,1.44,,1.45,,-2.2,,-2.2,0,Pass,36.8,94,0.99,best
+78,Hawks @ Nuggets,ATL@DEN,13:10,Nickeil Alexander-Walker,ATL,DEN,15+ pts & 1+ threes,P15T1,2,86.5,1.16,78,9,1.1,Sportsbet,1.13,1.13,,1.14,,-2.3,,-2.3,0,Pass,31.4,120,1.01,best
+79,Hawks @ Nuggets,ATL@DEN,13:10,Onyeka Okongwu,ATL,DEN,8+ reb & 1+ threes,R8T1,2,56.4,1.77,44,4,1.05,Sportsbet,1.73,1.73,,1.68,,-2.3,,-2.3,0,Pass,30.6,120,1.01,best
+80,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,10+ pts & 4+ reb,P10R4,2,79.9,1.25,60,6,1.05,Sportsbet,1.22,1.22,,1.22,,-2.5,,-2.5,0,Pass,29.5,120,0.94,best
+81,Blazers @ Pacers,POR@IND,11:10,Toumani Camara,POR,IND,4+ reb & 2+ threes,R4T2,2,56.4,1.77,54,6,1.03,Sportsbet,1.73,1.73,,1.69,,-2.5,,-2.5,0,Pass,33.7,120,1.03,best
+82,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,15+ pts & 4+ reb,P15R4,2,79.9,1.25,61,6,1.05,Sportsbet,1.22,1.22,,1.22,,-2.5,,-2.5,0,Pass,31.9,116,0.98,best
+83,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,10+ pts & 1+ threes,P10T1,2,75.5,1.32,70,9,1.07,Sportsbet,1.29,1.29,,1.31,,-2.6,,-2.6,0,Pass,32.6,120,0.98,best
+84,Hawks @ Nuggets,ATL@DEN,13:10,Dyson Daniels,ATL,DEN,6+ reb & 6+ ast,R6A6,2,64.9,1.54,39,5,1.07,Sportsbet,1.5,1.5,,1.48,,-2.6,,-2.6,0,Pass,34.2,120,1.01,best
+85,Blazers @ Pacers,POR@IND,11:10,Andrew Nembhard,IND,POR,6+ ast & 1+ threes,A6T1,2,67.5,1.48,52,5,1.05,Sportsbet,1.44,1.44,,1.43,,-2.7,,-2.7,0,Pass,31.8,120,0.94,best
+86,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,15+ pts & 4+ ast,P15A4,2,67.5,1.48,72,7,1.05,Sportsbet,1.44,1.44,,1.43,,-2.7,,-2.7,0,Pass,33.6,120,0.98,best
+87,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,15+ pts & 2+ threes,P15T2,2,74.8,1.34,60,6,1.08,Sportsbet,1.3,1.3,,1.31,,-2.7,,-2.7,0,Pass,35.5,120,1.03,best
+88,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,20+ pts & 1+ threes,P20T1,2,75.4,1.33,59,6,1.08,Sportsbet,1.29,1.29,,1.3,,-2.7,,-2.7,0,Pass,35.5,120,1.03,best
+89,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,40.8,2.45,30,3,1.1,Sportsbet,2.38,2.38,,2.45,,-2.8,,-2.8,0,Pass,29.5,120,0.94,best
+90,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,55.6,1.8,48,6,1.18,Sportsbet,1.75,1.75,,1.74,,-2.8,,-2.8,0,Pass,31.9,116,0.98,best
+91,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 10+ reb & 2+ ast,P10R10A2,3,40.5,2.47,37,5,1.07,Sportsbet,2.4,2.4,,2.51,,-2.9,,-2.9,0,Pass,29.6,120,1.03,best
+92,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,4+ reb & 2+ ast,R4A2,2,71.4,1.4,55,5,1.03,Sportsbet,1.36,1.36,,1.36,,-2.9,,-2.9,0,Pass,29.5,120,0.94,best
+93,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,4+ reb & 1+ threes,R4T1,2,71.4,1.4,52,6,1.07,Sportsbet,1.36,1.36,,1.36,,-2.9,,-2.9,0,Pass,29.5,120,0.94,best
+94,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,15+ pts & 6+ reb,P15R6,2,69.3,1.44,54,4,1.02,Sportsbet,1.4,1.4,,1.4,,-2.9,,-2.9,0,Pass,31.9,116,0.98,best
+95,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,15+ pts & 1+ threes,P15T1,2,77.5,1.29,63,7,1.09,Sportsbet,1.25,1.25,,1.28,,-3.1,,-3.1,0,Pass,29.5,120,0.94,best
+96,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,10+ pts & 1+ threes,P10T1,2,85.6,1.17,76,9,1.06,Sportsbet,1.13,1.13,,1.15,,-3.2,,-3.2,0,Pass,29.5,120,0.94,best
+97,Blazers @ Pacers,POR@IND,11:10,Toumani Camara,POR,IND,10+ pts & 1+ threes,P10T1,2,77.4,1.29,61,6,1.11,Sportsbet,1.25,1.25,,1.27,,-3.2,,-3.2,0,Pass,33.7,120,1.03,best
+98,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 8+ reb,P10R8,2,58.0,1.73,56,6,1.06,Sportsbet,1.67,1.67,,1.64,,-3.2,,-3.2,0,Pass,31.9,116,0.98,best
+99,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,20+ pts & 2+ ast,P20A2,2,55.9,1.79,56,5,1.03,Sportsbet,1.73,1.73,,1.71,,-3.3,,-3.3,0,Pass,29.5,120,0.94,best
+100,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,20+ pts & 2+ ast,P20A2,2,69.0,1.45,57,5,1.04,Sportsbet,1.4,1.4,,1.4,,-3.4,,-3.4,0,Pass,33.6,120,0.98,best
+101,Blazers @ Pacers,POR@IND,11:10,Aaron Nesmith,IND,POR,10+ pts & 1+ threes,P10T1,2,74.8,1.34,50,6,1.16,Sportsbet,1.29,1.29,,1.32,,-3.5,,-3.5,0,Pass,30.6,120,0.94,best
+102,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,10+ pts & 4+ reb,P10R4,2,80.4,1.24,75,8,1.06,Sportsbet,1.2,1.2,,1.22,,-3.5,,-3.5,0,Pass,32.6,120,0.98,best
+103,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,4+ reb & 4+ ast,R4A4,2,47.0,2.13,52,7,1.06,Sportsbet,2.05,2.05,,2.0,,-3.5,,-3.5,0,Pass,33.8,101,0.98,best
+104,Hawks @ Nuggets,ATL@DEN,13:10,Onyeka Okongwu,ATL,DEN,15+ pts & 4+ reb,P15R4,2,55.7,1.79,49,5,1.05,Sportsbet,1.73,1.73,,1.7,,-3.6,,-3.6,0,Pass,30.6,120,1.01,best
+105,Blazers @ Pacers,POR@IND,11:10,Toumani Camara,POR,IND,4+ reb & 1+ threes,R4T1,2,68.6,1.46,70,9,1.07,Sportsbet,1.4,1.4,,1.4,,-3.9,,-3.9,0,Pass,33.7,120,1.03,best
+106,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,8+ reb & 2+ ast,R8A2,2,55.6,1.8,53,6,1.12,Sportsbet,1.73,1.73,,1.71,,-3.9,,-3.9,0,Pass,31.9,116,0.98,best
+107,Hawks @ Nuggets,ATL@DEN,13:10,Kingston Flemings,ATL,DEN,4+ reb & 4+ ast,R4A4,2,55.6,1.8,31,4,1.08,Sportsbet,1.73,1.73,,1.71,,-3.9,,-3.9,0,Pass,27.4,21,1.01,best
+108,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,6+ reb & 2+ ast,R6A2,2,78.7,1.27,70,8,1.08,Sportsbet,1.22,1.22,,1.24,,-4.0,,-4.0,0,Pass,31.9,116,0.98,best
+109,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,15+ pts & 1+ threes,P15T1,2,84.9,1.18,65,6,1.08,Sportsbet,1.13,1.13,,1.17,,-4.0,,-4.0,0,Pass,33.6,120,0.98,best
+110,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,6+ reb & 2+ ast,R6A2,2,68.4,1.46,70,9,1.07,Sportsbet,1.4,1.4,,1.41,,-4.3,,-4.3,0,Pass,29.6,120,1.03,best
+111,Hawks @ Nuggets,ATL@DEN,13:10,Aaron Wiggins,ATL,DEN,4+ reb & 1+ threes,R4T1,2,53.1,1.88,42,4,1.03,Sportsbet,1.8,1.8,,1.78,,-4.4,,-4.4,0,Pass,27.1,120,1.01,best
+112,Hawks @ Nuggets,ATL@DEN,13:10,Dyson Daniels,ATL,DEN,8+ reb & 4+ ast,R8A4,2,62.4,1.6,52,6,1.08,Sportsbet,1.53,1.53,,1.53,,-4.5,,-4.5,0,Pass,34.2,120,1.01,best
+113,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 10+ reb,P10R10,2,53.0,1.89,52,6,1.06,Sportsbet,1.8,1.8,,1.82,,-4.7,,-4.7,0,Pass,29.6,120,1.03,best
+114,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ reb & 2+ ast,R10A2,2,52.9,1.89,54,6,1.05,Sportsbet,1.8,1.8,,1.79,,-4.8,,-4.8,0,Pass,29.6,120,1.03,best
+115,Hawks @ Nuggets,ATL@DEN,13:10,Kingston Flemings,ATL,DEN,4+ ast & 1+ threes,A4T1,2,52.9,1.89,26,1,1.04,Sportsbet,1.8,1.8,,1.79,,-4.8,,-4.8,0,Pass,27.4,21,1.01,best
+116,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,2+ ast & 2+ threes,A2T2,2,48.7,2.06,56,6,1.05,Sportsbet,1.95,1.95,,1.94,,-5.1,,-5.1,0,Pass,29.5,120,0.94,best
+117,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,43.1,2.32,33,3,1.0,Sportsbet,2.2,2.2,,2.21,,-5.2,,-5.2,0,Pass,29.5,120,0.94,best
+118,Hawks @ Nuggets,ATL@DEN,13:10,Nickeil Alexander-Walker,ATL,DEN,15+ pts & 2+ threes,P15T2,2,78.9,1.27,70,8,1.1,Sportsbet,1.2,1.2,,1.25,,-5.3,,-5.3,0,Pass,31.4,120,1.01,best
+119,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 6+ reb,P10R6,2,67.5,1.48,66,8,1.07,Sportsbet,1.4,1.4,,1.43,,-5.5,,-5.5,0,Pass,29.6,120,1.03,best
+120,Blazers @ Pacers,POR@IND,11:10,Kelly Oubre Jr.,IND,POR,4+ reb & 1+ threes,R4T1,2,54.0,1.85,51,6,1.07,Sportsbet,1.75,1.75,,1.75,,-5.5,,-5.5,0,Pass,29.0,120,0.94,best
+121,Hawks @ Nuggets,ATL@DEN,13:10,Aaron Wiggins,ATL,DEN,15+ pts & 1+ threes,P15T1,2,58.3,1.72,50,6,1.05,Sportsbet,1.62,1.62,,1.65,,-5.6,,-5.6,0,Pass,27.1,120,1.01,best
+122,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,33.6,2.97,34,4,1.26,Sportsbet,2.8,2.8,,3.01,,-5.8,,-5.8,0,Pass,33.8,101,0.98,best
+123,Blazers @ Pacers,POR@IND,11:10,Scoot Henderson,POR,IND,10+ pts & 1+ threes,P10T1,2,72.3,1.38,56,8,1.09,Sportsbet,1.3,1.3,,1.36,,-6.0,,-6.0,0,Pass,28.4,120,1.03,best
+124,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,8+ reb & 2+ ast,R8A2,2,61.4,1.63,64,8,1.06,Sportsbet,1.53,1.53,,1.56,,-6.1,,-6.1,0,Pass,29.6,120,1.03,best
+125,Hawks @ Nuggets,ATL@DEN,13:10,Cameron Johnson,DEN,ATL,4+ reb & 1+ threes,R4T1,2,41.7,2.4,34,2,0.98,Sportsbet,2.25,2.25,,2.21,,-6.1,,-6.1,0,Pass,28.0,120,1.03,best
+126,Hawks @ Nuggets,ATL@DEN,13:10,Nickeil Alexander-Walker,ATL,DEN,4+ reb & 1+ threes,R4T1,2,44.6,2.24,40,3,1.06,Sportsbet,2.1,2.1,,2.09,,-6.4,,-6.4,0,Pass,31.4,120,1.01,best
+127,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 8+ reb,P10R8,2,61.0,1.64,60,7,1.05,Sportsbet,1.53,1.53,,1.58,,-6.6,,-6.6,0,Pass,29.6,120,1.03,best
+128,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,20+ pts & 1+ threes,P20T1,2,57.6,1.74,54,6,1.09,Sportsbet,1.62,1.62,,1.71,,-6.7,,-6.7,0,Pass,29.5,120,0.94,best
+129,Hawks @ Nuggets,ATL@DEN,13:10,Aaron Wiggins,ATL,DEN,4+ reb & 2+ threes,R4T2,2,42.4,2.36,36,3,1.01,Sportsbet,2.2,2.2,,2.21,,-6.7,,-6.7,0,Pass,27.1,120,1.01,best
+130,Hawks @ Nuggets,ATL@DEN,13:10,Nickeil Alexander-Walker,ATL,DEN,20+ pts & 1+ threes,P20T1,2,66.3,1.51,52,5,1.08,Sportsbet,1.4,1.4,,1.46,,-7.2,,-7.2,0,Pass,31.4,120,1.01,best
+131,Hawks @ Nuggets,ATL@DEN,13:10,Nickeil Alexander-Walker,ATL,DEN,15+ pts & 4+ reb,P15R4,2,41.2,2.43,39,3,1.08,Sportsbet,2.25,2.25,,2.3,,-7.4,,-7.4,0,Pass,31.4,120,1.01,best
+132,Hawks @ Nuggets,ATL@DEN,13:10,Luguentz Dort,ATL,DEN,4+ reb & 1+ threes,R4T1,2,43.9,2.28,30,3,0.98,Sportsbet,2.1,2.1,,2.11,,-7.9,,-7.9,0,Pass,24.9,120,1.01,best
+133,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,38.3,2.61,41,4,1.09,Sportsbet,2.4,2.4,,2.5,,-8.1,,-8.1,0,Pass,33.6,120,0.98,best
+134,Hawks @ Nuggets,ATL@DEN,13:10,Onyeka Okongwu,ATL,DEN,15+ pts & 1+ threes,P15T1,2,53.0,1.89,49,5,1.14,Sportsbet,1.73,1.73,,1.84,,-8.3,,-8.3,0,Pass,30.6,120,1.01,best
+135,Hawks @ Nuggets,ATL@DEN,13:10,Onyeka Okongwu,ATL,DEN,4+ reb & 2+ threes,R4T2,2,59.8,1.67,54,5,1.06,Sportsbet,1.53,1.53,,1.59,,-8.5,,-8.5,0,Pass,30.6,120,1.01,best
+136,Blazers @ Pacers,POR@IND,11:10,Kelly Oubre Jr.,IND,POR,10+ pts & 1+ threes,P10T1,2,65.1,1.54,61,7,1.1,Sportsbet,1.4,1.4,,1.52,,-8.9,,-8.9,0,Pass,29.0,120,0.94,best
+137,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,10+ pts & 2+ threes,P10T2,2,54.3,1.84,60,7,1.05,Sportsbet,1.67,1.67,,1.75,,-9.3,,-9.3,0,Pass,29.5,120,0.94,best
+138,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,15+ pts & 2+ threes,P15T2,2,50.4,1.99,55,7,1.17,Sportsbet,1.8,1.8,,1.94,,-9.4,,-9.4,0,Pass,29.5,120,0.94,best
+139,Mavericks @ 76ers,DAL@PHI,11:10,LeBron James,PHI,DAL,10+ pts & 6+ reb & 6+ ast,P10R6A6,3,36.1,2.77,34,4,1.14,Sportsbet,2.5,2.5,,2.77,,-9.8,,-9.8,0,Pass,32.6,120,0.98,best
+140,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,25.7,3.89,26,2,1.16,Sportsbet,3.5,3.5,,3.97,,-10.0,,-10.0,0,Pass,33.6,120,0.98,best
+141,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,31.2,3.2,28,2,1.08,Sportsbet,2.88,2.88,,3.12,,-10.1,,-10.1,0,Pass,33.6,120,0.98,best
+142,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,31.2,3.21,38,4,1.18,Sportsbet,2.88,2.88,,3.19,,-10.2,,-10.2,0,Pass,33.6,120,0.98,best
+143,Blazers @ Pacers,POR@IND,11:10,Pascal Siakam,IND,POR,20+ pts & 6+ reb & 2+ ast,P20R6A2,3,31.2,3.21,28,3,1.19,Sportsbet,2.88,2.88,,3.28,,-10.3,,-10.3,0,Pass,29.5,120,0.94,best
+144,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,10+ pts & 1+ threes,P10T1,2,62.2,1.61,56,6,1.1,Sportsbet,1.44,1.44,,1.59,,-10.4,,-10.4,0,Pass,33.8,101,0.98,best
+145,Hawks @ Nuggets,ATL@DEN,13:10,Jamal Murray,DEN,ATL,20+ pts & 2+ threes,P20T2,2,63.5,1.57,51,6,1.19,Sportsbet,1.4,1.4,,1.56,,-11.1,,-11.1,0,Pass,35.5,120,1.03,best
+146,Hawks @ Nuggets,ATL@DEN,13:10,Nickeil Alexander-Walker,ATL,DEN,20+ pts & 2+ threes,P20T2,2,61.4,1.63,47,4,1.07,Sportsbet,1.44,1.44,,1.6,,-11.6,,-11.6,0,Pass,31.4,120,1.01,best
+147,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,22.1,4.53,27,4,1.23,Sportsbet,4.0,4.0,,4.65,,-11.7,,-11.7,0,Pass,33.8,101,0.98,best
+148,Blazers @ Pacers,POR@IND,11:10,Donovan Clingan,POR,IND,10+ pts & 12+ reb & 2+ ast,P10R12A2,3,29.1,3.44,31,5,1.19,Sportsbet,3.0,3.0,,3.52,,-12.7,,-12.7,0,Pass,29.6,120,1.03,best
+149,Hawks @ Nuggets,ATL@DEN,13:10,Christian Braun,DEN,ATL,6+ reb & 1+ threes,R6T1,2,30.9,3.23,27,3,1.01,Sportsbet,2.8,2.8,,2.98,,-13.4,,-13.4,0,Pass,32.0,120,1.03,best
+150,Hawks @ Nuggets,ATL@DEN,13:10,Cameron Johnson,DEN,ATL,4+ reb & 2+ threes,R4T2,2,30.1,3.32,26,2,1.02,Sportsbet,2.88,2.88,,3.07,,-13.4,,-13.4,0,Pass,28.0,120,1.03,best
+151,Blazers @ Pacers,POR@IND,11:10,Toumani Camara,POR,IND,10+ pts & 2+ threes,P10T2,2,65.0,1.54,54,6,1.25,Sportsbet,1.33,1.33,,1.52,,-13.5,,-13.5,0,Pass,33.7,120,1.03,best
+152,Mavericks @ 76ers,DAL@PHI,11:10,Joel Embiid,PHI,DAL,10+ pts & 10+ reb & 2+ ast,P10R10A2,3,36.0,2.78,34,4,1.14,Sportsbet,2.4,2.4,,2.62,,-13.6,,-13.6,0,Pass,31.9,116,0.98,best
+153,Hawks @ Nuggets,ATL@DEN,13:10,Aaron Wiggins,ATL,DEN,15+ pts & 4+ reb,P15R4,2,35.3,2.83,26,2,1.02,Sportsbet,2.4,2.4,,2.72,,-15.2,,-15.2,0,Pass,27.1,120,1.01,best
+154,Hawks @ Nuggets,ATL@DEN,13:10,Christian Braun,DEN,ATL,4+ reb & 2+ threes,R4T2,2,31.7,3.15,26,3,0.88,Sportsbet,2.63,2.63,,2.75,,-16.5,,-16.5,0,Pass,32.0,120,1.03,best
+155,Hawks @ Nuggets,ATL@DEN,13:10,Christian Braun,DEN,ATL,15+ pts & 4+ reb,P15R4,2,29.0,3.45,29,3,0.97,Sportsbet,2.88,2.88,,3.24,,-16.6,,-16.6,0,Pass,32.0,120,1.03,best
+156,Hawks @ Nuggets,ATL@DEN,13:10,Cameron Johnson,DEN,ATL,15+ pts & 1+ threes,P15T1,2,34.7,2.88,32,3,1.03,Sportsbet,2.4,2.4,,2.76,,-16.8,,-16.8,0,Pass,28.0,120,1.03,best
+157,Hawks @ Nuggets,ATL@DEN,13:10,Luguentz Dort,ATL,DEN,15+ pts & 1+ threes,P15T1,2,25.1,3.99,26,4,1.03,Sportsbet,3.3,3.3,,3.8,,-17.3,,-17.3,0,Pass,24.9,120,1.01,best
+158,Mavericks @ 76ers,DAL@PHI,11:10,VJ Edgecombe,PHI,DAL,10+ pts & 4+ reb & 6+ ast,P10R4A6,3,15.0,6.66,26,4,1.23,Sportsbet,5.5,5.5,,6.69,,-17.4,,-17.4,0,Pass,33.8,101,0.98,best
+159,Hawks @ Nuggets,ATL@DEN,13:10,Christian Braun,DEN,ATL,4+ ast & 1+ threes,A4T1,2,21.9,4.57,26,3,1.05,Sportsbet,3.75,3.75,,4.21,,-18.0,,-18.0,0,Pass,32.0,120,1.03,best
+160,Hawks @ Nuggets,ATL@DEN,13:10,Aaron Wiggins,ATL,DEN,15+ pts & 2+ threes,P15T2,2,48.7,2.05,46,6,1.15,Sportsbet,1.67,1.67,,2.05,,-18.6,,-18.6,0,Pass,27.1,120,1.01,best
+161,Mavericks @ 76ers,DAL@PHI,11:10,Tyrese Maxey,PHI,DAL,25+ pts & 4+ reb & 2+ ast,P25R4A2,3,20.3,4.92,25,2,1.18,Sportsbet,4.0,4.0,,4.87,,-18.7,,-18.7,0,Pass,33.6,120,0.98,best
+162,Hawks @ Nuggets,ATL@DEN,13:10,Christian Braun,DEN,ATL,15+ pts & 1+ threes,P15T1,2,32.9,3.04,39,5,1.08,Sportsbet,2.4,2.4,,3.01,,-21.1,,-21.1,0,Pass,32.0,120,1.03,best
+163,Hawks @ Nuggets,ATL@DEN,13:10,Onyeka Okongwu,ATL,DEN,15+ pts & 2+ threes,P15T2,2,39.2,2.55,42,4,1.24,Sportsbet,2.0,2.0,,2.61,,-21.6,,-21.6,0,Pass,30.6,120,1.01,best
+164,Hawks @ Nuggets,ATL@DEN,13:10,Christian Braun,DEN,ATL,15+ pts & 2+ threes,P15T2,2,21.1,4.75,27,5,1.39,Sportsbet,3.0,3.0,,5.19,,-36.8,,-36.8,0,Pass,32.0,120,1.03,best

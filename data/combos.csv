@@ -1,217 +1,61 @@
 rid,game,code,tip,player,team,opp,combo,spec,legs,chance,fair_odds,log_chance,hits10,lift,best_book,best_price,sb_price,pb_price,sb_product,pb_product,ev_sb,ev_pb,ev_pct,stake_pct,verdict,min10,games,opp_factor,view
-1,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,55.9,1.79,34,5,1.08,Sportsbet,1.91,1.91,,1.8,,6.8,,6.8,0,Pass,34.4,120,0.97,best
-2,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,61.0,1.64,35,5,1.15,Sportsbet,1.73,1.73,,1.65,,5.6,,5.6,0,Pass,32.2,28,0.97,best
-3,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,80.4,1.24,56,5,1.08,PointsBet,1.31,1.29,1.31,1.22,1.3,3.7,5.3,5.3,0,Pass,34.0,120,1.12,best
-4,Raptors @ Wizards,TOR@WAS,11:10,Anthony Davis,WAS,TOR,15+ pts & 8+ reb & 2+ ast,P15R8A2,3,60.8,1.64,44,6,1.1,Sportsbet,1.73,1.73,1.65,1.65,1.64,5.2,0.4,5.2,0,Pass,35.6,120,0.89,best
-5,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,54.4,1.84,54,8,1.11,Sportsbet,1.91,1.91,1.77,1.81,1.86,4.0,-3.7,4.0,0,Pass,34.8,25,0.89,best
-6,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,52.9,1.89,57,8,1.14,Sportsbet,1.95,1.95,,1.83,,3.2,,3.2,0,Pass,31.3,120,1.03,best
-7,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,90.6,1.1,62,8,1.17,Sportsbet,1.13,1.13,,1.11,,2.4,,2.4,0,Pass,32.2,28,0.97,best
-8,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,73.1,1.37,66,9,1.09,Sportsbet,1.4,1.4,1.4,1.36,1.41,2.3,2.3,2.3,0,Pass,34.8,25,0.89,best
-9,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,76.7,1.3,49,7,1.15,Sportsbet,1.33,1.33,,1.3,,2.0,,2.0,0,Pass,32.2,28,0.97,best
-10,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,52.3,1.91,39,5,1.11,Sportsbet,1.95,1.95,,1.88,,2.0,,2.0,0,Pass,34.4,120,0.97,best
-11,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,4+ reb & 2+ ast,R4A2,2,87.5,1.14,70,7,1.05,PointsBet,1.16,1.13,1.16,1.1,1.14,-1.1,1.5,1.5,0,Pass,34.0,120,1.12,best
-12,Raptors @ Wizards,TOR@WAS,11:10,Kyshawn George,WAS,TOR,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,58.6,1.71,39,6,1.19,Sportsbet,1.73,1.73,1.71,1.68,1.75,1.4,0.2,1.4,0,Pass,32.7,120,0.89,best
-13,Raptors @ Wizards,TOR@WAS,11:10,Anthony Davis,WAS,TOR,20+ pts & 8+ reb & 2+ ast,P20R8A2,3,48.3,2.07,36,4,1.06,Sportsbet,2.1,2.1,2.0,2.07,2.06,1.3,-3.5,1.3,0,Pass,35.6,120,0.89,best
-14,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,89.6,1.12,64,7,1.11,Sportsbet,1.13,1.13,,1.11,,1.2,,1.2,0,Pass,34.0,120,1.12,best
-15,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,4+ ast & 1+ threes,A4T1,2,89.4,1.12,78,9,1.09,PointsBet,1.13,1.1,1.13,1.09,1.11,-1.6,1.1,1.1,0,Pass,33.1,120,1.12,best
-16,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,2+ ast & 1+ threes,A2T1,2,80.8,1.24,62,6,1.04,PointsBet,1.25,1.2,1.25,1.17,1.24,-3.1,1.0,1.0,0,Pass,34.0,120,1.12,best
-17,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,59.7,1.67,39,3,1.06,PointsBet,1.69,1.67,1.69,1.6,1.72,-0.3,0.9,0.9,0,Pass,34.0,120,1.12,best
-18,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,4+ ast & 1+ threes,A4T1,2,87.6,1.14,77,9,1.07,PointsBet,1.15,1.13,1.15,1.11,1.13,-1.0,0.8,0.8,0,Pass,33.1,120,0.89,best
-19,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,10+ pts & 4+ reb,P10R4,2,91.6,1.09,69,7,1.07,Sportsbet,1.1,1.1,,1.08,,0.8,,0.8,0,Pass,34.0,120,1.12,best
-20,Mavericks @ Warriors,DAL@GSW,14:40,Cooper Flagg,DAL,GSW,15+ pts & 4+ reb & 6+ ast,P15R4A6,3,82.5,1.21,60,9,1.15,Sportsbet,1.22,1.22,,1.21,,0.7,,0.7,0,Pass,37.3,96,1.02,best
-21,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,69.9,1.43,42,5,1.11,Sportsbet,1.44,1.44,,1.42,,0.7,,0.7,0,Pass,32.2,28,0.97,best
-22,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,4+ reb & 2+ ast,R4A2,2,91.5,1.09,74,9,1.07,Sportsbet,1.1,1.1,,1.08,,0.7,,0.7,0,Pass,32.2,28,0.97,best
-23,Raptors @ Wizards,TOR@WAS,11:10,Anthony Davis,WAS,TOR,15+ pts & 10+ reb & 2+ ast,P15R10A2,3,49.0,2.04,37,5,1.11,Sportsbet,2.05,2.05,2.0,1.99,2.04,0.5,-2.0,0.5,0,Pass,35.6,120,0.89,best
-24,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,71.8,1.39,47,6,1.07,Sportsbet,1.4,1.4,,1.39,,0.5,,0.5,0,Pass,34.4,120,0.97,best
-25,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,2+ ast & 1+ threes,A2T1,2,89.0,1.12,79,9,1.06,PointsBet,1.13,1.1,1.13,1.09,1.12,-2.1,0.5,0.5,0,Pass,33.3,106,1.03,best
-26,Raptors @ Wizards,TOR@WAS,11:10,Anthony Davis,WAS,TOR,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,66.9,1.49,46,6,1.08,Sportsbet,1.5,1.5,1.5,1.47,1.49,0.3,0.3,0.3,0,Pass,35.6,120,0.89,best
-27,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,58.0,1.72,39,4,1.09,Sportsbet,1.73,1.73,1.71,1.65,1.79,0.3,-0.8,0.3,0,Pass,34.0,120,1.12,best
-28,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,57.2,1.75,50,7,1.05,Sportsbet,1.75,1.75,1.71,1.71,1.78,0.2,-2.1,0.2,0,Pass,34.8,25,0.89,best
-29,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,59.9,1.67,34,2,1.13,PointsBet,1.67,1.62,1.67,1.59,1.72,-2.9,0.1,0.1,0,Pass,34.0,120,1.12,best
-30,Raptors @ Wizards,TOR@WAS,11:10,Anthony Davis,WAS,TOR,15+ pts & 6+ reb,P15R6,2,88.6,1.13,73,9,1.06,PointsBet,1.13,1.1,1.13,1.1,1.12,-2.5,0.1,0.1,0,Pass,35.6,120,0.89,best
-31,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,59.9,1.67,42,6,1.13,Sportsbet,1.67,1.67,,1.64,,0.1,,0.1,0,Pass,32.2,28,0.97,best
-32,Pistons @ Thunder,DET@OKC,12:10,Isaiah Hartenstein,OKC,DET,6+ reb & 2+ ast,R6A2,2,87.1,1.15,66,7,1.05,PointsBet,1.15,1.13,1.15,1.11,1.14,-1.6,0.1,0.1,0,Pass,29.4,120,0.91,best
-33,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,10+ pts & 4+ ast,P10A4,2,88.5,1.13,72,7,1.05,Sportsbet,1.13,1.13,1.13,1.1,1.12,-0.0,-0.0,-0.0,0,Pass,33.1,120,1.12,best
-34,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,51.3,1.95,35,5,1.11,Sportsbet,1.95,1.95,,1.88,,-0.0,,-0.0,0,Pass,32.2,28,0.97,best
-35,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,4+ reb & 4+ ast,R4A4,2,81.9,1.22,71,8,1.05,Sportsbet,1.22,1.22,,1.19,,-0.0,,-0.0,0,Pass,31.3,120,1.03,best
-36,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ reb & 2+ ast,R4A2,2,77.4,1.29,59,7,1.05,Sportsbet,1.29,1.29,,1.26,,-0.2,,-0.2,0,Pass,34.4,120,0.97,best
-37,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,66.4,1.51,44,4,1.07,Sportsbet,1.5,1.5,,1.46,,-0.3,,-0.3,0,Pass,34.0,120,1.12,best
-38,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 4+ reb,P10R4,2,90.6,1.1,71,8,1.11,Sportsbet,1.1,1.1,,1.09,,-0.3,,-0.3,0,Pass,32.2,28,0.97,best
-39,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 4+ reb,P15R4,2,76.7,1.3,57,7,1.1,Sportsbet,1.3,1.3,,1.27,,-0.3,,-0.3,0,Pass,32.2,28,0.97,best
-40,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,10+ pts & 2+ ast,P10A2,2,82.4,1.21,71,8,1.06,PointsBet,1.21,1.2,1.21,1.17,1.2,-1.1,-0.3,-0.3,0,Pass,33.3,106,1.03,best
-41,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,10+ pts & 2+ ast,P10A2,2,52.2,1.92,72,7,1.05,Sportsbet,1.91,1.91,1.74,1.8,1.8,-0.4,-9.2,-0.4,0,Pass,28.2,120,1.03,best
-42,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,15+ pts & 2+ ast,P15A2,2,83.6,1.2,78,8,1.06,PointsBet,1.19,1.17,1.19,1.14,1.2,-2.2,-0.5,-0.5,0,Pass,34.0,120,1.12,best
-43,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,41.4,2.41,27,4,1.09,Sportsbet,2.4,2.4,,2.43,,-0.5,,-0.5,0,Pass,34.4,120,0.97,best
-44,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ reb & 1+ threes,R4T1,2,76.6,1.31,62,8,1.08,Sportsbet,1.3,1.3,,1.27,,-0.5,,-0.5,0,Pass,34.4,120,0.97,best
-45,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,47.4,2.11,52,7,1.15,Sportsbet,2.1,2.1,1.95,2.09,2.11,-0.5,-7.6,-0.5,0,Pass,31.3,120,1.03,best
-46,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,51.0,1.96,34,3,0.93,Sportsbet,1.95,1.95,1.77,1.89,1.85,-0.6,-9.8,-0.6,0,Pass,33.1,120,1.12,best
-47,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,10+ pts & 2+ ast,P10A2,2,95.6,1.05,88,10,1.07,Sportsbet,1.04,1.04,,1.04,,-0.6,,-0.6,0,Pass,34.0,120,1.12,best
-48,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 2+ ast,P10A2,2,94.6,1.06,70,8,1.08,Sportsbet,1.05,1.05,,1.05,,-0.7,,-0.7,0,Pass,32.2,28,0.97,best
-49,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 4+ ast,P10A4,2,52.0,1.92,65,9,1.1,Sportsbet,1.91,1.91,1.8,1.79,1.82,-0.7,-6.4,-0.7,0,Pass,31.3,120,1.03,best
-50,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,2+ ast & 1+ threes,A2T1,2,87.8,1.14,61,7,1.05,Sportsbet,1.13,1.13,,1.12,,-0.8,,-0.8,0,Pass,32.2,28,0.97,best
-51,Pistons @ Thunder,DET@OKC,12:10,Shai Gilgeous-Alexander,OKC,DET,20+ pts & 4+ reb & 4+ ast,P20R4A4,3,47.2,2.12,37,5,1.03,Sportsbet,2.1,2.1,2.0,2.04,2.11,-0.8,-5.5,-0.8,0,Pass,35.4,120,0.91,best
-52,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 4+ reb,P10R4,2,85.4,1.17,83,10,1.07,PointsBet,1.16,1.13,1.16,1.13,1.17,-3.5,-0.9,-0.9,0,Pass,34.8,25,0.89,best
-53,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,10+ pts & 4+ ast,P10A4,2,87.6,1.14,84,10,1.08,Sportsbet,1.13,1.13,1.13,1.12,1.12,-1.0,-1.0,-1.0,0,Pass,33.1,120,0.89,best
-54,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,10+ pts & 1+ threes,P10T1,2,89.8,1.11,75,7,1.06,PointsBet,1.1,1.06,1.1,1.09,1.11,-4.8,-1.2,-1.2,0,Pass,33.1,120,1.12,best
-55,Raptors @ Wizards,TOR@WAS,11:10,Anthony Davis,WAS,TOR,15+ pts & 8+ reb,P15R8,2,78.9,1.27,68,8,1.06,Sportsbet,1.25,1.25,1.22,1.24,1.23,-1.4,-3.8,-1.4,0,Pass,35.6,120,0.89,best
-56,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 1+ threes,P10T1,2,87.3,1.15,60,7,1.14,Sportsbet,1.13,1.13,,1.13,,-1.4,,-1.4,0,Pass,32.2,28,0.97,best
-57,Raptors @ Wizards,TOR@WAS,11:10,Kyshawn George,WAS,TOR,10+ pts & 2+ ast,P10A2,2,76.4,1.31,64,7,1.08,Sportsbet,1.29,1.29,1.27,1.25,1.29,-1.5,-3.0,-1.5,0,Pass,32.7,120,0.89,best
-58,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,64.3,1.55,45,6,1.15,Sportsbet,1.53,1.53,,1.5,,-1.6,,-1.6,0,Pass,34.0,120,1.12,best
-59,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,4+ reb & 1+ threes,R4T1,2,84.1,1.19,61,7,1.09,Sportsbet,1.17,1.17,,1.17,,-1.6,,-1.6,0,Pass,32.2,28,0.97,best
-60,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,2+ ast & 1+ threes,A2T1,2,50.5,1.98,32,3,0.99,Sportsbet,1.95,1.95,,1.87,,-1.6,,-1.6,0,Pass,19.3,120,1.02,best
-61,Pistons @ Thunder,DET@OKC,12:10,Kevin Huerter,DET,OKC,2+ ast & 1+ threes,A2T1,2,70.3,1.42,63,7,1.08,Sportsbet,1.4,1.4,1.4,1.35,1.39,-1.6,-1.6,-1.6,0,Pass,26.8,120,1.03,best
-62,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,6+ ast & 1+ threes,A6T1,2,70.1,1.43,72,9,1.09,PointsBet,1.4,1.36,1.4,1.36,1.38,-4.7,-1.8,-1.8,0,Pass,33.1,120,1.12,best
-63,Pistons @ Thunder,DET@OKC,12:10,Shai Gilgeous-Alexander,OKC,DET,20+ pts & 1+ threes,P20T1,2,81.8,1.22,71,8,1.06,Sportsbet,1.2,1.2,1.19,1.19,1.22,-1.8,-2.7,-1.8,0,Pass,35.4,120,0.91,best
-64,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,6+ ast & 1+ threes,A6T1,2,74.9,1.34,67,8,1.06,PointsBet,1.31,1.3,1.31,1.28,1.31,-2.6,-1.9,-1.9,0,Pass,33.1,120,0.89,best
-65,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,2+ ast & 1+ threes,A2T1,2,92.5,1.08,74,9,1.06,Sportsbet,1.06,1.06,,1.07,,-1.9,,-1.9,0,Pass,34.4,120,0.97,best
-66,Pistons @ Thunder,DET@OKC,12:10,Isaiah Joe,DET,OKC,2+ ast & 1+ threes,A2T1,2,75.4,1.33,51,7,1.1,Sportsbet,1.3,1.3,1.29,1.27,1.29,-1.9,-2.7,-1.9,0,Pass,31.5,120,1.03,best
-67,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,2+ ast & 2+ threes,A2T2,2,54.5,1.84,66,6,1.07,Sportsbet,1.8,1.8,1.69,1.74,1.72,-2.0,-8.0,-2.0,0,Pass,28.2,120,1.03,best
-68,Raptors @ Wizards,TOR@WAS,11:10,Kyshawn George,WAS,TOR,2+ ast & 1+ threes,A2T1,2,80.3,1.25,60,6,1.08,PointsBet,1.22,,1.22,,1.21,,-2.0,-2.0,0,Pass,32.7,120,0.89,best
-69,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,69.9,1.43,52,7,1.14,Sportsbet,1.4,1.4,,1.41,,-2.1,,-2.1,0,Pass,32.2,28,0.97,best
-70,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,54.3,1.84,34,4,1.02,Sportsbet,1.8,1.8,,1.79,,-2.2,,-2.2,0,Pass,32.2,28,0.97,best
-71,Pistons @ Thunder,DET@OKC,12:10,Jared McCain,OKC,DET,10+ pts & 1+ threes,P10T1,2,82.2,1.22,68,8,1.09,PointsBet,1.19,1.13,1.19,1.18,1.22,-7.1,-2.2,-2.2,0,Pass,29.8,118,0.91,best
-72,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,43.4,2.3,41,6,1.06,Sportsbet,2.25,2.25,2.1,2.27,2.34,-2.3,-8.8,-2.3,0,Pass,34.8,25,0.89,best
-73,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,6+ reb & 4+ ast,R6A4,2,69.8,1.43,64,7,1.04,Sportsbet,1.4,1.4,1.36,1.37,1.38,-2.3,-5.1,-2.3,0,Pass,31.3,120,1.03,best
-74,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,15+ pts & 4+ reb,P15R4,2,78.1,1.28,61,5,1.05,PointsBet,1.25,,1.25,,1.24,,-2.3,-2.3,0,Pass,34.0,120,1.12,best
-75,Pistons @ Thunder,DET@OKC,12:10,Isaiah Hartenstein,OKC,DET,8+ reb & 2+ ast,R8A2,2,78.1,1.28,61,7,1.05,Sportsbet,1.25,1.25,1.25,1.23,1.25,-2.4,-2.4,-2.4,0,Pass,29.4,120,0.91,best
-76,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ ast & 1+ threes,A4T1,2,69.7,1.44,52,7,1.04,Sportsbet,1.4,1.4,,1.38,,-2.5,,-2.5,0,Pass,34.4,120,0.97,best
-77,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,2+ ast & 1+ threes,A2T1,2,60.2,1.66,50,7,1.06,Sportsbet,1.62,1.62,1.56,1.57,1.59,-2.5,-6.1,-2.5,0,Pass,24.5,120,1.02,best
-78,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,4+ reb & 2+ ast,R4A2,2,74.9,1.33,75,9,1.06,Sportsbet,1.3,1.3,1.29,1.27,1.31,-2.6,-3.4,-2.6,0,Pass,34.8,25,0.89,best
-79,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,10+ pts & 6+ ast,P10A6,2,74.9,1.34,73,9,1.07,Sportsbet,1.3,1.3,1.29,1.29,1.3,-2.6,-3.4,-2.6,0,Pass,33.1,120,0.89,best
-80,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,4+ reb & 1+ threes,R4T1,2,57.6,1.74,40,4,1.15,PointsBet,1.69,1.62,1.69,1.59,1.69,-6.7,-2.6,-2.6,0,Pass,19.3,120,1.02,best
-81,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,10+ pts & 6+ ast,P10A6,2,69.4,1.44,66,7,1.04,Sportsbet,1.4,1.4,1.36,1.38,1.39,-2.8,-5.6,-2.8,0,Pass,33.1,120,1.12,best
-82,Mavericks @ Warriors,DAL@GSW,14:40,Cooper Flagg,DAL,GSW,15+ pts & 4+ reb,P15R4,2,92.6,1.08,80,10,1.06,Sportsbet,1.05,1.05,,1.07,,-2.8,,-2.8,0,Pass,37.3,96,1.02,best
-83,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 2+ ast,P10A2,2,86.0,1.16,71,8,1.07,Sportsbet,1.13,1.13,,1.14,,-2.8,,-2.8,0,Pass,34.4,120,0.97,best
-84,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 2+ ast,P15A2,2,79.7,1.25,56,7,1.06,Sportsbet,1.22,1.22,,1.22,,-2.8,,-2.8,0,Pass,32.2,28,0.97,best
-85,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,4+ ast & 1+ threes,A4T1,2,64.8,1.54,60,7,1.07,PointsBet,1.5,1.44,1.5,1.43,1.51,-6.7,-2.8,-2.8,0,Pass,33.3,106,1.03,best
-86,Pistons @ Thunder,DET@OKC,12:10,Shai Gilgeous-Alexander,OKC,DET,20+ pts & 4+ ast,P20A4,2,74.1,1.35,68,9,1.06,PointsBet,1.31,1.3,1.31,1.28,1.33,-3.6,-2.9,-2.9,0,Pass,35.4,120,0.91,best
-87,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 2+ ast,P10A2,2,74.6,1.34,73,9,1.06,Sportsbet,1.3,1.3,1.29,1.28,1.31,-3.0,-3.7,-3.0,0,Pass,34.8,25,0.89,best
-88,Pistons @ Thunder,DET@OKC,12:10,Isaiah Hartenstein,OKC,DET,10+ reb & 2+ ast,R10A2,2,64.7,1.55,49,5,1.02,PointsBet,1.5,1.44,1.5,1.45,1.5,-6.9,-3.0,-3.0,0,Pass,29.4,120,0.91,best
-89,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 1+ threes,P10T1,2,85.6,1.17,73,9,1.07,Sportsbet,1.13,1.13,,1.15,,-3.2,,-3.2,0,Pass,34.4,120,0.97,best
-90,Pistons @ Thunder,DET@OKC,12:10,Isaiah Joe,DET,OKC,10+ pts & 1+ threes,P10T1,2,77.3,1.29,60,8,1.12,PointsBet,1.25,1.2,1.25,1.24,1.28,-7.3,-3.4,-3.4,0,Pass,31.5,120,1.03,best
-91,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,48.3,2.07,34,4,1.22,Sportsbet,2.0,2.0,,1.97,,-3.5,,-3.5,0,Pass,34.0,120,1.12,best
-92,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,2+ ast & 1+ threes,A2T1,2,64.2,1.56,77,8,1.06,Sportsbet,1.5,1.5,1.44,1.48,1.48,-3.6,-7.5,-3.6,0,Pass,28.2,120,1.03,best
-93,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,2+ ast & 2+ threes,A2T2,2,74.1,1.35,68,8,1.05,Sportsbet,1.3,1.3,,1.31,,-3.7,,-3.7,0,Pass,34.4,120,0.97,best
-94,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,10+ pts & 1+ threes,P10T1,2,82.2,1.22,75,9,1.09,Sportsbet,1.17,1.17,1.16,1.2,1.2,-3.8,-4.6,-3.8,0,Pass,33.1,120,0.89,best
-95,Pistons @ Thunder,DET@OKC,12:10,John Collins,DET,OKC,4+ reb & 1+ threes,R4T1,2,70.8,1.41,55,6,1.16,Sportsbet,1.36,1.36,1.36,1.35,1.37,-3.8,-3.8,-3.8,0,Pass,27.0,120,1.03,best
-96,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,15+ pts & 6+ reb & 4+ ast,P15R6A4,3,43.7,2.29,30,3,1.2,Sportsbet,2.2,2.2,2.15,2.16,2.36,-3.9,-6.0,-3.9,0,Pass,34.0,120,1.12,best
-97,Mavericks @ Warriors,DAL@GSW,14:40,Gui Santos,GSW,DAL,2+ ast & 1+ threes,A2T1,2,62.7,1.59,33,3,0.97,Sportsbet,1.53,1.53,,1.51,,-4.0,,-4.0,0,Pass,21.9,120,0.97,best
-98,Pistons @ Thunder,DET@OKC,12:10,John Collins,DET,OKC,10+ pts & 4+ reb,P10R4,2,60.3,1.66,53,6,1.14,PointsBet,1.59,1.53,1.59,1.57,1.6,-7.8,-4.1,-4.1,0,Pass,27.0,120,1.03,best
-99,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,6+ reb & 2+ ast,R6A2,2,70.5,1.42,63,8,1.05,Sportsbet,1.36,1.36,,1.37,,-4.2,,-4.2,0,Pass,32.2,28,0.97,best
-100,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,2+ ast & 1+ threes,A2T1,2,49.1,2.03,35,2,1.0,Sportsbet,1.95,1.95,,1.92,,-4.2,,-4.2,0,Pass,21.2,120,1.02,best
-101,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 6+ reb,P10R6,2,53.2,1.88,63,7,1.07,Sportsbet,1.8,1.8,1.74,1.79,1.77,-4.3,-7.5,-4.3,0,Pass,31.3,120,1.03,best
-102,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 6+ reb,P10R6,2,66.3,1.51,64,8,1.05,PointsBet,1.44,1.4,1.44,1.42,1.47,-7.1,-4.5,-4.5,0,Pass,34.8,25,0.89,best
-103,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 4+ reb,P10R4,2,71.8,1.39,57,7,1.04,Sportsbet,1.33,1.33,,1.35,,-4.5,,-4.5,0,Pass,34.4,120,0.97,best
-104,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,10+ pts & 1+ threes,P10T1,2,80.3,1.25,73,8,1.1,PointsBet,1.19,1.17,1.19,1.21,1.24,-6.1,-4.5,-4.5,0,Pass,33.3,106,1.03,best
-105,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,2+ ast & 2+ threes,A2T2,2,66.3,1.51,62,8,1.04,PointsBet,1.44,1.4,1.44,1.42,1.46,-7.2,-4.5,-4.5,0,Pass,33.3,106,1.03,best
-106,Mavericks @ Warriors,DAL@GSW,14:40,Gui Santos,GSW,DAL,4+ reb & 2+ ast,R4A2,2,57.1,1.75,37,3,1.08,Sportsbet,1.67,1.67,,1.66,,-4.6,,-4.6,0,Pass,21.9,120,0.97,best
-107,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,8+ reb & 4+ ast,R8A4,2,50.0,2.0,53,6,1.05,Sportsbet,1.91,1.91,1.83,1.87,1.86,-4.6,-8.6,-4.6,0,Pass,31.3,120,1.03,best
-108,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,10+ pts & 4+ reb,P10R4,2,66.1,1.51,60,9,1.09,PointsBet,1.44,1.4,1.44,1.44,1.46,-7.4,-4.7,-4.7,0,Pass,26.9,23,0.91,best
-109,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,4+ reb & 1+ threes,R4T1,2,67.1,1.49,59,7,1.05,PointsBet,1.42,,1.42,,1.41,,-4.7,-4.7,0,Pass,34.8,25,0.89,best
-110,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 6+ reb,P10R6,2,69.9,1.43,60,7,1.09,Sportsbet,1.36,1.36,,1.38,,-4.9,,-4.9,0,Pass,32.2,28,0.97,best
-111,Pistons @ Thunder,DET@OKC,12:10,Shai Gilgeous-Alexander,OKC,DET,25+ pts & 1+ threes,P25T1,2,71.5,1.4,59,6,1.03,Sportsbet,1.33,1.33,1.33,1.36,1.39,-4.9,-4.9,-4.9,0,Pass,35.4,120,0.91,best
-112,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,39.9,2.5,44,8,1.28,Sportsbet,2.38,2.38,,2.44,,-5.0,,-5.0,0,Pass,26.9,23,0.91,best
-113,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,42.2,2.37,32,3,0.99,Sportsbet,2.25,2.25,,2.29,,-5.1,,-5.1,0,Pass,34.4,120,0.97,best
-114,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,10+ pts & 1+ threes,P10T1,2,74.6,1.34,84,9,1.07,PointsBet,1.27,1.22,1.27,1.29,1.32,-9.0,-5.2,-5.2,0,Pass,28.2,120,1.03,best
-115,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,10+ pts & 2+ ast,P10A2,2,47.4,2.11,39,3,1.08,Sportsbet,2.0,2.0,1.83,2.0,1.94,-5.3,-13.3,-5.3,0,Pass,21.2,120,1.02,best
-116,Raptors @ Wizards,TOR@WAS,11:10,Kyshawn George,WAS,TOR,10+ pts & 1+ threes,P10T1,2,75.7,1.32,66,7,1.14,PointsBet,1.25,1.22,1.25,1.29,1.31,-7.7,-5.4,-5.4,0,Pass,32.7,120,0.89,best
-117,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,4+ ast & 2+ threes,A4T2,2,71.1,1.41,61,6,1.09,PointsBet,1.33,,1.33,,1.35,,-5.4,-5.4,0,Pass,33.1,120,1.12,best
-118,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,15+ pts & 4+ ast,P15A4,2,62.9,1.59,63,8,1.06,PointsBet,1.5,1.44,1.5,1.49,1.52,-9.4,-5.6,-5.6,0,Pass,33.1,120,0.89,best
-119,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 2+ ast,P15A2,2,61.7,1.62,57,7,1.08,Sportsbet,1.53,1.53,,1.54,,-5.6,,-5.6,0,Pass,34.4,120,0.97,best
-120,Pistons @ Thunder,DET@OKC,12:10,Shai Gilgeous-Alexander,OKC,DET,25+ pts & 4+ reb & 4+ ast,P25R4A4,3,41.9,2.38,32,4,1.03,Sportsbet,2.25,2.25,2.2,2.33,2.4,-5.6,-7.7,-5.6,0,Pass,35.4,120,0.91,best
-121,Mavericks @ Warriors,DAL@GSW,14:40,Zaccharie Risacher,DAL,GSW,4+ reb & 1+ threes,R4T1,2,51.6,1.94,38,3,1.01,PointsBet,1.83,1.8,1.83,1.77,1.85,-7.2,-5.7,-5.7,0,Pass,24.6,120,1.02,best
-122,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,4+ reb & 2+ ast,R4A2,2,48.4,2.07,35,5,1.05,Sportsbet,1.95,1.95,1.83,1.96,1.89,-5.7,-11.5,-5.7,0,Pass,24.5,120,1.02,best
-123,Raptors @ Wizards,TOR@WAS,11:10,Anthony Davis,WAS,TOR,20+ pts & 6+ reb,P20R6,2,67.4,1.48,60,7,1.06,PointsBet,1.4,,1.4,,1.41,,-5.7,-5.7,0,Pass,35.6,120,0.89,best
-124,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,15+ pts & 4+ reb,P15R4,2,62.8,1.59,66,8,1.06,Sportsbet,1.5,1.5,1.5,1.51,1.53,-5.8,-5.8,-5.8,0,Pass,34.8,25,0.89,best
-125,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ reb & 2+ threes,R4T2,2,61.6,1.62,56,7,1.07,Sportsbet,1.53,1.53,,1.55,,-5.8,,-5.8,0,Pass,34.4,120,0.97,best
-126,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,15+ pts & 2+ ast,P15A2,2,54.1,1.85,55,7,1.05,PointsBet,1.74,1.73,1.74,1.72,1.74,-6.3,-5.8,-5.8,0,Pass,33.3,106,1.03,best
-127,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,10+ pts & 4+ ast,P10A4,2,60.3,1.66,54,6,1.06,PointsBet,1.56,1.53,1.56,1.54,1.61,-7.7,-5.9,-5.9,0,Pass,33.3,106,1.03,best
-128,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,20+ pts & 6+ reb & 2+ ast,P20R6A2,3,40.8,2.45,32,5,1.17,Sportsbet,2.3,2.3,,2.38,,-6.1,,-6.1,0,Pass,32.2,28,0.97,best
-129,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,10+ pts & 6+ reb,P10R6,2,56.9,1.76,57,9,1.16,PointsBet,1.65,1.62,1.65,1.66,1.69,-7.8,-6.1,-6.1,0,Pass,26.9,23,0.91,best
-130,Raptors @ Wizards,TOR@WAS,11:10,Kyshawn George,WAS,TOR,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,39.0,2.57,26,3,1.15,Sportsbet,2.4,2.4,2.4,2.52,2.58,-6.5,-6.5,-6.5,0,Pass,32.7,120,0.89,best
-131,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,2+ ast & 3+ threes,A2T3,2,39.0,2.57,56,5,1.08,Sportsbet,2.4,2.4,2.2,2.43,2.31,-6.5,-14.3,-6.5,0,Pass,28.2,120,1.03,best
-132,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 4+ reb,P10R4,2,61.0,1.64,69,8,1.06,Sportsbet,1.53,1.53,,1.56,,-6.6,,-6.6,0,Pass,31.3,120,1.03,best
-133,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 1+ threes,P10T1,2,68.5,1.46,58,7,1.05,PointsBet,1.36,,1.36,,1.41,,-6.8,-6.8,0,Pass,34.8,25,0.89,best
-134,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,10+ pts & 4+ reb & 6+ ast,P10R4A6,3,40.5,2.47,32,3,0.93,Sportsbet,2.3,2.3,2.15,2.35,2.29,-6.9,-13.0,-6.9,0,Pass,33.1,120,1.12,best
-135,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,4+ reb & 2+ ast,R4A2,2,53.2,1.88,56,8,1.12,Sportsbet,1.75,1.75,,1.77,,-6.9,,-6.9,0,Pass,26.9,23,0.91,best
-136,Mavericks @ Warriors,DAL@GSW,14:40,Charles Bassey,GSW,DAL,10+ pts & 6+ reb,P10R6,2,53.7,1.86,40,5,1.19,Sportsbet,1.73,1.73,,1.78,,-7.1,,-7.1,0,Pass,21.8,92,0.97,best
-137,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,4+ reb & 2+ ast,R4A2,2,46.4,2.16,40,3,1.02,Sportsbet,2.0,2.0,,2.01,,-7.2,,-7.2,0,Pass,26.9,120,1.02,best
-138,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,4+ ast & 2+ threes,A4T2,2,61.8,1.62,66,9,1.07,Sportsbet,1.5,1.5,1.5,1.54,1.52,-7.3,-7.3,-7.3,0,Pass,33.1,120,0.89,best
-139,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 1+ threes,P15T1,2,61.8,1.62,58,7,1.07,Sportsbet,1.5,1.5,,1.56,,-7.3,,-7.3,0,Pass,34.4,120,0.97,best
-140,Pistons @ Thunder,DET@OKC,12:10,Jared McCain,OKC,DET,15+ pts & 1+ threes,P15T1,2,55.3,1.81,55,7,1.1,PointsBet,1.67,1.62,1.67,1.67,1.77,-10.4,-7.6,-7.6,0,Pass,29.8,118,0.91,best
-141,Pistons @ Thunder,DET@OKC,12:10,Kenrich Williams,OKC,DET,4+ reb & 1+ threes,R4T1,2,59.2,1.69,47,7,1.06,PointsBet,1.56,,1.56,,1.58,,-7.6,-7.6,0,Pass,25.4,120,0.91,best
-142,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 4+ reb & 6+ ast,P10R4A6,3,32.0,3.13,35,6,1.09,Sportsbet,2.88,2.88,,2.97,,-7.8,,-7.8,0,Pass,31.3,120,1.03,best
-143,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,40.9,2.44,37,4,1.11,Sportsbet,2.25,2.25,,2.31,,-7.9,,-7.9,0,Pass,32.2,28,0.97,best
-144,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 8+ reb & 4+ ast,P10R8A4,3,35.0,2.86,42,6,1.15,Sportsbet,2.63,2.63,2.55,2.86,2.84,-7.9,-10.7,-7.9,0,Pass,31.3,120,1.03,best
-145,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,15+ pts & 2+ ast,P15A2,2,54.4,1.84,60,8,1.08,PointsBet,1.69,,1.69,,1.72,,-8.1,-8.1,0,Pass,34.8,25,0.89,best
-146,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,10+ pts & 2+ ast,P10A2,2,39.9,2.5,51,8,1.15,Sportsbet,2.3,2.3,,2.35,,-8.2,,-8.2,0,Pass,26.9,23,0.91,best
-147,Pistons @ Thunder,DET@OKC,12:10,Isaiah Joe,DET,OKC,2+ ast & 2+ threes,A2T2,2,63.8,1.57,45,6,1.13,PointsBet,1.44,,1.44,,1.49,,-8.2,-8.2,0,Pass,31.5,120,1.03,best
-148,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 6+ reb & 6+ ast,P10R6A6,3,29.6,3.38,32,5,1.07,Sportsbet,3.1,3.1,2.75,3.4,3.25,-8.3,-18.6,-8.3,0,Pass,31.3,120,1.03,best
-149,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,6+ reb & 2+ ast,R6A2,2,45.8,2.18,52,8,1.16,Sportsbet,2.0,2.0,,2.04,,-8.3,,-8.3,0,Pass,26.9,23,0.91,best
-150,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,10+ pts & 4+ reb,P10R4,2,54.2,1.84,43,5,1.09,PointsBet,1.69,1.67,1.69,1.74,1.75,-9.5,-8.4,-8.4,0,Pass,26.9,120,1.02,best
-151,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,10+ pts & 2+ threes,P10T2,2,72.1,1.39,62,6,1.12,PointsBet,1.27,,1.27,,1.35,,-8.5,-8.5,0,Pass,33.1,120,1.12,best
-152,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,35.2,2.84,36,4,1.03,Sportsbet,2.6,2.6,2.55,2.77,2.74,-8.6,-10.3,-8.6,0,Pass,34.8,25,0.89,best
-153,Mavericks @ Warriors,DAL@GSW,14:40,Charles Bassey,GSW,DAL,10+ pts & 4+ reb,P10R4,2,59.8,1.67,47,6,1.12,Sportsbet,1.53,1.53,,1.59,,-8.6,,-8.6,0,Pass,21.8,92,0.97,best
-154,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,32.6,3.07,32,4,1.05,Sportsbet,2.8,2.8,2.6,2.96,2.92,-8.8,-15.3,-8.8,0,Pass,34.8,25,0.89,best
-155,Raptors @ Wizards,TOR@WAS,11:10,Kyshawn George,WAS,TOR,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,36.5,2.74,30,5,1.15,Sportsbet,2.5,2.5,2.4,2.71,2.68,-8.8,-12.5,-8.8,0,Pass,32.7,120,0.89,best
-156,Mavericks @ Warriors,DAL@GSW,14:40,Morez Johnson Jr.,DAL,GSW,4+ reb & 2+ ast,R4A2,2,55.2,1.81,30,3,1.2,PointsBet,1.65,,1.65,,1.69,,-8.9,-8.9,0,Pass,21.0,26,1.02,best
-157,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,37.9,2.64,29,1,0.96,Sportsbet,2.4,2.4,2.4,2.47,2.51,-9.0,-9.0,-9.0,0,Pass,33.3,106,1.03,best
-158,Raptors @ Wizards,TOR@WAS,11:10,Immanuel Quickley,TOR,WAS,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,40.3,2.48,25,2,0.87,Sportsbet,2.25,2.25,2.1,2.33,2.29,-9.2,-15.3,-9.2,0,Pass,33.1,120,1.12,best
-159,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,15+ pts & 1+ threes,P15T1,2,44.3,2.26,48,4,1.04,Sportsbet,2.05,2.05,2.0,2.13,2.08,-9.2,-11.4,-9.2,0,Pass,28.2,120,1.03,best
-160,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 2+ threes,P10T2,2,69.8,1.43,69,9,1.1,Sportsbet,1.3,1.3,,1.41,,-9.3,,-9.3,0,Pass,34.4,120,0.97,best
-161,Pistons @ Thunder,DET@OKC,12:10,Isaiah Hartenstein,OKC,DET,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,34.4,2.9,25,3,1.05,Sportsbet,2.63,2.63,2.4,2.86,2.82,-9.4,-17.4,-9.4,0,Pass,29.4,120,0.91,best
-162,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,15+ pts & 1+ threes,P15T1,2,53.5,1.87,56,7,1.09,PointsBet,1.69,1.67,1.69,1.77,1.8,-10.7,-9.6,-9.6,0,Pass,33.3,106,1.03,best
-163,Pistons @ Thunder,DET@OKC,12:10,John Collins,DET,OKC,10+ pts & 1+ threes,P10T1,2,62.7,1.59,56,7,1.21,PointsBet,1.44,1.4,1.44,1.54,1.58,-12.2,-9.7,-9.7,0,Pass,27.0,120,1.03,best
-164,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,6+ reb & 2+ ast,R6A2,2,56.8,1.76,58,7,1.03,PointsBet,1.59,,1.59,,1.65,,-9.7,-9.7,0,Pass,34.8,25,0.89,best
-165,Pistons @ Thunder,DET@OKC,12:10,Jared McCain,OKC,DET,10+ pts & 2+ threes,P10T2,2,67.7,1.48,59,8,1.16,PointsBet,1.33,1.3,1.33,1.41,1.48,-12.0,-10.0,-10.0,0,Pass,29.8,118,0.91,best
-166,Raptors @ Wizards,TOR@WAS,11:10,Jakob Poeltl,TOR,WAS,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,32.7,3.06,31,4,1.17,Sportsbet,2.75,2.75,,2.99,,-10.1,,-10.1,0,Pass,28.4,120,1.12,best
-167,Raptors @ Wizards,TOR@WAS,11:10,Jakob Poeltl,TOR,WAS,10+ pts & 4+ reb,P10R4,2,56.4,1.77,58,7,1.05,PointsBet,1.59,,1.59,,1.67,,-10.4,-10.4,0,Pass,28.4,120,1.12,best
-168,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,4+ ast & 2+ threes,A4T2,2,47.2,2.12,48,6,1.06,PointsBet,1.9,,1.9,,1.96,,-10.4,-10.4,0,Pass,33.3,106,1.03,best
-169,Pistons @ Thunder,DET@OKC,12:10,Kevin Huerter,DET,OKC,10+ pts & 2+ ast,P10A2,2,44.7,2.23,48,5,1.08,PointsBet,2.0,,2.0,,2.05,,-10.5,-10.5,0,Pass,26.8,120,1.03,best
-170,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,4+ reb & 1+ threes,R4T1,2,44.7,2.24,31,4,1.15,PointsBet,2.0,,2.0,,2.04,,-10.6,-10.6,0,Pass,24.5,120,1.02,best
-171,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,35.6,2.81,42,8,1.37,Sportsbet,2.5,2.5,,2.82,,-11.0,,-11.0,0,Pass,26.9,23,0.91,best
-172,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,2+ ast & 3+ threes,A2T3,2,39.5,2.53,47,6,1.04,PointsBet,2.25,,2.25,,2.29,,-11.2,-11.2,0,Pass,33.3,106,1.03,best
-173,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,10+ pts & 2+ threes,P10T2,2,59.1,1.69,65,9,1.08,Sportsbet,1.5,1.5,1.5,1.66,1.61,-11.3,-11.3,-11.3,0,Pass,33.1,120,0.89,best
-174,Mavericks @ Warriors,DAL@GSW,14:40,Zaccharie Risacher,DAL,GSW,10+ pts & 4+ reb,P10R4,2,42.2,2.37,35,3,1.14,Sportsbet,2.1,2.1,2.1,2.2,2.26,-11.3,-11.3,-11.3,0,Pass,24.6,120,1.02,best
-175,Raptors @ Wizards,TOR@WAS,11:10,Trae Young,WAS,TOR,15+ pts & 1+ threes,P15T1,2,59.1,1.69,57,7,1.07,PointsBet,1.5,,1.5,,1.63,,-11.4,-11.4,0,Pass,33.1,120,0.89,best
-176,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,10+ pts & 6+ reb,P10R6,2,42.1,2.38,36,5,1.16,Sportsbet,2.1,2.1,2.05,2.23,2.26,-11.7,-13.8,-11.7,0,Pass,26.9,120,1.02,best
-177,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,10+ pts & 2+ threes,P10T2,2,61.4,1.63,60,8,1.14,PointsBet,1.44,1.4,1.44,1.57,1.61,-14.1,-11.7,-11.7,0,Pass,33.3,106,1.03,best
-178,Pistons @ Thunder,DET@OKC,12:10,John Collins,DET,OKC,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,26.7,3.74,26,4,1.35,Sportsbet,3.3,3.3,,3.72,,-11.9,,-11.9,0,Pass,27.0,120,1.03,best
-179,Pistons @ Thunder,DET@OKC,12:10,Isaiah Hartenstein,OKC,DET,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,36.7,2.73,27,3,1.02,Sportsbet,2.4,2.4,2.35,2.58,2.57,-12.0,-13.9,-12.0,0,Pass,29.4,120,0.91,best
-180,Pistons @ Thunder,DET@OKC,12:10,Isaiah Joe,DET,OKC,10+ pts & 2+ threes,P10T2,2,67.4,1.48,55,8,1.2,Sportsbet,1.3,1.3,1.29,1.44,1.48,-12.4,-13.1,-12.4,0,Pass,31.5,120,1.03,best
-181,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,10+ pts & 4+ reb,P10R4,2,44.9,2.23,27,2,1.12,PointsBet,1.95,,1.95,,2.08,,-12.4,-12.4,0,Pass,19.3,120,1.02,best
-182,Raptors @ Wizards,TOR@WAS,11:10,Kyshawn George,WAS,TOR,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,30.3,3.3,29,4,1.12,Sportsbet,2.88,2.88,2.75,3.22,3.22,-12.8,-16.8,-12.8,0,Pass,32.7,120,0.89,best
-183,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,24.9,4.02,26,3,1.03,Sportsbet,3.5,3.5,3.1,3.93,3.83,-12.9,-22.9,-12.9,0,Pass,34.8,25,0.89,best
-184,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 2+ threes,P15T2,2,52.1,1.92,55,7,1.11,Sportsbet,1.67,1.67,,1.91,,-13.0,,-13.0,0,Pass,34.4,120,0.97,best
-185,Raptors @ Wizards,TOR@WAS,11:10,AJ Dybantsa,WAS,TOR,15+ pts & 8+ reb & 2+ ast,P15R8A2,3,27.2,3.68,28,3,0.99,Sportsbet,3.2,3.2,2.9,3.68,3.61,-13.1,-21.2,-13.1,0,Pass,34.8,25,0.89,best
-186,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,10+ pts & 1+ threes,P10T1,2,51.9,1.93,37,4,1.19,Sportsbet,1.67,1.67,1.59,1.88,1.9,-13.3,-17.4,-13.3,0,Pass,19.3,120,1.02,best
-187,Mavericks @ Warriors,DAL@GSW,14:40,Zaccharie Risacher,DAL,GSW,10+ pts & 1+ threes,P10T1,2,51.7,1.93,48,6,1.17,Sportsbet,1.67,1.67,1.67,1.88,1.91,-13.6,-13.6,-13.6,0,Pass,24.6,120,1.02,best
-188,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,10+ pts & 1+ threes,P10T1,2,44.1,2.27,36,4,1.2,Sportsbet,1.95,1.95,,2.28,,-13.9,,-13.9,0,Pass,21.2,120,1.02,best
-189,Raptors @ Wizards,TOR@WAS,11:10,Jakob Poeltl,TOR,WAS,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,27.6,3.62,28,4,1.36,Sportsbet,3.1,3.1,,3.65,,-14.3,,-14.3,0,Pass,28.4,120,1.12,best
-190,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,10+ pts & 2+ threes,P10T2,2,64.4,1.55,70,6,1.06,Sportsbet,1.33,1.33,1.33,1.51,1.54,-14.3,-14.3,-14.3,0,Pass,28.2,120,1.03,best
-191,Raptors @ Wizards,TOR@WAS,11:10,RJ Barrett,TOR,WAS,10+ pts & 8+ reb & 4+ ast,P10R8A4,3,27.1,3.68,28,4,1.31,Sportsbet,3.1,3.1,,3.4,,-15.9,,-15.9,0,Pass,34.0,120,1.12,best
-192,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 3+ threes,P10T3,2,46.6,2.15,53,7,1.11,Sportsbet,1.8,1.8,,2.08,,-16.1,,-16.1,0,Pass,34.4,120,0.97,best
-193,Raptors @ Wizards,TOR@WAS,11:10,Alex Sarr,WAS,TOR,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,24.6,4.06,30,4,1.26,Sportsbet,3.4,3.4,,4.07,,-16.3,,-16.3,0,Pass,26.0,120,0.89,best
-194,Pistons @ Thunder,DET@OKC,12:10,Ausar Thompson,DET,OKC,10+ pts & 10+ reb & 4+ ast,P10R10A4,3,22.6,4.42,27,4,1.14,PointsBet,3.7,3.4,3.7,4.21,4.64,-23.1,-16.4,-16.4,0,Pass,31.3,120,1.03,best
-195,Pistons @ Thunder,DET@OKC,12:10,Jared McCain,OKC,DET,15+ pts & 2+ threes,P15T2,2,47.2,2.12,50,7,1.23,PointsBet,1.77,1.73,1.77,2.01,2.15,-18.3,-16.4,-16.4,0,Pass,29.8,118,0.91,best
-196,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,10+ pts & 2+ ast,P10A2,2,26.7,3.74,27,3,1.02,PointsBet,3.1,,3.1,,3.33,,-17.1,-17.1,0,Pass,24.5,120,1.02,best
-197,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,15+ pts & 2+ ast,P15A2,2,31.8,3.15,45,4,1.1,PointsBet,2.6,,2.6,,2.84,,-17.4,-17.4,0,Pass,28.2,120,1.03,best
-198,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,10+ pts & 3+ threes,P10T3,2,37.4,2.67,46,6,1.13,PointsBet,2.2,,2.2,,2.53,,-17.7,-17.7,0,Pass,33.3,106,1.03,best
-199,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,4+ ast & 1+ threes,A4T1,2,29.8,3.36,30,4,1.1,PointsBet,2.75,,2.75,,3.01,,-18.1,-18.1,0,Pass,24.5,120,1.02,best
-200,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,4+ reb & 2+ ast,R4A2,2,27.3,3.67,29,2,1.09,PointsBet,3.0,,3.0,,3.24,,-18.1,-18.1,0,Pass,21.2,120,1.02,best
-201,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,2+ ast & 2+ threes,A2T2,2,31.4,3.18,28,4,0.99,PointsBet,2.6,,2.6,,2.84,,-18.3,-18.3,0,Pass,24.5,120,1.02,best
-202,Pistons @ Thunder,DET@OKC,12:10,Aday Mara,OKC,DET,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,26.3,3.8,31,6,1.33,Sportsbet,3.1,3.1,,3.85,,-18.4,,-18.4,0,Pass,26.9,23,0.91,best
-203,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,10+ pts & 3+ threes,P10T3,2,47.0,2.13,60,5,1.09,Sportsbet,1.73,1.73,1.65,2.11,2.07,-18.8,-22.5,-18.8,0,Pass,28.2,120,1.03,best
-204,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,15+ pts & 4+ reb,P15R4,2,23.8,4.21,31,4,1.09,PointsBet,3.4,,3.4,,3.74,,-19.2,-19.2,0,Pass,26.9,120,1.02,best
-205,Mavericks @ Warriors,DAL@GSW,14:40,Zaccharie Risacher,DAL,GSW,6+ reb & 1+ threes,R6T1,2,26.1,3.84,26,2,1.04,PointsBet,3.1,,3.1,,3.38,,-19.2,-19.2,0,Pass,24.6,120,1.02,best
-206,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,10+ pts & 4+ reb,P10R4,2,23.5,4.26,26,2,1.16,PointsBet,3.4,,3.4,,3.9,,-20.1,-20.1,0,Pass,21.2,120,1.02,best
-207,Pistons @ Thunder,DET@OKC,12:10,Duncan Robinson,DET,OKC,15+ pts & 2+ threes,P15T2,2,39.7,2.52,45,4,1.13,PointsBet,2.0,,2.0,,2.42,,-20.6,-20.6,0,Pass,28.2,120,1.03,best
-208,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,6+ reb & 1+ threes,R6T1,2,30.5,3.28,30,3,1.1,PointsBet,2.6,,2.6,,2.91,,-20.8,-20.8,0,Pass,19.3,120,1.02,best
-209,Pistons @ Thunder,DET@OKC,12:10,Isaiah Joe,DET,OKC,10+ pts & 3+ threes,P10T3,2,51.2,1.95,48,7,1.24,PointsBet,1.53,,1.53,,1.9,,-21.6,-21.6,0,Pass,31.5,120,1.03,best
-210,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,10+ pts & 8+ reb,P10R8,2,25.7,3.89,28,4,1.21,PointsBet,3.0,,3.0,,3.58,,-22.9,-22.9,0,Pass,26.9,120,1.02,best
-211,Pistons @ Thunder,DET@OKC,12:10,Daniss Jenkins,DET,OKC,15+ pts & 2+ threes,P15T2,2,42.0,2.38,48,7,1.17,PointsBet,1.83,,1.83,,2.34,,-23.2,-23.2,0,Pass,33.3,106,1.03,best
-212,Pistons @ Thunder,DET@OKC,12:10,John Collins,DET,OKC,10+ pts & 2+ threes,P10T2,2,41.4,2.42,45,6,1.21,PointsBet,1.83,,1.83,,2.37,,-24.3,-24.3,0,Pass,27.0,120,1.03,best
-213,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,15+ pts & 6+ reb,P15R6,2,18.8,5.31,27,4,1.2,PointsBet,4.0,,4.0,,4.83,,-24.7,-24.7,0,Pass,26.9,120,1.02,best
-214,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 3+ threes,P15T3,2,36.3,2.76,44,6,1.17,Sportsbet,2.05,2.05,,2.81,,-25.7,,-25.7,0,Pass,34.4,120,0.97,best
-215,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,10+ pts & 1+ threes,P10T1,2,26.9,3.71,26,3,1.24,PointsBet,2.75,,2.75,,3.6,,-26.0,-26.0,0,Pass,24.5,120,1.02,best
-216,Raptors @ Wizards,TOR@WAS,11:10,Jakob Poeltl,TOR,WAS,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,19.6,5.11,26,4,1.48,Sportsbet,3.75,3.75,,5.24,,-26.6,,-26.6,0,Pass,28.4,120,1.12,best
+1,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,56.4,1.77,34,5,1.08,Sportsbet,1.91,1.91,,1.8,,7.6,,7.6,0,Pass,34.4,120,0.97,best
+2,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,61.7,1.62,35,5,1.15,Sportsbet,1.73,1.73,,1.64,,6.8,,6.8,0,Pass,32.2,28,0.97,best
+3,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 4+ reb & 4+ ast,P10R4A4,3,72.2,1.39,42,5,1.11,Sportsbet,1.44,1.44,,1.38,,3.9,,3.9,0,Pass,32.2,28,0.97,best
+4,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,91.7,1.09,62,8,1.17,Sportsbet,1.13,1.13,,1.1,,3.6,,3.6,0,Pass,32.2,28,0.97,best
+5,Mavericks @ Warriors,DAL@GSW,14:40,Cooper Flagg,DAL,GSW,15+ pts & 4+ reb & 6+ ast,P15R4A6,3,83.6,1.2,60,9,1.15,Sportsbet,1.22,1.22,,1.2,,2.0,,2.0,0,Pass,37.3,96,1.02,best
+6,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,4+ reb & 2+ ast,R4A2,2,92.6,1.08,74,9,1.07,Sportsbet,1.1,1.1,,1.07,,1.9,,1.9,0,Pass,32.2,28,0.97,best
+7,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,76.3,1.31,49,7,1.15,Sportsbet,1.33,1.33,,1.31,,1.5,,1.5,0,Pass,32.2,28,0.97,best
+8,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 4+ reb & 2+ ast,P15R4A2,3,53.1,1.88,39,5,1.11,Sportsbet,1.91,1.91,,1.85,,1.4,,1.4,0,Pass,34.4,120,0.97,best
+9,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 4+ reb & 4+ ast,P15R4A4,3,42.2,2.37,27,4,1.09,Sportsbet,2.4,2.4,,2.42,,1.3,,1.3,0,Pass,34.4,120,0.97,best
+10,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,4+ reb & 1+ threes,R4T1,2,84.4,1.19,61,7,1.09,Sportsbet,1.2,1.2,,1.17,,1.2,,1.2,0,Pass,32.2,28,0.97,best
+11,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ reb & 2+ ast,R4A2,2,78.4,1.27,59,7,1.05,Sportsbet,1.29,1.29,,1.24,,1.2,,1.2,0,Pass,34.4,120,0.97,best
+12,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 2+ ast,P15A2,2,78.5,1.27,56,7,1.06,Sportsbet,1.29,1.29,,1.24,,1.2,,1.2,0,Pass,32.2,28,0.97,best
+13,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,2+ ast & 1+ threes,A2T1,2,62.4,1.6,50,7,1.06,Sportsbet,1.62,1.62,,1.54,,1.1,,1.1,0,Pass,24.5,120,1.02,best
+14,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 4+ reb & 2+ ast,P10R4A2,3,72.1,1.39,47,6,1.07,Sportsbet,1.4,1.4,,1.38,,0.9,,0.9,0,Pass,34.4,120,0.97,best
+15,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 4+ reb,P10R4,2,91.7,1.09,71,8,1.11,Sportsbet,1.1,1.1,,1.08,,0.9,,0.9,0,Pass,32.2,28,0.97,best
+16,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,20+ pts & 4+ reb & 2+ ast,P20R4A2,3,51.5,1.94,35,5,1.11,Sportsbet,1.95,1.95,,1.88,,0.4,,0.4,0,Pass,32.2,28,0.97,best
+17,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ reb & 1+ threes,R4T1,2,76.8,1.3,62,8,1.08,Sportsbet,1.3,1.3,,1.27,,-0.1,,-0.1,0,Pass,34.4,120,0.97,best
+18,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,2+ ast & 1+ threes,A2T1,2,51.2,1.95,32,3,0.99,Sportsbet,1.95,1.95,,1.85,,-0.1,,-0.1,0,Pass,19.3,120,1.02,best
+19,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 6+ reb & 2+ ast,P15R6A2,3,59.8,1.67,42,6,1.13,Sportsbet,1.67,1.67,,1.66,,-0.2,,-0.2,0,Pass,32.2,28,0.97,best
+20,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ reb & 2+ threes,R4T2,2,61.5,1.63,56,7,1.07,Sportsbet,1.62,1.62,,1.56,,-0.4,,-0.4,0,Pass,34.4,120,0.97,best
+21,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 2+ ast,P10A2,2,94.6,1.06,70,8,1.08,Sportsbet,1.05,1.05,,1.05,,-0.6,,-0.6,0,Pass,32.2,28,0.97,best
+22,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,70.8,1.41,52,7,1.14,Sportsbet,1.4,1.4,,1.4,,-0.8,,-0.8,0,Pass,32.2,28,0.97,best
+23,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,2+ ast & 1+ threes,A2T1,2,93.6,1.07,74,9,1.06,Sportsbet,1.06,1.06,,1.06,,-0.8,,-0.8,0,Pass,34.4,120,0.97,best
+24,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,15+ pts & 4+ reb,P15R4,2,76.3,1.31,57,7,1.1,Sportsbet,1.3,1.3,,1.28,,-0.8,,-0.8,0,Pass,32.2,28,0.97,best
+25,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,2+ ast & 2+ threes,A2T2,2,74.5,1.34,68,8,1.05,Sportsbet,1.33,1.33,,1.31,,-1.0,,-1.0,0,Pass,34.4,120,0.97,best
+26,Mavericks @ Warriors,DAL@GSW,14:40,Cooper Flagg,DAL,GSW,15+ pts & 4+ reb,P15R4,2,93.7,1.07,80,10,1.06,Sportsbet,1.05,1.05,,1.06,,-1.6,,-1.6,0,Pass,37.3,96,1.02,best
+27,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 2+ ast,P10A2,2,87.1,1.15,71,8,1.07,Sportsbet,1.13,1.13,,1.13,,-1.6,,-1.6,0,Pass,34.4,120,0.97,best
+28,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,2+ ast & 1+ threes,A2T1,2,87.1,1.15,61,7,1.05,Sportsbet,1.13,1.13,,1.13,,-1.6,,-1.6,0,Pass,32.2,28,0.97,best
+29,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 6+ reb & 4+ ast,P10R6A4,3,56.1,1.78,34,4,1.02,Sportsbet,1.75,1.75,,1.75,,-1.8,,-1.8,0,Pass,32.2,28,0.97,best
+30,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,2+ ast & 1+ threes,A2T1,2,50.4,1.98,35,2,1.0,Sportsbet,1.95,1.95,,1.89,,-1.8,,-1.8,0,Pass,21.2,120,1.02,best
+31,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 4+ reb,P10R4,2,72.1,1.39,57,7,1.04,Sportsbet,1.36,1.36,,1.35,,-1.9,,-1.9,0,Pass,34.4,120,0.97,best
+32,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,4+ ast & 1+ threes,A4T1,2,70.0,1.43,52,7,1.04,Sportsbet,1.4,1.4,,1.38,,-2.0,,-2.0,0,Pass,34.4,120,0.97,best
+33,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 1+ threes,P10T1,2,86.6,1.15,60,7,1.14,Sportsbet,1.13,1.13,,1.14,,-2.1,,-2.1,0,Pass,32.2,28,0.97,best
+34,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,4+ reb & 1+ threes,R4T1,2,60.4,1.65,40,4,1.15,Sportsbet,1.62,1.62,,1.59,,-2.1,,-2.1,0,Pass,19.3,120,1.02,best
+35,Mavericks @ Warriors,DAL@GSW,14:40,Caleb Martin,DAL,GSW,4+ reb & 2+ ast,R4A2,2,50.0,2.0,35,5,1.05,Sportsbet,1.95,1.95,,1.9,,-2.5,,-2.5,0,Pass,24.5,120,1.02,best
+36,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 1+ threes,P10T1,2,85.8,1.17,73,9,1.07,Sportsbet,1.13,1.13,,1.15,,-3.0,,-3.0,0,Pass,34.4,120,0.97,best
+37,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,6+ reb & 2+ ast,R6A2,2,71.3,1.4,63,8,1.05,Sportsbet,1.36,1.36,,1.36,,-3.0,,-3.0,0,Pass,32.2,28,0.97,best
+38,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,10+ pts & 2+ ast,P10A2,2,49.7,2.01,39,3,1.08,Sportsbet,1.95,1.95,,1.92,,-3.1,,-3.1,0,Pass,21.2,120,1.02,best
+39,Mavericks @ Warriors,DAL@GSW,14:40,Zaccharie Risacher,DAL,GSW,4+ reb & 1+ threes,R4T1,2,53.7,1.86,38,3,1.01,Sportsbet,1.8,1.8,,1.77,,-3.3,,-3.3,0,Pass,24.6,120,1.02,best
+40,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 2+ ast,P15A2,2,63.1,1.58,57,7,1.08,Sportsbet,1.53,1.53,,1.52,,-3.5,,-3.5,0,Pass,34.4,120,0.97,best
+41,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 6+ reb,P10R6,2,70.8,1.41,60,7,1.09,Sportsbet,1.36,1.36,,1.37,,-3.7,,-3.7,0,Pass,32.2,28,0.97,best
+42,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,4+ reb & 2+ ast,R4A2,2,50.3,1.99,40,3,1.02,Sportsbet,1.91,1.91,,1.88,,-3.9,,-3.9,0,Pass,26.9,120,1.02,best
+43,Mavericks @ Warriors,DAL@GSW,14:40,Gui Santos,GSW,DAL,2+ ast & 1+ threes,A2T1,2,62.6,1.6,33,3,0.97,Sportsbet,1.53,1.53,,1.52,,-4.2,,-4.2,0,Pass,21.9,120,0.97,best
+44,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,10+ pts & 8+ reb & 2+ ast,P10R8A2,3,42.4,2.36,37,4,1.11,Sportsbet,2.25,2.25,,2.26,,-4.7,,-4.7,0,Pass,32.2,28,0.97,best
+45,Mavericks @ Warriors,DAL@GSW,14:40,Gui Santos,GSW,DAL,4+ reb & 2+ ast,R4A2,2,56.7,1.76,37,3,1.08,Sportsbet,1.67,1.67,,1.68,,-5.4,,-5.4,0,Pass,21.9,120,0.97,best
+46,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 6+ reb & 2+ ast,P10R6A2,3,41.9,2.39,32,3,0.99,Sportsbet,2.25,2.25,,2.3,,-5.7,,-5.7,0,Pass,34.4,120,0.97,best
+47,Mavericks @ Warriors,DAL@GSW,14:40,Charles Bassey,GSW,DAL,10+ pts & 4+ reb,P10R4,2,61.0,1.64,47,6,1.12,Sportsbet,1.53,1.53,,1.57,,-6.7,,-6.7,0,Pass,21.8,92,0.97,best
+48,Mavericks @ Warriors,DAL@GSW,14:40,Yaxel Lendeborg,GSW,DAL,20+ pts & 6+ reb & 2+ ast,P20R6A2,3,41.1,2.43,32,5,1.17,Sportsbet,2.25,2.25,,2.39,,-7.5,,-7.5,0,Pass,32.2,28,0.97,best
+49,Mavericks @ Warriors,DAL@GSW,14:40,Charles Bassey,GSW,DAL,10+ pts & 6+ reb,P10R6,2,55.3,1.81,40,5,1.19,Sportsbet,1.67,1.67,,1.74,,-7.6,,-7.6,0,Pass,21.8,92,0.97,best
+50,Mavericks @ Warriors,DAL@GSW,14:40,Zaccharie Risacher,DAL,GSW,10+ pts & 4+ reb,P10R4,2,43.8,2.28,35,3,1.14,Sportsbet,2.1,2.1,,2.2,,-8.0,,-8.0,0,Pass,24.6,120,1.02,best
+51,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,10+ pts & 4+ reb,P10R4,2,54.9,1.82,43,5,1.09,Sportsbet,1.67,1.67,,1.75,,-8.3,,-8.3,0,Pass,26.9,120,1.02,best
+52,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 2+ threes,P10T2,2,69.6,1.44,69,9,1.1,Sportsbet,1.3,1.3,,1.42,,-9.6,,-9.6,0,Pass,34.4,120,0.97,best
+53,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 1+ threes,P15T1,2,62.6,1.6,58,7,1.07,Sportsbet,1.44,1.44,,1.55,,-9.8,,-9.8,0,Pass,34.4,120,0.97,best
+54,Mavericks @ Warriors,DAL@GSW,14:40,Daniel Gafford,DAL,GSW,10+ pts & 6+ reb,P10R6,2,42.7,2.34,36,5,1.16,Sportsbet,2.1,2.1,,2.26,,-10.3,,-10.3,0,Pass,26.9,120,1.02,best
+55,Mavericks @ Warriors,DAL@GSW,14:40,Zaccharie Risacher,DAL,GSW,10+ pts & 1+ threes,P10T1,2,53.0,1.89,48,6,1.17,Sportsbet,1.67,1.67,,1.88,,-11.5,,-11.5,0,Pass,24.6,120,1.02,best
+56,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,10+ pts & 3+ threes,P10T3,2,46.2,2.16,53,7,1.11,Sportsbet,1.91,1.91,,2.11,,-11.7,,-11.7,0,Pass,34.4,120,0.97,best
+57,Mavericks @ Warriors,DAL@GSW,14:40,Santi Aldama,DAL,GSW,10+ pts & 1+ threes,P10T1,2,52.7,1.9,37,4,1.19,Sportsbet,1.67,1.67,,1.89,,-12.0,,-12.0,0,Pass,19.3,120,1.02,best
+58,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 2+ threes,P15T2,2,52.5,1.9,55,7,1.11,Sportsbet,1.67,1.67,,1.91,,-12.3,,-12.3,0,Pass,34.4,120,0.97,best
+59,Mavericks @ Warriors,DAL@GSW,14:40,Naji Marshall,DAL,GSW,10+ pts & 1+ threes,P10T1,2,45.7,2.19,36,4,1.2,Sportsbet,1.91,1.91,,2.22,,-12.8,,-12.8,0,Pass,21.2,120,1.02,best
+60,Mavericks @ Warriors,DAL@GSW,14:40,Brandin Podziemski,GSW,DAL,15+ pts & 3+ threes,P15T3,2,36.3,2.75,44,6,1.17,Sportsbet,2.05,2.05,,2.83,,-25.5,,-25.5,0,Pass,34.4,120,0.97,best

@@ -46,9 +46,9 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-19,2026-12-18 15:25,opening,A,LAC@MIA,Kobe Sanders,,Assists,Under,2.5,Unibet,1.76,2.0,5.9,beats US books,tier A;core,win,0.0
 2026-12-19,2026-12-18 20:16,evening,A,HOU@MEM,Zach Edey,,Rebounds,Over,7.5,TAB,2.1,1.0,9.1,beats US books,tier A;core;role over half;tracking agrees,loss,6.0
 2026-12-19,2026-12-18 20:16,evening,A,GSW@TOR,Jakob Poeltl,,Assists,Over,1.5,Sportsbet,1.79,2.0,8.9,beats US books,tier A;core;defence agrees,loss,0.0
-2026-12-23,2026-12-22 21:05,evening,A,DAL@GSW,Yaxel Lendeborg,,Rebounds,Over,7.5,TABtouch,2.23,2.0,7.8,beats US books,tier A;core;pace agrees,pending,
-2026-12-23,2026-12-22 21:05,evening,B,DAL@GSW,Gui Santos,,Assists,Over,2.5,TABtouch,2.25,0.5,5.5,beats US books,tier B;core;role over half,pending,
-2026-12-23,2026-12-23 09:45,late,B,DAL@GSW,Daniel Gafford,,PRA,Over,20.5,Sportsbet,2.08,1.0,5.0,beats US books,tier B;core,pending,
+2026-12-23,2026-12-22 21:05,evening,A,DAL@GSW,Yaxel Lendeborg,,Rebounds,Over,7.5,TABtouch,2.23,2.0,7.8,beats US books,tier A;core;pace agrees,loss,4.0
+2026-12-23,2026-12-22 21:05,evening,B,DAL@GSW,Gui Santos,,Assists,Over,2.5,TABtouch,2.25,0.5,5.5,beats US books,tier B;core;role over half,win,3.0
+2026-12-23,2026-12-23 09:45,late,B,DAL@GSW,Daniel Gafford,,PRA,Over,20.5,Sportsbet,2.08,1.0,5.0,beats US books,tier B;core,win,32.0
 2026-12-24,2026-12-23 16:27,propswatch,A,OKC@NOP,Isaiah Hartenstein,,Rebounds,Over,11.5,Dabble,2.1,2.0,7.4,beats US books,tier A;core;tracking agrees,pending,
 2026-12-24,2026-12-23 17:58,propswatch,A,TOR@MEM,Zach Edey,,Rebounds,Over,7.5,Dabble,2.15,1.0,8.2,beats US books,tier A;core;role over half;tracking agrees;pace agrees,pending,
 2026-12-24,2026-12-23 17:58,propswatch,B,GSW@LAC,Gui Santos,,Assists,Over,2.5,TABtouch,2.23,0.5,4.3,beats US books,tier B;core;role over half,pending,
@@ -107,4 +107,4 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-23,2026-12-23 08:34,tabsgm,SGM,DET@OKC,Aday Mara,,10+ pts & 10+ reb,SGM,,TAB,3.8,1.0,-24.1,,fair 5.01,loss,pts 16 reb 7
 2026-12-23,2026-12-23 08:34,tabsgm,SGM,DET@OKC,Paul Reed,,10+ pts & 10+ reb,SGM,,TAB,5.5,1.0,-50.5,,fair 11.11,loss,pts 12 reb 8
 2026-12-23,2026-12-23 08:34,tabsgm,SGM,DET@OKC,Ausar Thompson,,Triple-double 10/10/10,SGM,,TAB,34.0,0.25,13.2,,fair 30.03,loss,pts 12 reb 5 ast 13
-2026-12-23,2026-12-23 08:34,tabsgm,SGM,DAL@GSW,Cooper Flagg,,10+ reb & 10+ ast,SGM,,TAB,9.0,0.5,23.7,,fair 7.28,pending,
+2026-12-23,2026-12-23 08:34,tabsgm,SGM,DAL@GSW,Cooper Flagg,,10+ reb & 10+ ast,SGM,,TAB,9.0,0.5,23.7,,fair 7.28,loss,reb 8 ast 7

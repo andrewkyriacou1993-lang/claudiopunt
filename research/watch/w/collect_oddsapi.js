@@ -12,11 +12,12 @@
 //                                          a away, b home) | tot (a over, b under)
 //   ###OAPI_PROPS book|game|player|stat|line|over|under      main two-way lines (stat Points/Rebounds/Assists/Threes/PRA/Steals/Blocks)
 //   ###OAPI_ALT   book|game|player|stat|rungs                 alternate lines, one-sided: "line=over_odds line=over_odds ..."
+//   ###OAPI_YESNO book|game|player|market|yes|no             double-double (DD) / triple-double (TD) yes prices (6 Dec 2026)
 const DATE = "/*DATE*/", KEY = "/*KEY*/", AT = "/*AT*/";
 const REGIONS = "us,eu,au";
 const GAME_MK = "h2h,spreads,totals";
-const PROP_MK = "player_points,player_rebounds,player_assists,player_threes,player_points_rebounds_assists,player_steals,player_blocks,player_points_alternate,player_rebounds_alternate,player_assists_alternate,player_threes_alternate";
-const STAT = { player_points: "Points", player_rebounds: "Rebounds", player_assists: "Assists", player_threes: "Threes", player_points_rebounds_assists: "PRA",
+const PROP_MK = "player_points,player_rebounds,player_assists,player_threes,player_points_rebounds_assists,player_steals,player_blocks,player_points_alternate,player_rebounds_alternate,player_assists_alternate,player_threes_alternate,player_double_double,player_triple_double,player_points_rebounds,player_points_assists,player_rebounds_assists";  // DD / TD yes-no added 6 Dec 2026 (fair-odds test)
+const STAT = { player_points: "Points", player_rebounds: "Rebounds", player_assists: "Assists", player_threes: "Threes", player_points_rebounds_assists: "PRA", player_points_rebounds: "Pts+Reb", player_points_assists: "Pts+Ast", player_rebounds_assists: "Reb+Ast",
   player_steals: "Steals", player_blocks: "Blocks", player_points_alternate: "Points", player_rebounds_alternate: "Rebounds", player_assists_alternate: "Assists", player_threes_alternate: "Threes" };
 const ABBR = { "Atlanta Hawks": "ATL", "Boston Celtics": "BOS", "Brooklyn Nets": "BRK", "Charlotte Hornets": "CHO", "Chicago Bulls": "CHI", "Cleveland Cavaliers": "CLE",
   "Dallas Mavericks": "DAL", "Denver Nuggets": "DEN", "Detroit Pistons": "DET", "Golden State Warriors": "GSW", "Houston Rockets": "HOU", "Indiana Pacers": "IND",
@@ -35,7 +36,7 @@ const evq = AT ? { apiKey: KEY, date: AT } : { apiKey: KEY };
 const EV = (await J(`${base}/events?${q(evq)}`));
 const events = (EV.data || []).filter(e => { const t = new Date(e.commence_time); return t >= lo && t <= hi; });
 const code = e => `${ABBR[e.away_team] || e.away_team}@${ABBR[e.home_team] || e.home_team}`;
-const G = [], P = [], A = [];
+const G = [], P = [], A = [], Y = [];
 // game lines (one call)
 const gl = await J(`${base}/odds?${q(Object.assign({ apiKey: KEY, regions: REGIONS, markets: GAME_MK, oddsFormat: "decimal" }, AT ? { date: AT } : {}))}`);
 const snapshot_ts = gl.timestamp || new Date().toISOString();
@@ -49,7 +50,12 @@ for (const e of gl.data || []) { if (!events.find(x => x.id === e.id)) continue;
 for (const e of events) {
   let pj; try { pj = await J(`${base}/events/${e.id}/odds?${q(Object.assign({ apiKey: KEY, regions: REGIONS, markets: PROP_MK, oddsFormat: "decimal" }, AT ? { date: AT } : {}))}`); } catch (err) { continue; }
   const g = code(e); const d = pj.data || {};
-  for (const b of d.bookmakers || []) for (const m of b.markets || []) { const st = STAT[m.key]; if (!st) continue;
+  for (const b of d.bookmakers || []) for (const m of b.markets || []) {
+    if (m.key === "player_double_double" || m.key === "player_triple_double") {   // yes / no markets -> ###OAPI_YESNO
+      const by = {}; for (const o of m.outcomes || []) { const pl = o.description || ""; (by[pl] = by[pl] || {})[o.name] = o.price; }
+      for (const [pl, r] of Object.entries(by)) if (r.Yes != null) Y.push([b.key, g, pl, m.key === "player_double_double" ? "DD" : "TD", r.Yes, r.No ?? ""].join("|"));
+      continue; }
+    const st = STAT[m.key]; if (!st) continue;
     const by = {};
     for (const o of m.outcomes || []) { const k = o.description + "|" + o.point; (by[k] = by[k] || { player: o.description, line: o.point })[o.name] = o.price; }
     if (m.key.endsWith("_alternate")) { const lad = {};
@@ -58,4 +64,4 @@ for (const e of events) {
     else for (const r of Object.values(by)) if (r.Over != null && r.Under != null) P.push([b.key, g, r.player, st, r.line, r.Over, r.Under].join("|")); } }
 return (["###OAPI_META", `at|${AT || "live"}`, `snapshot_ts|${snapshot_ts}`, `credits_used_total|${used}`, `credits_this_run|${spent}`, `games|${events.map(code).join(",")}`,
  "###OAPI_EVENTS", "game|tip", ...events.map(e => `${code(e)}|${e.commence_time}`),
- "###OAPI_GAMES", "book|game|mkt|line|a|b", ...G, "###OAPI_PROPS", "book|game|player|stat|line|over|under", ...P, "###OAPI_ALT", "book|game|player|stat|rungs", ...A].join("\n"))
+ "###OAPI_GAMES", "book|game|mkt|line|a|b", ...G, "###OAPI_PROPS", "book|game|player|stat|line|over|under", ...P, "###OAPI_ALT", "book|game|player|stat|rungs", ...A, "###OAPI_YESNO", "book|game|player|market|yes|no", ...Y].join("\n"));

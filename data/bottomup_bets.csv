@@ -64,8 +64,8 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-26,2026-12-25 16:24,propswatch,A,OKC@MIN,LaMelo Ball,,Rebounds,Over,4.5,TABtouch,1.85,2.0,7.3,beats US books,tier A;core;tracking agrees;pace agrees,win,6.0
 2026-12-26,2026-12-25 16:24,propswatch,A,PHI@LAL,LeBron James,Questionable,Rebounds,Under,6.5,Unibet,2.0,2.0,7.3,beats Pinnacle,tier A;core,loss,12.0
 2026-12-26,2026-12-25 16:55,propswatch,A,DEN@GSW,Gui Santos,,Assists,Over,2.5,TABtouch,2.3,1.0,4.0,beats US books,tier A;core;role over half;defence agrees,win,3.0
-2026-12-27,2026-12-27 06:15,propswatch,A,MEM@LAC,Brook Lopez,,Rebounds,Over,3.5,Dabble,1.85,1.0,13.3,beats US books,tier A;core;role over half;tracking agrees,pending,
-2026-12-27,2026-12-27 06:15,propswatch,B,IND@UTA,Brice Sensabaugh,,Rebounds,Under,3.5,Dabble,2.2,1.0,5.9,beats US books,tier B;core,pending,
+2026-12-27,2026-12-27 06:15,propswatch,A,MEM@LAC,Brook Lopez,,Rebounds,Over,3.5,Dabble,1.85,1.0,13.3,beats US books,tier A;core;role over half;tracking agrees,loss,2.0
+2026-12-27,2026-12-27 06:15,propswatch,B,IND@UTA,Brice Sensabaugh,,Rebounds,Under,3.5,Dabble,2.2,1.0,5.9,beats US books,tier B;core,win,1.0
 2026-12-27,2026-12-27 06:15,propswatch,A,CHO@ATL,Naz Reid,,Rebounds,Under,9.5,Dabble,2.05,2.0,4.1,beats US books,tier A;core,loss,10.0
 2026-12-28,2026-12-27 15:21,opening,B,OKC@HOU,Nikola Topic,,Assists,Over,4.5,TABtouch,2.0,0.5,7.2,beats US books,tier B;core;role over half,pending,
 2026-12-28,2026-12-27 16:25,propswatch,A,MIN@GSW,Jonathan Kuminga,Questionable,Rebounds,Over,5.5,TABtouch,1.92,2.0,5.8,beats US books,tier A;core;pace agrees,pending,
@@ -139,6 +139,7 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-24,2026-12-24 08:47,tabsgm,SGM,IND@PHO,Dejounte Murray,,8+ reb & 8+ ast,SGM,,TAB,41.0,0.5,204.0,,fair 13.49,loss,reb 2 ast 3
 2026-12-24,2026-12-24 08:47,tabsgm,SGM,DAL@SAC,Daniel Gafford,,10+ pts & 10+ reb,SGM,,TAB,5.0,0.5,64.0,,fair 3.05,loss,pts 12 reb 7
 2026-12-24,2026-12-24 08:47,tabsgm,SGM,DAL@SAC,Cooper Flagg,,10+ reb & 10+ ast,SGM,,TAB,10.0,0.5,32.8,,fair 7.53,loss,reb 7 ast 15
-2026-12-27,2026-12-27 11:15,tabsgm,SGM,DET@CHI,Nic Claxton,,10+ pts & 10+ reb,SGM,,TAB,12.0,1.0,8.8,,fair 11.03,pending,
-2026-12-27,2026-12-27 11:15,tabsgm,SGM,PHO@DAL,Daniel Gafford,,10+ pts & 10+ reb,SGM,,TAB,4.4,0.5,16.3,,fair 3.78,pending,
-2026-12-27,2026-12-27 11:15,tabsgm,SGM,PHO@DAL,Khaman Maluach,,10+ pts & 10+ reb,SGM,,TAB,9.0,1.0,45.4,,fair 6.19,pending,
+2026-12-27,2026-12-27 11:15,tabsgm,SGM,DET@CHI,Nic Claxton,,10+ pts & 10+ reb,SGM,,TAB,12.0,1.0,8.8,,fair 11.03,win,pts 18 reb 15
+2026-12-27,2026-12-27 11:15,tabsgm,SGM,PHO@DAL,Daniel Gafford,,10+ pts & 10+ reb,SGM,,TAB,4.4,0.5,16.3,,fair 3.78,loss,pts 11 reb 7
+2026-12-27,2026-12-27 11:15,tabsgm,SGM,PHO@DAL,Khaman Maluach,,10+ pts & 10+ reb,SGM,,TAB,9.0,1.0,45.4,,fair 6.19,loss,pts 10 reb 6
+2026-12-28,2026-12-28 07:21,tabsgm,SGM,OKC@HOU,Alperen Sengun,,10+ reb & 10+ ast,SGM,,TAB,10.0,0.5,41.4,,fair 7.07,pending,

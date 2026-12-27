@@ -1,0 +1,383 @@
+###GAMES
+date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
+2026-12-27,12:12,Phoenix Suns,Dallas Mavericks,1.60,2.30,1.5,2.10,1.71,225.5,1.73,2.03
+2026-12-27,14:40,Memphis Grizzlies,Los Angeles Clippers,1.27,3.90,9.5,1.88,1.92,222.5,1.90,1.90
+2026-12-27,12:10,Detroit Pistons,Chicago Bulls,1.32,3.30,4.5,1.95,1.83,223.5,1.82,1.92
+###PROPS
+game|player|stat|line|over|under
+PHO@DAL|Cooper Flagg|Points|39.5|1.97|1.72
+PHO@DAL|Daniel Gafford|Points|10.5|1.63|2.10
+PHO@DAL|Caleb Martin|Points|6.5|2.25|1.57
+PHO@DAL|Cooper Flagg|Rebounds|4.5|1.37|2.75
+PHO@DAL|Daniel Gafford|Rebounds|8.5|2.45|1.46
+PHO@DAL|Caleb Martin|Rebounds|3.5|2.20|1.55
+PHO@DAL|Cooper Flagg|Assists|11.5|1.37|2.75
+PHO@DAL|Caleb Martin|Assists|3.5|2.95|1.33
+PHO@DAL|Cooper Flagg|Threes|0.5|3.50|1.27
+PHO@DAL|Caleb Martin|Threes|1.5|5.00|1.14
+PHO@DAL|Cooper Flagg|PRA|56.5|1.89|1.85
+PHO@DAL|Daniel Gafford|PRA|19.5|2.00|1.75
+PHO@DAL|Caleb Martin|PRA|13.5|1.80|1.92
+PHO@DAL|Dejounte Murray|Points|11.5|2.30|1.53
+PHO@DAL|Devin Booker|Points|33.5|1.70|2.00
+PHO@DAL|Dejounte Murray|Rebounds|0.5|1.87|1.80
+PHO@DAL|Devin Booker|Rebounds|5.5|2.03|1.67
+PHO@DAL|Dejounte Murray|Assists|1.5|2.53|1.44
+PHO@DAL|Devin Booker|Assists|3.5|2.38|1.49
+PHO@DAL|Dejounte Murray|Threes|1.5|5.50|1.11
+PHO@DAL|Devin Booker|Threes|4.5|2.65|1.42
+PHO@DAL|Dejounte Murray|PRA|13.5|2.03|1.71
+PHO@DAL|Devin Booker|PRA|42.5|1.72|2.02
+PHO@DAL|Santi Aldama|Points|18.5|2.15|1.60
+PHO@DAL|Santi Aldama|Rebounds|3.5|2.17|1.59
+PHO@DAL|Santi Aldama|PRA|24.5|1.83|1.88
+MEM@LAC|Cedric Coward|Points|19.5|1.96|1.80
+MEM@LAC|Cam Spencer|Points|16.5|1.96|1.80
+MEM@LAC|Zach Edey|Points|9.5|1.76|2.02
+MEM@LAC|Jaylen Wells|Points|8.5|1.88|1.88
+MEM@LAC|Kris Murray|Points|5.5|1.96|1.80
+MEM@LAC|Cedric Coward|Rebounds|7.5|2.00|1.78
+MEM@LAC|Cam Spencer|Rebounds|3.5|1.91|1.85
+MEM@LAC|Zach Edey|Rebounds|7.5|1.89|1.87
+MEM@LAC|Jaylen Wells|Rebounds|2.5|1.68|2.10
+MEM@LAC|Kris Murray|Rebounds|3.5|1.78|2.00
+MEM@LAC|Cedric Coward|Assists|3.5|2.05|1.74
+MEM@LAC|Cam Spencer|Assists|7.5|2.15|1.64
+MEM@LAC|Cedric Coward|Threes|2.5|1.91|1.85
+MEM@LAC|Cam Spencer|Threes|2.5|2.08|1.72
+MEM@LAC|Jaylen Wells|Threes|1.5|2.08|1.72
+MEM@LAC|Cedric Coward|PRA|30.5|1.92|1.84
+MEM@LAC|Cam Spencer|PRA|27.5|1.96|1.80
+MEM@LAC|Kris Murray|PRA|11.5|1.92|1.84
+MEM@LAC|Brandon Ingram|Points|18.5|1.80|1.96
+MEM@LAC|Aaron Gordon|Points|13.5|1.96|1.80
+MEM@LAC|Keaton Wagler|Points|15.5|2.00|1.78
+MEM@LAC|Kobe Sanders|Points|8.5|2.00|1.78
+MEM@LAC|Brook Lopez|Points|9.5|2.02|1.76
+MEM@LAC|Baba Miller|Points|8.5|1.76|2.02
+MEM@LAC|Brandon Ingram|Rebounds|4.5|1.80|1.96
+MEM@LAC|Aaron Gordon|Rebounds|5.5|1.96|1.80
+MEM@LAC|Keaton Wagler|Rebounds|4.5|2.25|1.58
+MEM@LAC|Kobe Sanders|Rebounds|2.5|1.96|1.80
+MEM@LAC|Brook Lopez|Rebounds|3.5|1.96|1.80
+MEM@LAC|Baba Miller|Rebounds|4.5|1.72|2.08
+MEM@LAC|Brandon Ingram|Assists|3.5|1.80|1.96
+MEM@LAC|Aaron Gordon|Assists|2.5|1.60|2.20
+MEM@LAC|Keaton Wagler|Assists|3.5|2.40|1.52
+MEM@LAC|Kobe Sanders|Assists|1.5|1.64|2.15
+MEM@LAC|Brandon Ingram|Threes|1.5|2.05|1.74
+MEM@LAC|Aaron Gordon|Threes|1.5|2.40|1.52
+MEM@LAC|Keaton Wagler|Threes|1.5|1.80|1.96
+MEM@LAC|Kobe Sanders|Threes|1.5|2.08|1.72
+MEM@LAC|Brook Lopez|Threes|1.5|1.96|1.80
+MEM@LAC|Brandon Ingram|PRA|27.5|1.84|1.92
+MEM@LAC|Aaron Gordon|PRA|21.5|1.80|1.96
+MEM@LAC|Keaton Wagler|PRA|22.5|1.90|1.86
+MEM@LAC|Kobe Sanders|PRA|12.5|1.80|1.96
+MEM@LAC|Baba Miller|PRA|16.5|1.93|1.83
+MEM@LAC|Cameron Boozer|Points|12.5|1.96|1.80
+MEM@LAC|Jerami Grant|Points|10.5|1.80|1.96
+MEM@LAC|Cameron Boozer|Rebounds|6.5|2.10|1.68
+MEM@LAC|Cameron Boozer|Assists|3.5|2.02|1.76
+MEM@LAC|Cameron Boozer|Threes|1.5|2.40|1.52
+MEM@LAC|Jerami Grant|Threes|1.5|1.96|1.80
+MEM@LAC|Cameron Boozer|PRA|22.5|1.91|1.85
+MEM@LAC|Keaton Wagler|Steals|1.5|2.90|1.36
+MEM@LAC|Zach Edey|Blocks|1.5|2.60|1.45
+MEM@LAC|Yanic Konan Niederhauser|Points|7.5|1.92|1.84
+MEM@LAC|Yanic Konan Niederhauser|Rebounds|5.5|2.25|1.58
+MEM@LAC|Baba Miller|Threes|0.5|1.72|2.08
+DET@CHI|Norman Powell|Points|18.5|1.73|1.96
+DET@CHI|Josh Giddey|Points|9.5|1.55|2.25
+DET@CHI|Nic Claxton|Points|17.5|1.80|1.87
+DET@CHI|Norman Powell|Rebounds|1.5|2.60|1.42
+DET@CHI|Josh Giddey|Rebounds|9.5|1.73|1.95
+DET@CHI|Nic Claxton|Rebounds|11.5|1.50|2.37
+DET@CHI|Josh Giddey|Assists|10.5|1.91|1.77
+DET@CHI|Norman Powell|Threes|1.5|2.65|1.44
+DET@CHI|Josh Giddey|Threes|0.5|4.30|1.18
+DET@CHI|Norman Powell|PRA|20.5|1.87|1.85
+DET@CHI|Josh Giddey|PRA|30.5|2.03|1.70
+DET@CHI|Ausar Thompson|Points|13.5|1.50|2.37
+DET@CHI|Duncan Robinson|Points|13.5|1.75|1.93
+DET@CHI|Isaiah Joe|Points|24.5|1.91|1.77
+DET@CHI|Daniss Jenkins|Points|11.5|1.85|1.82
+DET@CHI|Ausar Thompson|Rebounds|3.5|2.15|1.60
+DET@CHI|Duncan Robinson|Rebounds|2.5|2.25|1.55
+DET@CHI|Daniss Jenkins|Rebounds|4.5|1.95|1.73
+DET@CHI|Ausar Thompson|Assists|4.5|1.75|1.93
+DET@CHI|Daniss Jenkins|Assists|11.5|1.78|1.90
+DET@CHI|Duncan Robinson|Threes|3.5|2.12|1.63
+DET@CHI|Isaiah Joe|Threes|5.5|2.60|1.44
+DET@CHI|Daniss Jenkins|Threes|0.5|3.45|1.27
+DET@CHI|Ausar Thompson|PRA|22.5|2.03|1.70
+DET@CHI|Duncan Robinson|PRA|17.5|1.89|1.83
+DET@CHI|Daniss Jenkins|PRA|28.5|2.08|1.68
+DET@CHI|Paul Reed|Points|8.5|2.25|1.54
+DET@CHI|Paul Reed|Rebounds|5.5|2.05|1.66
+DET@CHI|Paul Reed|Assists|3.5|3.45|1.25
+DET@CHI|Paul Reed|PRA|16.5|1.70|2.03
+DET@CHI|Caleb Wilson|Points|10.5|1.93|1.75
+DET@CHI|Caleb Wilson|Rebounds|4.5|1.62|2.12
+DET@CHI|Caleb Wilson|Threes|0.5|3.80|1.22
+DET@CHI|Caleb Wilson|PRA|16.5|1.85|1.86
+DET@CHI|Nic Claxton|PRA|31.5|1.85|1.86
+###ALT
+game|player|stat|rungs
+PHO@DAL|Cooper Flagg|Points|35.5=1.09 36.5=1.16 37.5=1.36 38.5=1.58 39.5=1.97 40.5=2.44 41.5=3.15 42.5=4.1 43.5=5.5 44.5=7
+PHO@DAL|Daniel Gafford|Points|9.5=1.52 10.5=1.63 11.5=2.75 12.5=3.8 13.5=5.75
+PHO@DAL|Caleb Martin|Points|6.5=2.25 7.5=2.44 8.5=3.9 9.5=7
+PHO@DAL|Dejounte Murray|Points|9.5=1.34 10.5=1.43 11.5=2.3 12.5=3 13.5=4.7 14.5=6.5
+PHO@DAL|Devin Booker|Points|30.5=1.11 31.5=1.19 32.5=1.43 33.5=1.7 34.5=2.14 35.5=2.75 36.5=3.6 37.5=5 38.5=7
+PHO@DAL|Santi Aldama|Points|18.5=2.15
+PHO@DAL|Cooper Flagg|Rebounds|4.5=1.37 5.5=2.8 6.5=6.5
+PHO@DAL|Daniel Gafford|Rebounds|7.5=1.35 8.5=2.45 9.5=4.25
+PHO@DAL|Caleb Martin|Rebounds|3.5=2.2 4.5=6
+PHO@DAL|Dejounte Murray|Rebounds|0.5=1.87 1.5=5.25
+PHO@DAL|Devin Booker|Rebounds|5.5=2.03 6.5=6
+PHO@DAL|Santi Aldama|Rebounds|3.5=2.17 4.5=5.5
+PHO@DAL|Cooper Flagg|Assists|11.5=1.37 12.5=2.95 13.5=7.25
+PHO@DAL|Caleb Martin|Assists|3.5=2.95
+PHO@DAL|Dejounte Murray|Assists|1.5=2.53
+PHO@DAL|Devin Booker|Assists|3.5=2.38
+PHO@DAL|Cooper Flagg|Threes|0.5=3.45
+PHO@DAL|Caleb Martin|Threes|1.5=5
+PHO@DAL|Dejounte Murray|Threes|1.5=5.5
+PHO@DAL|Devin Booker|Threes|4.5=2.65
+PHO@DAL|Cooper Flagg|Threes|0.5=3.4
+PHO@DAL|Dejounte Murray|Threes|1.5=5.4
+PHO@DAL|Caleb Martin|Threes|1.5=4.9
+PHO@DAL|Zaccharie Risacher|Threes|1.5=5.5
+PHO@DAL|Jordan Goodwin|Threes|2.5=4.4 3.5=18
+PHO@DAL|Miles Bridges|Threes|2.5=6
+PHO@DAL|Santi Aldama|Threes|3.5=6.25
+PHO@DAL|Devin Booker|Threes|4.5=2.65 5.5=10
+MEM@LAC|Cedric Coward|Points|11.5=1.08 12.5=1.12 13.5=1.16 14.5=1.25 15.5=1.32 16.5=1.45 17.5=1.58 18.5=1.76 19.5=1.96 20.5=2.15 21.5=2.45 22.5=2.8 23.5=3.2 24.5=3.6 25.5=4.6 26.5=5.2 27.5=5.8 28.5=6.5
+MEM@LAC|Cam Spencer|Points|8.5=1.06 9.5=1.1 10.5=1.16 11.5=1.22 12.5=1.3 13.5=1.4 14.5=1.58 15.5=1.74 16.5=1.96 17.5=2.15 18.5=2.5 19.5=2.9 20.5=3.4 21.5=4.1 22.5=5 23.5=5.5 24.5=6.5 25.5=7.5
+MEM@LAC|Zach Edey|Points|4.5=1.08 5.5=1.13 6.5=1.25 7.5=1.36 8.5=1.52 9.5=1.76 10.5=2.05 11.5=2.4 12.5=2.9 13.5=3.4 14.5=4.1 15.5=5.2 16.5=5.8 17.5=7.5
+MEM@LAC|Jaylen Wells|Points|3.5=1.08 4.5=1.13 5.5=1.27 6.5=1.4 7.5=1.6 8.5=1.88 9.5=2.15 10.5=2.6 11.5=3.1 12.5=3.8 13.5=5 14.5=5.8 15.5=7
+MEM@LAC|Kris Murray|Points|2.5=1.2 3.5=1.32 4.5=1.58 5.5=1.96 6.5=2.4 7.5=3.1 8.5=3.8 9.5=5.2 10.5=6.5
+MEM@LAC|Brandon Ingram|Points|10.5=1.07 11.5=1.1 12.5=1.13 13.5=1.2 14.5=1.3 15.5=1.36 16.5=1.48 17.5=1.64 18.5=1.8 19.5=2 20.5=2.2 21.5=2.5 22.5=2.9 23.5=3.2 24.5=3.8 25.5=4.6 26.5=5.2 27.5=5.8 28.5=7
+MEM@LAC|Aaron Gordon|Points|6.5=1.07 7.5=1.11 8.5=1.16 9.5=1.27 10.5=1.36 11.5=1.52 12.5=1.72 13.5=1.96 14.5=2.15 15.5=2.6 16.5=3.1 17.5=3.6 18.5=4.4 19.5=5.2 20.5=5.8 21.5=7
+MEM@LAC|Keaton Wagler|Points|7.5=1.07 8.5=1.1 9.5=1.16 10.5=1.24 11.5=1.32 12.5=1.45 13.5=1.58 14.5=1.78 15.5=2 16.5=2.2 17.5=2.6 18.5=2.9 19.5=3.4 20.5=4.1 21.5=4.6 22.5=5.5 23.5=6.5 24.5=7.5
+MEM@LAC|Kobe Sanders|Points|3.5=1.11 4.5=1.16 5.5=1.32 6.5=1.48 7.5=1.68 8.5=2 9.5=2.3 10.5=2.75 11.5=3.4 12.5=4.1 13.5=5.2 14.5=6.5 15.5=7.5
+MEM@LAC|Brook Lopez|Points|3.5=1.08 4.5=1.13 5.5=1.25 6.5=1.36 7.5=1.52 8.5=1.76 9.5=2.02 10.5=2.4 11.5=2.75 12.5=3.2 13.5=4.1 14.5=5 15.5=5.8 16.5=7
+MEM@LAC|Baba Miller|Points|3.5=1.06 4.5=1.13 5.5=1.22 6.5=1.36 7.5=1.52 8.5=1.76 9.5=2.05 10.5=2.3 11.5=2.75 12.5=3.2 13.5=3.8 14.5=4.6 15.5=5.4 16.5=5.8
+MEM@LAC|Cameron Boozer|Points|5.5=1.07 6.5=1.11 7.5=1.18 8.5=1.27 9.5=1.38 10.5=1.52 11.5=1.72 12.5=1.96 13.5=2.15 14.5=2.6 15.5=2.9 16.5=3.6 17.5=4.4 18.5=5.2 19.5=5.8 20.5=7
+MEM@LAC|Jerami Grant|Points|5.5=1.13 6.5=1.2 7.5=1.3 8.5=1.44 9.5=1.6 10.5=1.8 11.5=2.08 12.5=2.3 13.5=2.75 14.5=3.1 15.5=3.6 16.5=4.6 17.5=5.2 18.5=5.8 19.5=7
+MEM@LAC|Cedric Coward|Rebounds|4.5=1.12 5.5=1.27 6.5=1.52 7.5=2 8.5=2.75 9.5=3.4 10.5=5.2 11.5=7
+MEM@LAC|Cam Spencer|Rebounds|1.5=1.08 2.5=1.32 3.5=1.91 4.5=3.1 5.5=5.2
+MEM@LAC|Zach Edey|Rebounds|4.5=1.13 5.5=1.27 6.5=1.5 7.5=1.89 8.5=2.45 9.5=2.9 10.5=4.1 11.5=5.5
+MEM@LAC|Jaylen Wells|Rebounds|1.5=1.22 2.5=1.68 3.5=2.6 4.5=4.6
+MEM@LAC|Kris Murray|Rebounds|1.5=1.08 2.5=1.3 3.5=1.78 4.5=2.6 5.5=4.4 6.5=7
+MEM@LAC|Brandon Ingram|Rebounds|2.5=1.11 3.5=1.32 4.5=1.8 5.5=2.5 6.5=3.8 7.5=5.8
+MEM@LAC|Aaron Gordon|Rebounds|2.5=1.07 3.5=1.2 4.5=1.48 5.5=1.96 6.5=2.75 7.5=4.1 8.5=6.5
+MEM@LAC|Keaton Wagler|Rebounds|2.5=1.22 3.5=1.58 4.5=2.25 5.5=3.6 6.5=5.8
+MEM@LAC|Kobe Sanders|Rebounds|1.5=1.3 2.5=1.96 3.5=3.2 4.5=5.8
+MEM@LAC|Brook Lopez|Rebounds|1.5=1.11 2.5=1.38 3.5=1.96 4.5=2.9 5.5=5
+MEM@LAC|Baba Miller|Rebounds|2.5=1.13 3.5=1.32 4.5=1.72 5.5=2.3 6.5=3.2 7.5=5.2 8.5=7
+MEM@LAC|Cameron Boozer|Rebounds|3.5=1.13 4.5=1.3 5.5=1.6 6.5=2.1 7.5=2.9 8.5=4.1 9.5=5.2 10.5=7.5
+MEM@LAC|Cedric Coward|Assists|1.5=1.11 2.5=1.4 3.5=2.05 4.5=3.2 5.5=5.5
+MEM@LAC|Cam Spencer|Assists|4.5=1.14 5.5=1.32 6.5=1.68 7.5=2.15 8.5=3.1 9.5=4.1 10.5=5.8
+MEM@LAC|Kris Murray|Assists|0.5=1.1 1.5=1.56 2.5=2.6 3.5=5.2
+MEM@LAC|Brandon Ingram|Assists|1.5=1.08 2.5=1.3 3.5=1.8 4.5=2.75 5.5=4.6 6.5=7.5
+MEM@LAC|Aaron Gordon|Assists|1.5=1.16 2.5=1.6 3.5=2.5 4.5=4.4 5.5=7.5
+MEM@LAC|Keaton Wagler|Assists|1.5=1.16 2.5=1.58 3.5=2.4 4.5=4.1 5.5=7
+MEM@LAC|Kobe Sanders|Assists|0.5=1.11 1.5=1.64 2.5=2.9 3.5=5.5
+MEM@LAC|Baba Miller|Assists|0.5=1.1 1.5=1.52 2.5=2.5 3.5=4.6
+MEM@LAC|Cameron Boozer|Assists|1.5=1.12 2.5=1.4 3.5=2.02 4.5=3.1 5.5=5.2
+MEM@LAC|Cedric Coward|Threes|1.5=1.25 2.5=1.91 3.5=3.2 4.5=5.8
+MEM@LAC|Cam Spencer|Threes|1.5=1.32 2.5=2.08 3.5=3.6
+MEM@LAC|Jaylen Wells|Threes|0.5=1.2 1.5=2.08 2.5=4.4
+MEM@LAC|Brandon Ingram|Threes|0.5=1.18 1.5=2.05 2.5=4.1
+MEM@LAC|Aaron Gordon|Threes|0.5=1.27 1.5=2.4 2.5=5.4
+MEM@LAC|Keaton Wagler|Threes|0.5=1.14 1.5=1.8 2.5=3.4
+MEM@LAC|Kobe Sanders|Threes|0.5=1.2 1.5=2.08 2.5=4.1
+MEM@LAC|Brook Lopez|Threes|0.5=1.2 1.5=1.96 2.5=3.8
+MEM@LAC|Cameron Boozer|Threes|0.5=1.3 1.5=2.4 2.5=5.4
+MEM@LAC|Jerami Grant|Threes|0.5=1.18 1.5=1.96 2.5=3.8
+MEM@LAC|Cedric Coward|PRA|20.5=1.08 21.5=1.11 22.5=1.14 23.5=1.2 24.5=1.25 25.5=1.32 26.5=1.4 27.5=1.5 28.5=1.64 29.5=1.76 30.5=1.92 31.5=2.1 32.5=2.25 33.5=2.6 34.5=2.9 35.5=3.2 36.5=3.6 37.5=4.1 38.5=4.6 39.5=5.4 40.5=5.8
+MEM@LAC|Cam Spencer|PRA|18.5=1.08 19.5=1.12 20.5=1.16 21.5=1.22 22.5=1.3 23.5=1.38 24.5=1.48 25.5=1.64 26.5=1.78 27.5=1.96 28.5=2.15 29.5=2.45 30.5=2.75 31.5=3.1 32.5=3.6 33.5=4.1 34.5=4.6 35.5=5.4
+MEM@LAC|Kris Murray|PRA|6.5=1.1 7.5=1.18 8.5=1.3 9.5=1.44 10.5=1.64 11.5=1.92 12.5=2.2 13.5=2.75 14.5=3.2 15.5=4.1 16.5=5.2
+MEM@LAC|Brandon Ingram|PRA|17.5=1.07 18.5=1.1 19.5=1.13 20.5=1.16 21.5=1.22 22.5=1.3 23.5=1.36 24.5=1.45 25.5=1.56 26.5=1.68 27.5=1.84 28.5=2.02 29.5=2.15 30.5=2.45 31.5=2.75 32.5=3.1 33.5=3.4 34.5=4.1 35.5=4.6 36.5=5.2 37.5=5.8
+MEM@LAC|Aaron Gordon|PRA|13.5=1.08 14.5=1.11 15.5=1.16 16.5=1.22 17.5=1.3 18.5=1.36 19.5=1.48 20.5=1.64 21.5=1.8 22.5=2 23.5=2.15 24.5=2.5 25.5=2.8 26.5=3.2 27.5=3.6 28.5=4.4 29.5=5.2 30.5=5.8
+MEM@LAC|Keaton Wagler|PRA|13.5=1.08 14.5=1.11 15.5=1.14 16.5=1.2 17.5=1.27 18.5=1.36 19.5=1.45 20.5=1.58 21.5=1.72 22.5=1.9 23.5=2.1 24.5=2.25 25.5=2.6 26.5=2.9 27.5=3.2 28.5=3.8 29.5=4.6 30.5=5.2 31.5=5.8
+MEM@LAC|Kobe Sanders|PRA|6.5=1.08 7.5=1.13 8.5=1.2 9.5=1.3 10.5=1.4 11.5=1.58 12.5=1.8 13.5=2.08 14.5=2.4 15.5=2.75 16.5=3.2 17.5=3.8 18.5=4.6 19.5=5.4
+MEM@LAC|Baba Miller|PRA|9.5=1.1 10.5=1.16 11.5=1.22 12.5=1.3 13.5=1.4 14.5=1.56 15.5=1.72 16.5=1.93 17.5=2.15 18.5=2.45 19.5=2.75 20.5=3.1 21.5=3.6 22.5=4.1 23.5=4.6 24.5=5.4
+MEM@LAC|Cameron Boozer|PRA|12.5=1.07 13.5=1.1 14.5=1.13 15.5=1.16 16.5=1.24 17.5=1.3 18.5=1.36 19.5=1.48 20.5=1.6 21.5=1.74 22.5=1.91 23.5=2.1 24.5=2.3 25.5=2.6 26.5=2.9 27.5=3.2 28.5=3.6 29.5=4.4 30.5=5.2 31.5=5.5
+MEM@LAC|Yanic Konan Niederhauser|Points|2.5=1.08 3.5=1.16 4.5=1.27 5.5=1.45 6.5=1.64 7.5=1.92 8.5=2.2 9.5=2.6 10.5=3.2 11.5=3.8 12.5=5.2 13.5=5.8 14.5=7
+MEM@LAC|Cam Spencer|Threes|0.5=1.05 1.5=1.33 2.5=2.05 3.5=3.7 4.5=7.5 5.5=15
+MEM@LAC|Cameron Boozer|Threes|0.5=1.29 1.5=2.4 2.5=5.6 3.5=14
+MEM@LAC|Cedric Coward|Threes|0.5=1.04 1.5=1.27 2.5=1.9 3.5=3.25 4.5=6.25 5.5=13 6.5=26
+MEM@LAC|Jaylen Wells|Threes|0.5=1.21 1.5=2.05 2.5=4.4 3.5=10.5 4.5=23
+MEM@LAC|Jerami Grant|Threes|0.5=1.19 1.5=1.97 2.5=3.9 3.5=8.5 4.5=18
+MEM@LAC|Aaron Gordon|Threes|0.5=1.28 1.5=2.4 2.5=5.5 3.5=14
+MEM@LAC|Baba Miller|Threes|0.5=1.73 1.5=4.6
+MEM@LAC|Brandon Ingram|Threes|0.5=1.2 1.5=2.02 2.5=4.25 3.5=10 4.5=26
+MEM@LAC|Brook Lopez|Threes|0.5=1.2 1.5=1.97 2.5=3.9 3.5=8.5 4.5=18
+MEM@LAC|Keaton Wagler|Threes|0.5=1.16 1.5=1.83 2.5=3.45 3.5=7.75 4.5=17
+MEM@LAC|Kobe Sanders|Threes|0.5=1.21 1.5=2.05 2.5=4.25 3.5=10 4.5=23
+MEM@LAC|Cam Spencer|Steals|0.5=1.38 1.5=2.9 2.5=7.75
+MEM@LAC|Cedric Coward|Steals|0.5=1.45 1.5=3.1 2.5=8.25
+MEM@LAC|Aaron Gordon|Steals|0.5=1.54 1.5=3.6
+MEM@LAC|Keaton Wagler|Steals|0.5=1.37 1.5=2.85 2.5=7
+MEM@LAC|Zach Edey|Blocks|0.5=1.33 1.5=2.55 2.5=6
+MEM@LAC|Brook Lopez|Blocks|0.5=1.4 1.5=2.85 2.5=7.25
+DET@CHI|Norman Powell|Points|15.5=1.12 16.5=1.16 17.5=1.46 18.5=1.73 19.5=2.15 20.5=2.8 21.5=3.6 22.5=4.9 23.5=6.5
+DET@CHI|Josh Giddey|Points|8.5=1.47 9.5=1.55 10.5=2.45 11.5=3.45 12.5=4.9 13.5=7.5
+DET@CHI|Ausar Thompson|Points|12.5=1.41 13.5=1.5 14.5=2.55 15.5=3.25 16.5=5.25 17.5=7.5
+DET@CHI|Duncan Robinson|Points|11.5=1.33 12.5=1.4 13.5=1.75 14.5=2.75 15.5=3.3 16.5=4.9 17.5=7
+DET@CHI|Daniss Jenkins|Points|9.5=1.26 10.5=1.32 11.5=1.85 12.5=2.44 13.5=3.35 14.5=4.9 15.5=6.5
+DET@CHI|Paul Reed|Points|6.5=1.38 7.5=1.46 8.5=2.25 9.5=2.75 10.5=4.25 11.5=5.75
+DET@CHI|Norman Powell|Rebounds|1.5=2.6
+DET@CHI|Josh Giddey|Rebounds|8.5=1.26 9.5=1.73 10.5=3.9
+DET@CHI|Nic Claxton|Rebounds|11.5=1.5 12.5=2.9
+DET@CHI|Ausar Thompson|Rebounds|2.5=1.27 3.5=2.15 4.5=4.25
+DET@CHI|Duncan Robinson|Rebounds|2.5=2.25 3.5=7.25
+DET@CHI|Daniss Jenkins|Rebounds|4.5=1.95 5.5=5.75
+DET@CHI|Paul Reed|Rebounds|4.5=1.3 5.5=2.05 6.5=3.7 7.5=7.25
+DET@CHI|Norman Powell|Assists|0.5=3.8
+DET@CHI|Josh Giddey|Assists|9.5=1.11 10.5=1.91 11.5=4.4
+DET@CHI|Ausar Thompson|Assists|4.5=1.75 5.5=4.5
+DET@CHI|Norman Powell|Threes|1.5=2.6
+DET@CHI|Josh Giddey|Threes|0.5=4.3
+DET@CHI|Duncan Robinson|Threes|3.5=2.12
+DET@CHI|Isaiah Joe|Threes|5.5=2.6
+DET@CHI|Caleb Wilson|Points|8.5=1.35 9.5=1.41 10.5=1.93 11.5=2.4 12.5=3.05 13.5=3.9 14.5=5.25 15.5=6.5
+DET@CHI|Caleb Wilson|Threes|0.5=3.8
+DET@CHI|Caleb Wilson|Threes|0.5=3.75
+DET@CHI|Josh Giddey|Threes|0.5=4.25
+DET@CHI|Norman Powell|Threes|1.5=2.55
+DET@CHI|Matas Buzelis|Threes|1.5=3.2
+DET@CHI|Isaac Okoro|Threes|1.5=5.7
+DET@CHI|Duncan Robinson|Threes|3.5=2.12 4.5=7.25 5.5=23
+DET@CHI|Isaiah Joe|Threes|5.5=2.5
+###GALT
+game|kind|side|rungs
+PHO@DAL|sp|away|+7.5=1.02 +6.5=1.05 +5.5=1.11 +4.5=1.17 +3.5=1.25 +2.5=1.35 +1.5=1.47 -1.5=1.7 -2.5=1.91 -3.5=2.18 -4.5=2.6 -5.5=3.25 -6.5=4.25 -7.5=5.75 -8.5=8
+PHO@DAL|sp|home|-6.5=7.5 -5.5=5.6 -4.5=4.4 -3.5=3.5 -2.5=2.95 -1.5=2.5 +1.5=2.05 +2.5=1.8 +3.5=1.62 +4.5=1.44 +5.5=1.29 +6.5=1.18 +7.5=1.1 +8.5=1.05 +9.5=1.02
+PHO@DAL|tot|Over|217.5=1.03 218.5=1.07 219.5=1.1 220.5=1.15 221.5=1.22 222.5=1.3 223.5=1.41 224.5=1.54 225.5=1.73 226.5=1.91 227.5=2.17 228.5=2.47 229.5=2.85 230.5=3.25 231.5=3.7 232.5=4.2 233.5=4.75 234.5=5.2 235.5=5.6
+PHO@DAL|tot|Under|220.5=5 221.5=4 222.5=3.3 223.5=2.75 224.5=2.37 225.5=2.03 226.5=1.83 227.5=1.64 228.5=1.5 229.5=1.39 230.5=1.31 231.5=1.25 232.5=1.2 233.5=1.16 234.5=1.14 235.5=1.12 236.5=1.1 237.5=1.09 238.5=1.07 239.5=1.07 240.5=1.06 241.5=1.05 242.5=1.05 243.5=1.04 244.5=1.03 245.5=1.03 246.5=1.02
+MEM@LAC|sp|away|+12.5=1.02 +11.5=1.03 +10.5=1.04 +9.5=1.04 +8.5=1.05 +7.5=1.07 +6.5=1.1 +5.5=1.11 +4.5=1.14 +3.5=1.17 +2.5=1.17 +1.5=1.2 -1.5=1.25 -2.5=1.3 -3.5=1.33 -4.5=1.39 -5.5=1.46 -6.5=1.54 -7.5=1.66 -8.5=1.79 -9.5=1.89 -10.5=2.05 -11.5=2.25 -12.5=2.45 -13.5=2.64 -14.5=2.86 -15.5=3.1 -16.5=3.32 -17.5=3.69 -18.5=4 -19.5=4.25 -20.5=4.65 -21.5=5.2 -22.5=5.4 -23.5=6 -24.5=6 -25.5=6.5 -26.5=7.5 -27.5=8 -28.5=9.5 -29.5=9.5
+MEM@LAC|sp|home|-10.5=9.5 -9.5=9.5 -8.5=8.5 -7.5=7.5 -6.5=6 -5.5=5.9 -4.5=5.2 -3.5=4.65 -2.5=4.6 -1.5=4.25 +1.5=3.7 +2.5=3.35 +3.5=3.14 +4.5=2.86 +5.5=2.58 +6.5=2.36 +7.5=2.13 +8.5=1.95 +9.5=1.84 +10.5=1.71 +11.5=1.6 +12.5=1.51 +13.5=1.45 +14.5=1.39 +15.5=1.34 +16.5=1.3 +17.5=1.25 +18.5=1.22 +19.5=1.2 +20.5=1.17 +21.5=1.14 +22.5=1.13 +23.5=1.11 +24.5=1.1 +25.5=1.08 +26.5=1.06 +27.5=1.06 +28.5=1.04 +29.5=1.04 +30.5=1.03 +31.5=1.02 +32.5=1.02 +33.5=1.02
+MEM@LAC|tot|Over|190.5=1.01 191.5=1.01 192.5=1.02 193.5=1.02 194.5=1.02 195.5=1.02 196.5=1.03 197.5=1.04 198.5=1.04 199.5=1.05 200.5=1.06 201.5=1.08 202.5=1.09 203.5=1.11 204.5=1.13 205.5=1.15 206.5=1.17 207.5=1.2 208.5=1.23 209.5=1.26 210.5=1.28 211.5=1.33 212.5=1.36 213.5=1.4 214.5=1.43 215.5=1.5 216.5=1.53 217.5=1.57 218.5=1.61 219.5=1.68 220.5=1.73 221.5=1.79 222.5=1.88 223.5=1.96 224.5=2.06 225.5=2.16 226.5=2.26 227.5=2.36 228.5=2.46 229.5=2.58 230.5=2.7 231.5=2.82 232.5=3 233.5=3.15 234.5=3.35 235.5=3.6 236.5=3.8 237.5=4 238.5=4.4 239.5=4.8 240.5=5 241.5=5.5
+MEM@LAC|tot|Under|204.5=5.6 205.5=5.3 206.5=4.8 207.5=4.4 208.5=4 209.5=3.75 210.5=3.55 211.5=3.25 212.5=3.05 213.5=2.9 214.5=2.76 215.5=2.6 216.5=2.52 217.5=2.4 218.5=2.32 219.5=2.2 220.5=2.1 221.5=2.02 222.5=1.93 223.5=1.85 224.5=1.77 225.5=1.7 226.5=1.64 227.5=1.59 228.5=1.55 229.5=1.5 230.5=1.45 231.5=1.42 232.5=1.38 233.5=1.34 234.5=1.31 235.5=1.28 236.5=1.26 237.5=1.23 238.5=1.2 239.5=1.17 240.5=1.16 241.5=1.14 242.5=1.12 243.5=1.1 244.5=1.08 245.5=1.07 246.5=1.06 247.5=1.05 248.5=1.04 249.5=1.04 250.5=1.03 251.5=1.03 252.5=1.02 253.5=1.02 254.5=1.02 255.5=1.02 256.5=1.01 257.5=1.01
+DET@CHI|sp|away|+6.5=1.02 +5.5=1.05 +4.5=1.09 +3.5=1.13 +2.5=1.18 +1.5=1.24 -1.5=1.35 -2.5=1.45 -3.5=1.59 -4.5=1.8 -5.5=2.1 -6.5=2.5 -7.5=3.15 -8.5=4.1 -9.5=5.1 -10.5=6.5 -11.5=8.75
+DET@CHI|sp|home|-6.5=9.75 -5.5=8 -4.5=6.25 -3.5=5.1 -2.5=4.3 -1.5=3.7 +1.5=2.95 +2.5=2.55 +3.5=2.2 +4.5=1.92 +5.5=1.66 +6.5=1.47 +7.5=1.31 +8.5=1.19 +9.5=1.13 +10.5=1.08 +11.5=1.04
+DET@CHI|tot|Over|213.5=1.02 214.5=1.04 215.5=1.07 216.5=1.11 217.5=1.15 218.5=1.21 219.5=1.29 220.5=1.38 221.5=1.5 222.5=1.64 223.5=1.82 224.5=2.03 225.5=2.28 226.5=2.6 227.5=2.93 228.5=3.4 229.5=3.75 230.5=4.35 231.5=5 232.5=5.6
+DET@CHI|tot|Under|217.5=5 218.5=4.1 219.5=3.4 220.5=2.88 221.5=2.47 222.5=2.17 223.5=1.92 224.5=1.73 225.5=1.58 226.5=1.46 227.5=1.37 228.5=1.29 229.5=1.24 230.5=1.19 231.5=1.15 232.5=1.12 233.5=1.1 234.5=1.07 235.5=1.07 236.5=1.05 237.5=1.04 238.5=1.04 239.5=1.03 240.5=1.03 241.5=1.02
+###FB
+game|player|odds
+MEM@LAC|Cedric Coward|6.25
+MEM@LAC|Zach Edey|7.50
+MEM@LAC|Cam Spencer|7.50
+MEM@LAC|Jaylen Wells|9.75
+MEM@LAC|Kris Murray|10.00
+MEM@LAC|Brandon Ingram|6.50
+MEM@LAC|Baba Miller|12.50
+MEM@LAC|Aaron Gordon|8.75
+MEM@LAC|Keaton Wagler|11.00
+MEM@LAC|Yanic Konan Niederhauser|12.00
+###TT
+book|game|team|line|over|under
+Sportsbet|PHO@DAL|PHO|114.5|1.94|1.80
+Sportsbet|PHO@DAL|DAL|112.5|1.85|1.87
+Sportsbet|MEM@LAC|MEM|116.5|1.95|1.85
+Sportsbet|MEM@LAC|LAC|106.5|1.90|1.90
+Sportsbet|DET@CHI|DET|114.5|1.98|1.76
+Sportsbet|DET@CHI|CHI|110.5|2.00|1.75
+###PAIRS
+game|player|stat|line|over|under
+PHO@DAL|Cooper Flagg|P+A|51.5|1.92|1.79
+PHO@DAL|Caleb Martin|P+A|9.5|1.64|2.15
+PHO@DAL|Cooper Flagg|P+R|44.5|1.92|1.79
+PHO@DAL|Daniel Gafford|P+R|18.5|1.64|2.15
+PHO@DAL|Caleb Martin|P+R|10.5|2.05|1.69
+PHO@DAL|Cooper Flagg|R+A|17.5|2.35|1.54
+PHO@DAL|Caleb Martin|R+A|6.5|1.69|2.05
+PHO@DAL|Dejounte Murray|P+A|12.5|1.85|1.85
+PHO@DAL|Devin Booker|P+A|37.5|1.92|1.79
+PHO@DAL|Dejounte Murray|P+R|11.5|1.79|1.92
+PHO@DAL|Devin Booker|P+R|39.5|1.85|1.85
+PHO@DAL|Dejounte Murray|R+A|1.5|1.43|2.60
+PHO@DAL|Devin Booker|R+A|8.5|1.43|2.60
+PHO@DAL|Santi Aldama|P+A|20.5|1.74|2.00
+PHO@DAL|Santi Aldama|P+R|22.5|2.00|1.74
+PHO@DAL|Santi Aldama|R+A|5.5|1.79|1.92
+MEM@LAC|Cedric Coward|P+A|22.5|1.83|1.93
+MEM@LAC|Cam Spencer|P+A|23.5|1.90|1.86
+MEM@LAC|Kris Murray|P+A|7.5|1.88|1.87
+MEM@LAC|Cedric Coward|P+R|26.5|1.84|1.92
+MEM@LAC|Cam Spencer|P+R|19.5|1.80|1.96
+MEM@LAC|Zach Edey|P+R|17.5|1.84|1.92
+MEM@LAC|Jaylen Wells|P+R|11.5|1.87|1.89
+MEM@LAC|Kris Murray|P+R|9.5|1.96|1.80
+MEM@LAC|Cedric Coward|R+A|10.5|1.80|1.96
+MEM@LAC|Cam Spencer|R+A|10.5|1.85|1.91
+MEM@LAC|Brandon Ingram|P+A|22.5|1.80|1.96
+MEM@LAC|Aaron Gordon|P+A|16.5|1.91|1.85
+MEM@LAC|Keaton Wagler|P+A|18.5|1.96|1.80
+MEM@LAC|Kobe Sanders|P+A|10.5|1.96|1.80
+MEM@LAC|Baba Miller|P+A|11.5|1.96|1.80
+MEM@LAC|Brandon Ingram|P+R|23.5|1.83|1.93
+MEM@LAC|Aaron Gordon|P+R|18.5|1.80|1.96
+MEM@LAC|Keaton Wagler|P+R|19.5|1.96|1.80
+MEM@LAC|Kobe Sanders|P+R|10.5|1.80|1.96
+MEM@LAC|Brook Lopez|P+R|12.5|1.85|1.91
+MEM@LAC|Baba Miller|P+R|14.5|1.96|1.80
+MEM@LAC|Brandon Ingram|R+A|8.5|1.89|1.86
+MEM@LAC|Aaron Gordon|R+A|8.5|1.93|1.83
+MEM@LAC|Keaton Wagler|R+A|7.5|2.10|1.68
+MEM@LAC|Kobe Sanders|R+A|4.5|1.96|1.80
+MEM@LAC|Baba Miller|R+A|6.5|1.72|2.08
+MEM@LAC|Cameron Boozer|P+A|15.5|1.80|1.96
+MEM@LAC|Cameron Boozer|P+R|18.5|1.84|1.92
+MEM@LAC|Jerami Grant|P+R|12.5|1.78|2.00
+MEM@LAC|Cameron Boozer|R+A|9.5|1.80|1.96
+MEM@LAC|Yanic Konan Niederhauser|P+R|12.5|1.88|1.88
+DET@CHI|Josh Giddey|P+A|20.5|1.92|1.79
+DET@CHI|Norman Powell|P+R|20.5|1.92|1.79
+DET@CHI|Josh Giddey|P+R|19.5|1.85|1.85
+DET@CHI|Nic Claxton|P+R|30.5|2.00|1.74
+DET@CHI|Josh Giddey|R+A|20.5|2.20|1.59
+DET@CHI|Ausar Thompson|P+A|18.5|1.79|1.92
+DET@CHI|Duncan Robinson|P+A|14.5|1.64|2.15
+DET@CHI|Daniss Jenkins|P+A|23.5|1.92|1.79
+DET@CHI|Ausar Thompson|P+R|17.5|1.92|1.79
+DET@CHI|Duncan Robinson|P+R|16.5|2.20|1.59
+DET@CHI|Daniss Jenkins|P+R|16.5|2.00|1.74
+DET@CHI|Ausar Thompson|R+A|8.5|2.35|1.54
+DET@CHI|Duncan Robinson|R+A|3.5|1.59|2.20
+DET@CHI|Daniss Jenkins|R+A|16.5|2.35|1.54
+DET@CHI|Paul Reed|P+A|11.5|2.00|1.74
+DET@CHI|Paul Reed|P+R|13.5|1.85|1.85
+DET@CHI|Paul Reed|R+A|8.5|1.85|1.85
+DET@CHI|Caleb Wilson|P+R|15.5|1.92|1.79
+DET@CHI|Caleb Wilson|P+A|11.5|1.85|1.85
+DET@CHI|Caleb Wilson|R+A|5.5|1.54|2.35
+DET@CHI|Nic Claxton|P+A|19.5|1.85|1.85
+DET@CHI|Nic Claxton|R+A|13.5|2.35|1.54
+###PAIRNAMES
+To Record 5+ Reb + Ast
+To Record 10+ Reb + Ast
+To Record 15+ Reb + Ast
+To Record 20+ Reb + Ast
+To Record 10+ Pts + Reb
+To Record 15+ Pts + Reb
+To Record 20+ Pts + Reb
+To Record 25+ Pts + Reb
+To Record 30+ Pts + Reb
+To Record 35+ Pts + Reb
+To Record 40+ Pts + Reb
+To Record 45+ Pts + Reb
+To Record 50+ Pts + Reb
+To Record 10+ Pts + Ast
+To Record 15+ Pts + Ast
+To Record 20+ Pts + Ast
+To Record 25+ Pts + Ast
+To Record 30+ Pts + Ast
+To Record 35+ Pts + Ast
+To Record 40+ Pts + Ast
+Alt Pts + Reb
+Alt Pts + Ast
+Alt Reb + Ast

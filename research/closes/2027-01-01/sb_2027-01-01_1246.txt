@@ -1,0 +1,451 @@
+###GAMES
+date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
+2027-01-01,12:11,Los Angeles Lakers,New Orleans Pelicans,1.14,5.50,10.5,1.95,1.83,233.5,1.82,1.92
+2027-01-01,12:12,Miami Heat,Oklahoma City Thunder,2.07,1.73,-1.5,1.81,1.97,218.5,1.94,1.80
+2027-01-01,13:11,New York Knicks,Phoenix Suns,1.83,2.02,1.5,1.92,1.88,214.5,1.87,1.93
+###PROPS
+game|player|stat|line|over|under
+LAL@NOP|Luka Doncic|Points|36.5|1.97|1.72
+LAL@NOP|Austin Reaves|Points|29.5|1.96|1.73
+LAL@NOP|Quentin Grimes|Points|10.5|1.70|2.00
+LAL@NOP|Jake Laravia|Points|14.5|1.96|1.76
+LAL@NOP|Matisse Thybulle|Points|3.5|1.90|1.78
+LAL@NOP|Ziaire Williams|Points|3.5|1.73|1.96
+LAL@NOP|Jalen Green|Points|25.5|1.73|1.96
+LAL@NOP|Jeremiah Fears|Points|22.5|1.78|1.90
+LAL@NOP|Luka Doncic|Rebounds|9.5|2.14|1.61
+LAL@NOP|Austin Reaves|Rebounds|3.5|2.25|1.55
+LAL@NOP|Quentin Grimes|Rebounds|1.5|1.49|2.38
+LAL@NOP|Jake Laravia|Rebounds|3.5|1.61|2.15
+LAL@NOP|Matisse Thybulle|Rebounds|2.5|1.58|2.18
+LAL@NOP|Jalen Green|Rebounds|3.5|1.82|1.85
+LAL@NOP|Jeremiah Fears|Rebounds|3.5|1.58|2.18
+LAL@NOP|Luka Doncic|Assists|10.5|1.66|2.05
+LAL@NOP|Austin Reaves|Assists|6.5|1.58|2.18
+LAL@NOP|Quentin Grimes|Assists|2.5|1.82|1.85
+LAL@NOP|Jalen Green|Assists|2.5|1.87|1.80
+LAL@NOP|Jeremiah Fears|Assists|3.5|1.83|1.84
+LAL@NOP|Luka Doncic|Threes|4.5|1.57|2.30
+LAL@NOP|Austin Reaves|Threes|3.5|1.89|1.85
+LAL@NOP|Quentin Grimes|Threes|1.5|2.70|1.41
+LAL@NOP|Jake Laravia|Threes|1.5|1.95|1.77
+LAL@NOP|Jalen Green|Threes|2.5|2.55|1.45
+LAL@NOP|Jeremiah Fears|Threes|0.5|1.63|2.15
+LAL@NOP|Luka Doncic|PRA|55.5|1.83|1.91
+LAL@NOP|Austin Reaves|PRA|38.5|1.70|2.07
+LAL@NOP|Quentin Grimes|PRA|16.5|2.03|1.70
+LAL@NOP|Jalen Green|PRA|32.5|1.83|1.88
+LAL@NOP|Jeremiah Fears|PRA|30.5|1.75|1.98
+LAL@NOP|Saddiq Bey|Points|9.5|1.80|1.87
+LAL@NOP|Saddiq Bey|Rebounds|4.5|1.65|2.10
+LAL@NOP|Saddiq Bey|Assists|1.5|2.03|1.67
+LAL@NOP|Saddiq Bey|Threes|1.5|2.30|1.54
+LAL@NOP|Saddiq Bey|PRA|16.5|1.87|1.84
+LAL@NOP|Ziaire Williams|Rebounds|1.5|1.84|1.83
+LAL@NOP|Bryce McGowens|Points|6.5|1.83|1.83
+LAL@NOP|Bryce McGowens|Rebounds|2.5|1.78|1.90
+LAL@NOP|Trendon Watford|Points|5.5|1.75|1.93
+LAL@NOP|Trendon Watford|Rebounds|6.5|2.03|1.67
+LAL@NOP|Trendon Watford|PRA|14.5|1.92|1.79
+LAL@NOP|Derik Queen|Points|13.5|1.78|1.90
+LAL@NOP|Derik Queen|Rebounds|9.5|1.93|1.75
+LAL@NOP|Derik Queen|Assists|3.5|1.85|1.82
+LAL@NOP|Derik Queen|PRA|26.5|1.77|1.95
+LAL@NOP|Matisse Thybulle|Threes|0.5|1.60|2.20
+MIA@OKC|Shai Gilgeous-Alexander|Points|30.5|1.91|1.77
+MIA@OKC|Shai Gilgeous-Alexander|Rebounds|2.5|1.78|1.90
+MIA@OKC|Shai Gilgeous-Alexander|Assists|6.5|1.61|2.14
+MIA@OKC|Shai Gilgeous-Alexander|Threes|2.5|2.50|1.49
+MIA@OKC|S Gilgeous-Alexander|PRA|40.5|1.93|1.81
+MIA@OKC|Giannis Antetokounmpo|Points|21.5|1.87|1.80
+MIA@OKC|Giannis Antetokounmpo|Rebounds|13.5|1.97|1.72
+MIA@OKC|Giannis Antetokounmpo|Assists|6.5|2.07|1.65
+MIA@OKC|G Antetokounmpo|PRA|42.5|2.05|1.72
+MIA@OKC|Giannis Antetokounmpo|Threes|0.5|2.50|1.48
+MIA@OKC|Bam Adebayo|Points|20.5|1.93|1.75
+MIA@OKC|Bam Adebayo|Rebounds|6.5|1.62|2.12
+MIA@OKC|Bam Adebayo|Assists|3.5|1.93|1.77
+MIA@OKC|Bam Adebayo|Threes|1.5|1.54|2.30
+MIA@OKC|Bam Adebayo|PRA|31.5|1.93|1.79
+MIA@OKC|Jared McCain|Points|20.5|2.05|1.66
+MIA@OKC|Jared McCain|Rebounds|3.5|2.02|1.68
+MIA@OKC|Jared McCain|Threes|3.5|1.49|2.45
+MIA@OKC|Jared McCain|Assists|2.5|2.17|1.59
+MIA@OKC|Jared McCain|PRA|26.5|2.07|1.69
+MIA@OKC|Klay Thompson|Points|14.5|1.81|1.91
+MIA@OKC|Klay Thompson|Threes|4.5|2.25|1.58
+MIA@OKC|Davion Mitchell|Points|11.5|1.97|1.72
+MIA@OKC|Davion Mitchell|Rebounds|1.5|1.49|2.38
+MIA@OKC|Davion Mitchell|Assists|6.5|1.80|1.87
+MIA@OKC|Davion Mitchell|Threes|1.5|2.12|1.63
+MIA@OKC|Davion Mitchell|PRA|20.5|1.95|1.77
+MIA@OKC|Pelle Larsson|Points|10.5|1.70|2.00
+MIA@OKC|Isaiah Hartenstein|Points|6.5|1.90|1.78
+MIA@OKC|Isaiah Hartenstein|Rebounds|7.5|1.87|1.80
+MIA@OKC|Isaiah Hartenstein|Assists|3.5|1.97|1.72
+MIA@OKC|Isaiah Hartenstein|PRA|18.5|2.00|1.72
+MIA@OKC|Alex Caruso|Points|6.5|1.84|1.83
+MIA@OKC|Alex Caruso|Rebounds|3.5|1.83|1.84
+MIA@OKC|Alex Caruso|Assists|2.5|1.48|2.40
+MIA@OKC|Alex Caruso|Threes|0.5|1.52|2.35
+MIA@OKC|Alex Caruso|PRA|13.5|1.88|1.83
+MIA@OKC|Kenrich Williams|Points|11.5|1.80|1.87
+MIA@OKC|Kenrich Williams|Rebounds|6.5|2.10|1.63
+MIA@OKC|Kenrich Williams|Assists|1.5|2.40|1.48
+MIA@OKC|Kenrich Williams|Threes|2.5|1.49|2.45
+MIA@OKC|Kenrich Williams|PRA|19.5|1.84|1.87
+MIA@OKC|Aday Mara|Points|11.5|1.91|1.77
+MIA@OKC|Aday Mara|Rebounds|9.5|1.70|2.00
+MIA@OKC|Aday Mara|Assists|1.5|1.73|1.96
+MIA@OKC|Aday Mara|PRA|23.5|1.95|1.77
+MIA@OKC|Klay Thompson|Rebounds|2.5|2.10|1.63
+MIA@OKC|Klay Thompson|PRA|18.5|1.93|1.79
+MIA@OKC|Bennett Stirtz|Points|14.5|1.80|1.87
+MIA@OKC|Bennett Stirtz|Rebounds|2.5|1.84|1.83
+MIA@OKC|Bennett Stirtz|Threes|2.5|2.55|1.45
+MIA@OKC|Bennett Stirtz|Assists|1.5|2.60|1.42
+MIA@OKC|Bennett Stirtz|PRA|18.5|1.83|1.88
+MIA@OKC|Ryan Conwell|Points|7.5|1.66|2.05
+MIA@OKC|Ryan Conwell|Threes|0.5|1.41|2.70
+MIA@OKC|Myron Gardner|Points|3.5|2.07|1.65
+MIA@OKC|Myron Gardner|Rebounds|4.5|1.77|1.91
+MIA@OKC|Myron Gardner|Threes|0.5|1.45|2.55
+NYK@PHO|Jalen Brunson|Points|25.5|1.80|1.96
+NYK@PHO|Jalen Brunson|Rebounds|2.5|1.76|2.02
+NYK@PHO|Jalen Brunson|Assists|6.5|2.20|1.60
+NYK@PHO|Jalen Brunson|Threes|2.5|2.40|1.52
+NYK@PHO|Jalen Brunson|PRA|35.5|1.96|1.80
+NYK@PHO|Devin Booker|Points|28.5|1.78|2.00
+NYK@PHO|Devin Booker|Rebounds|3.5|2.25|1.58
+NYK@PHO|Devin Booker|Assists|4.5|1.64|2.15
+NYK@PHO|Devin Booker|Threes|2.5|1.96|1.80
+NYK@PHO|Devin Booker|PRA|37.5|1.86|1.90
+NYK@PHO|Karl-Anthony Towns|Points|19.5|1.78|2.00
+NYK@PHO|Karl-Anthony Towns|Rebounds|13.5|2.02|1.76
+NYK@PHO|Karl-Anthony Towns|Assists|3.5|1.92|1.84
+NYK@PHO|Karl-Anthony Towns|Threes|1.5|2.02|1.76
+NYK@PHO|Karl-Anthony Towns|PRA|37.5|1.96|1.80
+NYK@PHO|Miles Bridges|Points|16.5|1.80|1.96
+NYK@PHO|Miles Bridges|Rebounds|6.5|2.05|1.74
+NYK@PHO|Miles Bridges|Assists|2.5|1.90|1.86
+NYK@PHO|Miles Bridges|Threes|1.5|1.68|2.10
+NYK@PHO|Miles Bridges|PRA|26.5|1.96|1.80
+NYK@PHO|Mikal Bridges|Points|14.5|1.80|1.96
+NYK@PHO|Mikal Bridges|Rebounds|3.5|1.85|1.91
+NYK@PHO|Mikal Bridges|Assists|3.5|2.10|1.68
+NYK@PHO|Mikal Bridges|Threes|2.5|2.25|1.58
+NYK@PHO|Mikal Bridges|PRA|22.5|1.96|1.80
+NYK@PHO|Josh Hart|Points|9.5|1.83|1.93
+NYK@PHO|Josh Hart|Rebounds|7.5|2.08|1.72
+NYK@PHO|Josh Hart|Assists|5.5|2.15|1.64
+NYK@PHO|Josh Hart|Threes|1.5|1.96|1.80
+NYK@PHO|Josh Hart|PRA|22.5|1.89|1.86
+NYK@PHO|Khaman Maluach|Points|7.5|1.96|1.80
+NYK@PHO|Khaman Maluach|Rebounds|6.5|1.72|2.08
+NYK@PHO|Ryan Dunn|Points|5.5|1.92|1.84
+NYK@PHO|Ryan Dunn|Rebounds|4.5|1.74|2.05
+NYK@PHO|Collin Gillespie|Points|12.5|1.90|1.86
+NYK@PHO|Collin Gillespie|Rebounds|3.5|2.08|1.72
+NYK@PHO|Collin Gillespie|Assists|4.5|1.92|1.83
+NYK@PHO|Collin Gillespie|Threes|2.5|1.90|1.86
+NYK@PHO|Collin Gillespie|PRA|20.5|1.85|1.91
+NYK@PHO|Collin Gillespie|Steals|1.5|2.45|1.50
+NYK@PHO|Josh Hart|Steals|1.5|2.45|1.50
+NYK@PHO|Oso Ighodaro|Rebounds|3.5|1.64|2.15
+NYK@PHO|Luke Kennard|Points|6.5|2.00|1.78
+NYK@PHO|Luke Kennard|Threes|1.5|2.15|1.64
+###ALT
+game|player|stat|rungs
+LAL@NOP|Luka Doncic|Points|27.5=1.08 28.5=1.12 29.5=1.17 30.5=1.23 31.5=1.3 32.5=1.39 33.5=1.5 34.5=1.62 35.5=1.77 36.5=1.95 37.5=2.17 38.5=2.4 39.5=2.75 40.5=3.1 41.5=3.5 42.5=4 43.5=4.7 44.5=5.25 45.5=6 46.5=7.25
+LAL@NOP|Austin Reaves|Points|21.5=1.06 22.5=1.11 23.5=1.17 24.5=1.24 25.5=1.33 26.5=1.46 27.5=1.6 28.5=1.77 29.5=1.97 30.5=2.25 31.5=2.55 32.5=3 33.5=3.45 34.5=4
+LAL@NOP|Quentin Grimes|Points|5.5=1.06 6.5=1.13 7.5=1.22 8.5=1.35 9.5=1.52 10.5=1.75 11.5=2.05 12.5=2.45 13.5=3 14.5=3.7 15.5=4.4 16.5=5.25 17.5=6.5
+LAL@NOP|Jake Laravia|Points|11.5=1.2 12.5=1.33
+LAL@NOP|Matisse Thybulle|Points|0.5=1.16 1.5=1.19 2.5=1.38 3.5=1.9 4.5=2.14 5.5=2.8 6.5=3.9 7.5=4.7 8.5=6.5
+LAL@NOP|Ziaire Williams|Points|1.5=1.18 2.5=1.46 3.5=1.73 4.5=2.1 5.5=2.65 6.5=3.3 7.5=4.4 8.5=5.5 9.5=7.25
+LAL@NOP|Jalen Green|Points|19.5=1.1 20.5=1.17 21.5=1.24 22.5=1.33 23.5=1.46 24.5=1.6 25.5=1.77 26.5=1.96 27.5=2.17 28.5=2.4
+LAL@NOP|Jeremiah Fears|Points|16.5=1.1 17.5=1.16 18.5=1.23 19.5=1.33 20.5=1.46 21.5=1.61 22.5=1.78 23.5=2 24.5=2.2 25.5=2.45 26.5=2.75 27.5=3.05 28.5=3.35
+LAL@NOP|Saddiq Bey|Points|7.5=1.43 8.5=1.58 9.5=1.8 10.5=2.03 11.5=2.35 12.5=2.75 13.5=3.15 14.5=3.7 15.5=4.4 16.5=5.25 17.5=6 18.5=7.25
+LAL@NOP|Bryce McGowens|Points|4.5=1.38 5.5=1.58 6.5=1.83 7.5=2.18 8.5=2.62 9.5=3.25 10.5=4 11.5=4.9 12.5=6
+LAL@NOP|Trendon Watford|Points|2.5=1.18 3.5=1.28 4.5=1.48 5.5=1.75 6.5=2.07 7.5=2.53 8.5=3.05 9.5=3.7 10.5=4.5 11.5=5.25 12.5=6 13.5=7.25
+LAL@NOP|Derik Queen|Points|8.5=1.11 9.5=1.18 10.5=1.28 11.5=1.4 12.5=1.55 13.5=1.77 14.5=2.01 15.5=2.3 16.5=2.75 17.5=3.15 18.5=3.8 19.5=4.5 20.5=5.25 21.5=6 22.5=7.25
+LAL@NOP|Luka Doncic|Rebounds|6.5=1.16 7.5=1.45 8.5=1.8 9.5=2.14 10.5=3.35 11.5=5.75
+LAL@NOP|Austin Reaves|Rebounds|1.5=1.12 2.5=1.48 3.5=2.25 4.5=3.8 5.5=6.5
+LAL@NOP|Quentin Grimes|Rebounds|1.5=1.49 2.5=2.44 3.5=4.5
+LAL@NOP|Jake Laravia|Rebounds|2.5=1.19 3.5=1.61 4.5=2.37 5.5=3.8 6.5=6
+LAL@NOP|Matisse Thybulle|Rebounds|1.5=1.1 2.5=1.58 3.5=2.65 4.5=5
+LAL@NOP|Jalen Green|Rebounds|2.5=1.26 3.5=1.82 4.5=2.95 5.5=5.25
+LAL@NOP|Jeremiah Fears|Rebounds|2.5=1.2 3.5=1.58 4.5=2.3 5.5=3.6 6.5=5.75
+LAL@NOP|Saddiq Bey|Rebounds|3.5=1.23 4.5=1.65 5.5=2.44 6.5=3.9 7.5=6.5
+LAL@NOP|Luka Doncic|Assists|8.5=1.15 9.5=1.29 10.5=1.66 11.5=2.35 12.5=3.45 13.5=5.25
+LAL@NOP|Austin Reaves|Assists|5.5=1.21 6.5=1.57 7.5=2.3 8.5=3.8 9.5=5.5
+LAL@NOP|Quentin Grimes|Assists|1.5=1.18 2.5=1.83 3.5=3.35 4.5=6.5
+LAL@NOP|Jalen Green|Assists|1.5=1.27 2.5=1.83 3.5=3.1 4.5=5.5
+LAL@NOP|Jeremiah Fears|Assists|1.5=1.08 2.5=1.33 3.5=1.83 4.5=2.7 5.5=4.25 6.5=7
+LAL@NOP|Luka Doncic|Threes|3.5=1.16 4.5=1.56 5.5=2.45 6.5=4.4
+LAL@NOP|Austin Reaves|Threes|2.5=1.16 3.5=1.87 4.5=3.8
+LAL@NOP|Quentin Grimes|Threes|0.5=1.36 1.5=2.7
+LAL@NOP|Jake Laravia|Threes|1.5=1.95 2.5=5.6
+LAL@NOP|Jalen Green|Threes|1.5=1.33 2.5=2.55 3.5=5.5
+LAL@NOP|Jeremiah Fears|Threes|0.5=1.63 1.5=4
+LAL@NOP|Saddiq Bey|Threes|0.5=1.29 1.5=2.3 2.5=4.9
+LAL@NOP|Matisse Thybulle|Threes|0.5=1.59 1.5=3.9
+LAL@NOP|Quentin Grimes|Threes|0.5=1.34 1.5=2.65 2.5=5.9 3.5=14
+LAL@NOP|Sandro Mamukelashvili|Threes|0.5=1.68 1.5=4.1
+LAL@NOP|Jeremiah Fears|Threes|0.5=1.62 1.5=4 3.5=19
+LAL@NOP|Saddiq Bey|Threes|0.5=1.28 1.5=2.25 2.5=4.8 3.5=9.25 4.5=18
+LAL@NOP|Jake Laravia|Threes|1.5=1.93 2.5=5.6 3.5=15
+LAL@NOP|Jalen Green|Threes|1.5=1.32 2.5=2.55 3.5=5.3 4.5=10.5 5.5=23
+LAL@NOP|Austin Reaves|Threes|2.5=1.15 3.5=1.82 4.5=3.6 5.5=7.5
+LAL@NOP|Luka Doncic|Threes|3.5=1.15 4.5=1.57 5.5=2.4
+MIA@OKC|Shai Gilgeous-Alexander|Points|21.5=1.08 22.5=1.12 23.5=1.17 24.5=1.22 25.5=1.29 26.5=1.38 27.5=1.48 28.5=1.6 29.5=1.75 30.5=1.91 31.5=2.12 32.5=2.38 33.5=2.65 34.5=3.05 35.5=3.45 36.5=3.9 37.5=4.4 38.5=5 39.5=5.75 40.5=7
+MIA@OKC|Giannis Antetokounmpo|Points|13.5=1.08 14.5=1.12 15.5=1.17 16.5=1.24 17.5=1.32 18.5=1.42 19.5=1.54 20.5=1.69 21.5=1.87 22.5=2.1 23.5=2.35 24.5=2.62 25.5=3 26.5=3.35 27.5=3.9 28.5=4.5 29.5=5.25 30.5=6 31.5=7
+MIA@OKC|Bam Adebayo|Points|13.5=1.07 14.5=1.12 15.5=1.19 16.5=1.28 17.5=1.39 18.5=1.53 19.5=1.72 20.5=1.93 21.5=2.18 22.5=2.53 23.5=2.95 24.5=3.45 25.5=4 26.5=4.7 27.5=5.5 28.5=6.5
+MIA@OKC|Jared McCain|Points|13.5=1.1 14.5=1.17 15.5=1.25 16.5=1.35 17.5=1.47 18.5=1.62 19.5=1.82 20.5=2.05 21.5=2.35 22.5=2.75 23.5=3.15 24.5=3.7 25.5=4.25 26.5=5 27.5=5.75 28.5=7
+MIA@OKC|Klay Thompson|Points|9.5=1.14 10.5=1.17 11.5=1.27 12.5=1.46 13.5=1.57 14.5=1.78 15.5=2.15 16.5=2.38 17.5=2.85 18.5=3.45 19.5=4 20.5=4.9 21.5=5.75 22.5=6.5
+MIA@OKC|Davion Mitchell|Points|5.5=1.07 6.5=1.14 7.5=1.22 8.5=1.35 9.5=1.5 10.5=1.72 11.5=1.97 12.5=2.3 13.5=2.75 14.5=3.25 15.5=4 16.5=4.9 17.5=5.75 18.5=7
+MIA@OKC|Pelle Larsson|Points|7.5=1.18 8.5=1.28 9.5=1.46 10.5=1.7 11.5=2.01 12.5=2.44 13.5=2.95 14.5=3.6 15.5=4.5 16.5=5.5 17.5=7
+MIA@OKC|Isaiah Hartenstein|Points|3.5=1.17 4.5=1.36 5.5=1.54 6.5=1.9 7.5=2.27 8.5=2.9 9.5=3.6 10.5=4.5 11.5=5.75 12.5=7.5
+MIA@OKC|Alex Caruso|Points|4.5=1.37 5.5=1.6 6.5=1.84 7.5=2.2 8.5=2.75 9.5=3.35 10.5=4.25 11.5=5.25 12.5=6.5
+MIA@OKC|Kenrich Williams|Points|8.5=1.17 9.5=1.33 10.5=1.48 11.5=1.8 12.5=2.15 13.5=2.65 14.5=3.35 15.5=4.25 16.5=5.25 17.5=6.5
+MIA@OKC|Aday Mara|Points|6.5=1.11 7.5=1.18 8.5=1.31 9.5=1.45 10.5=1.68 11.5=1.91 12.5=2.27 13.5=2.75 14.5=3.3 15.5=4.1 16.5=5 17.5=6
+MIA@OKC|Bennett Stirtz|Points|9.5=1.07 10.5=1.08 11.5=1.19 12.5=1.39 13.5=1.5 14.5=1.8 15.5=2.18 16.5=2.55
+MIA@OKC|Ryan Conwell|Points|3.5=1.1 4.5=1.11 5.5=1.24 6.5=1.54 7.5=1.66 8.5=2.01 9.5=2.55 10.5=2.95 11.5=3.7 12.5=4.7
+MIA@OKC|S Gilgeous-Alexander|Rebounds|1.5=1.24 2.5=1.78 3.5=3 4.5=5.5
+MIA@OKC|Giannis Antetokounmpo|Rebounds|10.5=1.15 11.5=1.31 12.5=1.59 13.5=1.97 14.5=2.62 15.5=3.6 16.5=4.9 17.5=7
+MIA@OKC|Bam Adebayo|Rebounds|4.5=1.12 5.5=1.3 6.5=1.62 7.5=2.17 8.5=3.1 9.5=4.1 10.5=6
+MIA@OKC|Jared McCain|Rebounds|2.5=1.32 3.5=2.02 4.5=3.5 5.5=6.5
+MIA@OKC|Davion Mitchell|Rebounds|0.5=1.07 1.5=1.49 2.5=2.55 3.5=4.9
+MIA@OKC|Isaiah Hartenstein|Rebounds|5.5=1.27 6.5=1.5 7.5=1.87 8.5=2.45 9.5=3 10.5=4.1 11.5=5.75
+MIA@OKC|Alex Caruso|Rebounds|2.5=1.27 3.5=1.83 4.5=2.95 5.5=5
+MIA@OKC|Kenrich Williams|Rebounds|4.5=1.15 5.5=1.47 6.5=2.1 7.5=3.35 8.5=5.5
+MIA@OKC|Aday Mara|Rebounds|6.5=1.09 7.5=1.25 8.5=1.48 9.5=1.7 10.5=2.2 11.5=3 12.5=4.25 13.5=5.75
+MIA@OKC|Klay Thompson|Rebounds|1.5=1.24 2.5=2.1 3.5=4.25
+MIA@OKC|Bennett Stirtz|Rebounds|1.5=1.18 2.5=1.84 3.5=3.35 4.5=6.5
+MIA@OKC|S Gilgeous-Alexander|Assists|5.5=1.23 6.5=1.61 7.5=2.35 8.5=3.8 9.5=5.25
+MIA@OKC|Giannis Antetokounmpo|Assists|4.5=1.12 5.5=1.42 6.5=2.07 7.5=3.35 8.5=5.25
+MIA@OKC|Bam Adebayo|Assists|2.5=1.28 3.5=1.93 4.5=3.35 5.5=6.5
+MIA@OKC|Jared McCain|Assists|1.5=1.23 2.5=2.17 3.5=4.5
+MIA@OKC|Davion Mitchell|Assists|4.5=1.14 5.5=1.37 6.5=1.8 7.5=2.53 8.5=3.8 9.5=5.25
+MIA@OKC|Isaiah Hartenstein|Assists|2.5=1.3 3.5=1.97 4.5=3.35 5.5=6.5
+MIA@OKC|Alex Caruso|Assists|1.5=1.08 2.5=1.48 3.5=2.4 4.5=4.4
+MIA@OKC|Shai Gilgeous-Alexander|Threes|1.5=1.31 2.5=2.45 3.5=5.8
+MIA@OKC|Giannis Antetokounmpo|Threes|0.5=2.45
+MIA@OKC|Bam Adebayo|Threes|1.5=1.54 2.5=3.5
+MIA@OKC|Jared McCain|Threes|3.5=1.49 4.5=2.45 5.5=4.6
+MIA@OKC|Klay Thompson|Threes|3.5=1.43 4.5=2.25 5.5=3.9
+MIA@OKC|Davion Mitchell|Threes|0.5=1.23 1.5=2.12 2.5=4.5
+MIA@OKC|Alex Caruso|Threes|0.5=1.52 1.5=3.4
+MIA@OKC|Kenrich Williams|Threes|2.5=1.49 3.5=3.35
+MIA@OKC|Bennett Stirtz|Threes|1.5=1.35 2.5=2.55 3.5=5.5
+MIA@OKC|Myron Gardner|Points|0.5=1.25 1.5=1.27 2.5=1.37 3.5=2.07 4.5=2.2 5.5=2.62 6.5=4.1 7.5=4.5 8.5=5.5
+MIA@OKC|Davion Mitchell|Threes|0.5=1.22 1.5=2.12 2.5=4.5 3.5=9.25 4.5=19
+MIA@OKC|Myron Gardner|Threes|0.5=1.44 1.5=2.95 2.5=6.25 3.5=12.5 4.5=26
+MIA@OKC|Ryan Conwell|Threes|0.5=1.4 1.5=2.7 2.5=5.9 3.5=12
+MIA@OKC|Giannis Antetokounmpo|Threes|0.5=2.45 1.5=8.25
+MIA@OKC|Alex Caruso|Threes|0.5=1.51 1.5=3.35 3.5=19
+MIA@OKC|Bam Adebayo|Threes|1.5=1.53 2.5=3.45 3.5=8.25 4.5=18
+MIA@OKC|Pelle Larsson|Threes|1.5=1.86 2.5=4.9 3.5=12
+MIA@OKC|Bennett Stirtz|Threes|1.5=1.34 2.5=2.5 3.5=5.4 4.5=11 5.5=23
+MIA@OKC|Shai Gilgeous-Alexander|Threes|1.5=1.3 2.5=2.45 3.5=5.7 4.5=12.5 5.5=31
+MIA@OKC|Klay Thompson|Threes|2.5=1.07 3.5=1.42 4.5=2.2 5.5=3.75
+MIA@OKC|Jared McCain|Threes|2.5=1.06 3.5=1.48 4.5=2.4 5.5=4.5
+MIA@OKC|Kenrich Williams|Threes|2.5=1.48 3.5=3.3 4.5=8 5.5=18
+NYK@PHO|Jalen Brunson|Points|16.5=1.07 17.5=1.1 18.5=1.13 19.5=1.18 20.5=1.25 21.5=1.32 22.5=1.4 23.5=1.52 24.5=1.68 25.5=1.8 26.5=2 27.5=2.15 28.5=2.45 29.5=2.75 30.5=3.2 31.5=3.6 32.5=4.1 33.5=4.6 34.5=5.4 35.5=5.8 36.5=7
+NYK@PHO|Devin Booker|Points|18.5=1.06 19.5=1.08 20.5=1.11 21.5=1.14 22.5=1.2 23.5=1.25 24.5=1.32 25.5=1.4 26.5=1.5 27.5=1.64 28.5=1.78 29.5=1.96 30.5=2.1 31.5=2.3 32.5=2.6 33.5=2.9 34.5=3.2 35.5=3.6 36.5=4.4 37.5=5 38.5=5.5 39.5=6.5 40.5=7
+NYK@PHO|Karl-Anthony Towns|Points|11.5=1.06 12.5=1.1 13.5=1.13 14.5=1.18 15.5=1.25 16.5=1.36 17.5=1.45 18.5=1.58 19.5=1.78 20.5=1.96 21.5=2.15 22.5=2.5 23.5=2.9 24.5=3.2 25.5=3.8 26.5=4.6 27.5=5.4 28.5=5.8 29.5=7
+NYK@PHO|Miles Bridges|Points|9.5=1.08 10.5=1.11 11.5=1.16 12.5=1.25 13.5=1.36 14.5=1.45 15.5=1.6 16.5=1.8 17.5=2.02 18.5=2.25 19.5=2.6 20.5=3.1 21.5=3.6 22.5=4.1 23.5=5.2 24.5=5.8 25.5=6.5
+NYK@PHO|Mikal Bridges|Points|7.5=1.06 8.5=1.1 9.5=1.16 10.5=1.22 11.5=1.32 12.5=1.44 13.5=1.6 14.5=1.8 15.5=2.08 16.5=2.3 17.5=2.75 18.5=3.2 19.5=3.8 20.5=4.6 21.5=5.4 22.5=6.5 23.5=7.5
+NYK@PHO|Josh Hart|Points|4.5=1.08 5.5=1.16 6.5=1.25 7.5=1.4 8.5=1.58 9.5=1.83 10.5=2.1 11.5=2.5 12.5=3.1 13.5=3.6 14.5=4.6 15.5=5.8 16.5=7
+NYK@PHO|Khaman Maluach|Points|2.5=1.08 3.5=1.12 4.5=1.27 5.5=1.4 6.5=1.68 7.5=1.96 8.5=2.4 9.5=2.9 10.5=3.6 11.5=4.6 12.5=5.8 13.5=7.5
+NYK@PHO|Ryan Dunn|Points|2.5=1.2 3.5=1.3 4.5=1.6 5.5=1.92 6.5=2.4 7.5=3.1 8.5=3.8 9.5=5.2 10.5=6.5
+NYK@PHO|Collin Gillespie|Points|5.5=1.06 6.5=1.1 7.5=1.16 8.5=1.25 9.5=1.36 10.5=1.48 11.5=1.68 12.5=1.9 13.5=2.1 14.5=2.45 15.5=2.9 16.5=3.2 17.5=4.1 18.5=5 19.5=5.5 20.5=6.5
+NYK@PHO|Jalen Brunson|Rebounds|1.5=1.22 2.5=1.76 3.5=2.9 4.5=5.4
+NYK@PHO|Devin Booker|Rebounds|1.5=1.13 2.5=1.5 3.5=2.25 4.5=3.8 5.5=6.5
+NYK@PHO|Karl-Anthony Towns|Rebounds|8.5=1.08 9.5=1.13 10.5=1.25 11.5=1.4 12.5=1.68 13.5=2.02 14.5=2.5 15.5=3.2 16.5=4.1 17.5=5.5 18.5=7.5
+NYK@PHO|Miles Bridges|Rebounds|3.5=1.1 4.5=1.25 5.5=1.52 6.5=2.05 7.5=2.9 8.5=4.4 9.5=5.5
+NYK@PHO|Mikal Bridges|Rebounds|1.5=1.08 2.5=1.32 3.5=1.85 4.5=2.9 5.5=5.2
+NYK@PHO|Josh Hart|Rebounds|4.5=1.13 5.5=1.3 6.5=1.6 7.5=2.08 8.5=2.75 9.5=3.6 10.5=5.2 11.5=7.5
+NYK@PHO|Khaman Maluach|Rebounds|3.5=1.07 4.5=1.18 5.5=1.38 6.5=1.72 7.5=2.15 8.5=2.9 9.5=3.6 10.5=5.4 11.5=7.5
+NYK@PHO|Ryan Dunn|Rebounds|2.5=1.12 3.5=1.32 4.5=1.74 5.5=2.45 6.5=3.6 7.5=5.5
+NYK@PHO|Collin Gillespie|Rebounds|1.5=1.11 2.5=1.4 3.5=2.08 4.5=3.2 5.5=5.8
+NYK@PHO|Jalen Brunson|Assists|3.5=1.11 4.5=1.3 5.5=1.64 6.5=2.2 7.5=3.2 8.5=5.2 9.5=7
+NYK@PHO|Devin Booker|Assists|2.5=1.08 3.5=1.27 4.5=1.64 5.5=2.3 6.5=3.6 7.5=5.5
+NYK@PHO|Karl-Anthony Towns|Assists|1.5=1.1 2.5=1.36 3.5=1.92 4.5=3.1 5.5=5.2
+NYK@PHO|Miles Bridges|Assists|1.5=1.3 2.5=1.9 3.5=3.2 4.5=5.8
+NYK@PHO|Mikal Bridges|Assists|1.5=1.12 2.5=1.45 3.5=2.1 4.5=3.6 5.5=5.8
+NYK@PHO|Josh Hart|Assists|2.5=1.08 3.5=1.25 4.5=1.58 5.5=2.15 6.5=3.2 7.5=5.2 8.5=7.5
+NYK@PHO|Collin Gillespie|Assists|2.5=1.13 3.5=1.4 4.5=1.92 5.5=2.75 6.5=4.4 7.5=6.5
+NYK@PHO|Jalen Brunson|Threes|1.5=1.45 2.5=2.4 3.5=4.6
+NYK@PHO|Devin Booker|Threes|1.5=1.27 2.5=1.96 3.5=3.4
+NYK@PHO|Karl-Anthony Towns|Threes|0.5=1.18 1.5=2.02 2.5=4.1
+NYK@PHO|Miles Bridges|Threes|0.5=1.11 1.5=1.68 2.5=3.1
+NYK@PHO|Mikal Bridges|Threes|1.5=1.4 2.5=2.25 3.5=4.6
+NYK@PHO|Josh Hart|Threes|0.5=1.18 1.5=1.96 2.5=4.1
+NYK@PHO|Collin Gillespie|Threes|1.5=1.27 2.5=1.9 3.5=3.2 4.5=5.8
+NYK@PHO|Jalen Brunson|PRA|24.5=1.08 25.5=1.1 26.5=1.13 27.5=1.16 28.5=1.22 29.5=1.27 30.5=1.36 31.5=1.44 32.5=1.52 33.5=1.64 34.5=1.8 35.5=1.96 36.5=2.15 37.5=2.4 38.5=2.6 39.5=2.9 40.5=3.2 41.5=3.8 42.5=4.4 43.5=5.2 44.5=5.5
+NYK@PHO|Devin Booker|PRA|26.5=1.08 27.5=1.1 28.5=1.13 29.5=1.16 30.5=1.2 31.5=1.25 32.5=1.32 33.5=1.4 34.5=1.48 35.5=1.58 36.5=1.72 37.5=1.86 38.5=2.02 39.5=2.15 40.5=2.4 41.5=2.6 42.5=2.9 43.5=3.2 44.5=3.6 45.5=4.4 46.5=5 47.5=5.4 48.5=5.8
+NYK@PHO|K Towns|PRA|25.5=1.07 26.5=1.08 27.5=1.12 28.5=1.14 29.5=1.18 30.5=1.25 31.5=1.3 32.5=1.36 33.5=1.45 34.5=1.52 35.5=1.68 36.5=1.8 37.5=1.96 38.5=2.1 39.5=2.25 40.5=2.5 41.5=2.75 42.5=3.1 43.5=3.4 44.5=3.8 45.5=4.6 46.5=5.2 47.5=5.5
+NYK@PHO|Miles Bridges|PRA|17.5=1.1 18.5=1.13 19.5=1.16 20.5=1.24 21.5=1.3 22.5=1.38 23.5=1.48 24.5=1.64 25.5=1.78 26.5=1.96 27.5=2.15 28.5=2.4 29.5=2.75 30.5=3.1 31.5=3.6 32.5=4.1 33.5=4.6 34.5=5.4 35.5=5.8
+NYK@PHO|Mikal Bridges|PRA|14.5=1.08 15.5=1.13 16.5=1.2 17.5=1.25 18.5=1.36 19.5=1.45 20.5=1.6 21.5=1.78 22.5=1.96 23.5=2.2 24.5=2.5 25.5=2.9 26.5=3.2 27.5=3.8 28.5=4.6 29.5=5.4
+NYK@PHO|Josh Hart|PRA|14.5=1.07 15.5=1.1 16.5=1.16 17.5=1.22 18.5=1.3 19.5=1.4 20.5=1.52 21.5=1.68 22.5=1.89 23.5=2.1 24.5=2.4 25.5=2.75 26.5=3.2 27.5=3.6 28.5=4.4 29.5=5.2 30.5=5.8
+NYK@PHO|Collin Gillespie|PRA|12.5=1.08 13.5=1.11 14.5=1.16 15.5=1.22 16.5=1.3 17.5=1.4 18.5=1.52 19.5=1.68 20.5=1.85 21.5=2.08 22.5=2.25 23.5=2.6 24.5=2.9 25.5=3.2 26.5=3.8
+NYK@PHO|Luke Kennard|Points|1.5=1.06 2.5=1.13 3.5=1.3 4.5=1.4 5.5=1.64 6.5=2 7.5=2.2 8.5=2.75 9.5=3.4 10.5=4.1
+NYK@PHO|Jalen Brunson|Threes|0.5=1.07 1.5=1.46 2.5=2.4 3.5=4.8 4.5=10.5 5.5=23
+NYK@PHO|Josh Hart|Threes|0.5=1.19 1.5=1.99 2.5=4.3 3.5=10.5 4.5=26
+NYK@PHO|Karl-Anthony Towns|Threes|0.5=1.19 1.5=2 2.5=4.2 3.5=10 4.5=23
+NYK@PHO|Mikal Bridges|Threes|0.5=1.07 1.5=1.42 2.5=2.3 3.5=4.5 4.5=10 5.5=21
+NYK@PHO|Collin Gillespie|Threes|0.5=1.04 1.5=1.28 2.5=1.9 3.5=3.2 4.5=6 5.5=13 6.5=26
+NYK@PHO|Devin Booker|Threes|0.5=1.04 1.5=1.29 2.5=1.95 3.5=3.45 4.5=6.75 5.5=14 6.5=34
+NYK@PHO|Luke Kennard|Threes|0.5=1.29 1.5=2.2 2.5=4.6 3.5=10.5 4.5=23
+NYK@PHO|Miles Bridges|Threes|0.5=1.12 1.5=1.68 2.5=3.1 3.5=6.75 4.5=15
+NYK@PHO|Jalen Brunson|Steals|0.5=1.52 1.5=3.5
+NYK@PHO|Josh Hart|Steals|0.5=1.33 1.5=2.4 2.5=5.8
+NYK@PHO|Karl-Anthony Towns|Steals|0.5=1.54 1.5=3.6
+NYK@PHO|Mikal Bridges|Steals|0.5=1.49 1.5=3.4
+NYK@PHO|Collin Gillespie|Steals|0.5=1.3 1.5=2.4 2.5=5.6
+NYK@PHO|Devin Booker|Steals|0.5=1.64 1.5=4.1
+NYK@PHO|Khaman Maluach|Blocks|0.5=1.5 1.5=3.35
+###GALT
+game|kind|side|rungs
+LAL@NOP|sp|away|+6.5=1.02 +5.5=1.03 +4.5=1.05 +3.5=1.06 +2.5=1.08 +1.5=1.09 -1.5=1.13 -2.5=1.16 -3.5=1.19 -4.5=1.24 -5.5=1.29 -6.5=1.36 -7.5=1.45 -8.5=1.56 -9.5=1.66 -10.5=1.78 -11.5=1.94 -12.5=2.1 -13.5=2.25 -14.5=2.45 -15.5=2.65 -16.5=2.9 -17.5=3.2 -18.5=3.5 -19.5=3.8 -20.5=4.3 -21.5=4.7 -22.5=5.25 -23.5=5.7 -24.5=6.25 -25.5=7.25 -26.5=7.75 -27.5=8.75 -28.5=9.5
+LAL@NOP|sp|home|-5.5=9 -4.5=8 -3.5=7.25 -2.5=6.5 -1.5=5.9 +1.5=5.1 +2.5=4.5 +3.5=4.1 +4.5=3.7 +5.5=3.25 +6.5=2.9 +7.5=2.55 +8.5=2.3 +9.5=2.1 +10.5=1.94 +11.5=1.78 +12.5=1.65 +13.5=1.56 +14.5=1.48 +15.5=1.42 +16.5=1.35 +17.5=1.3 +18.5=1.26 +19.5=1.22 +20.5=1.18 +21.5=1.15 +22.5=1.12 +23.5=1.1 +24.5=1.08 +25.5=1.06 +26.5=1.05 +27.5=1.04 +28.5=1.03 +29.5=1.02
+LAL@NOP|tot|Over|212.5=1.02 213.5=1.03 214.5=1.04 215.5=1.05 216.5=1.06 217.5=1.07 218.5=1.1 219.5=1.12 220.5=1.14 221.5=1.16 222.5=1.19 223.5=1.22 224.5=1.25 225.5=1.29 226.5=1.33 227.5=1.38 228.5=1.43 229.5=1.49 230.5=1.56 231.5=1.64 232.5=1.72 233.5=1.81 234.5=1.9 235.5=2.02 236.5=2.15 237.5=2.3 238.5=2.47 239.5=2.65 240.5=2.8 241.5=3 242.5=3.25 243.5=3.5 244.5=3.75 245.5=4.1 246.5=4.5 247.5=5 248.5=5.4
+LAL@NOP|tot|Under|219.5=5.6 220.5=5.2 221.5=4.75 222.5=4.35 223.5=4 224.5=3.7 225.5=3.4 226.5=3.15 227.5=2.9 228.5=2.68 229.5=2.5 230.5=2.33 231.5=2.17 232.5=2.05 233.5=1.93 234.5=1.84 235.5=1.74 236.5=1.65 237.5=1.57 238.5=1.5 239.5=1.44 240.5=1.4 241.5=1.35 242.5=1.31 243.5=1.27 244.5=1.24 245.5=1.21 246.5=1.18 247.5=1.15 248.5=1.13 249.5=1.12 250.5=1.1 251.5=1.08 252.5=1.07 253.5=1.06 254.5=1.05 255.5=1.04 256.5=1.03 257.5=1.02
+MIA@OKC|sp|away|+18.5=1.02 +17.5=1.04 +16.5=1.05 +15.5=1.07 +14.5=1.08 +13.5=1.1 +12.5=1.12 +11.5=1.15 +10.5=1.19 +9.5=1.24 +8.5=1.28 +7.5=1.35 +6.5=1.43 +5.5=1.52 +4.5=1.62 +3.5=1.72 +2.5=1.83 +1.5=1.94 -1.5=2.12 -2.5=2.25 -3.5=2.4 -4.5=2.6 -5.5=2.9 -6.5=3.2 -7.5=3.7 -8.5=4.2 -9.5=4.6 -10.5=5.2 -11.5=5.8 -12.5=6.5 -13.5=7.25 -14.5=8.25 -15.5=9
+MIA@OKC|sp|home|-18.5=9.75 -17.5=8.75 -16.5=7.75 -15.5=7 -14.5=6.25 -13.5=5.7 -12.5=5.25 -11.5=4.7 -10.5=4.1 -9.5=3.7 -8.5=3.35 -7.5=2.95 -6.5=2.6 -5.5=2.35 -4.5=2.15 -3.5=2.02 -2.5=1.89 -1.5=1.78 +1.5=1.65 +2.5=1.57 +3.5=1.5 +4.5=1.44 +5.5=1.36 +6.5=1.3 +7.5=1.24 +8.5=1.19 +9.5=1.16 +10.5=1.13 +11.5=1.1 +12.5=1.08 +13.5=1.06 +14.5=1.04 +15.5=1.03 +16.5=1.02
+MIA@OKC|tot|Over|196.5=1.02 197.5=1.03 198.5=1.04 199.5=1.05 200.5=1.06 201.5=1.07 202.5=1.1 203.5=1.12 204.5=1.14 205.5=1.17 206.5=1.2 207.5=1.23 208.5=1.27 209.5=1.31 210.5=1.35 211.5=1.4 212.5=1.45 213.5=1.51 214.5=1.58 215.5=1.65 216.5=1.74 217.5=1.84 218.5=1.94 219.5=2.07 220.5=2.17 221.5=2.3 222.5=2.47 223.5=2.65 224.5=2.8 225.5=3 226.5=3.25 227.5=3.5 228.5=3.75 229.5=4.1 230.5=4.5 231.5=4.75 232.5=5.2 233.5=5.6
+MIA@OKC|tot|Under|203.5=5.6 204.5=5.2 205.5=4.6 206.5=4.2 207.5=3.9 208.5=3.5 209.5=3.25 210.5=3 211.5=2.8 212.5=2.62 213.5=2.45 214.5=2.28 215.5=2.15 216.5=2.02 217.5=1.9 218.5=1.8 219.5=1.7 220.5=1.64 221.5=1.57 222.5=1.5 223.5=1.44 224.5=1.4 225.5=1.35 226.5=1.31 227.5=1.27 228.5=1.24 229.5=1.21 230.5=1.18 231.5=1.16 232.5=1.14 233.5=1.12 234.5=1.1 235.5=1.09 236.5=1.07 237.5=1.06 238.5=1.05 239.5=1.04 240.5=1.03 241.5=1.02 242.5=1.02
+NYK@PHO|sp|away|+24.5=1.02 +23.5=1.02 +22.5=1.02 +21.5=1.03 +20.5=1.04 +19.5=1.04 +18.5=1.05 +17.5=1.06 +16.5=1.07 +15.5=1.09 +14.5=1.11 +13.5=1.13 +12.5=1.14 +11.5=1.17 +10.5=1.2 +9.5=1.22 +8.5=1.25 +7.5=1.31 +6.5=1.37 +5.5=1.44 +4.5=1.51 +3.5=1.58 +2.5=1.65 +1.5=1.72 -1.5=1.83 -2.5=1.93 -3.5=2.05 -4.5=2.2 -5.5=2.39 -6.5=2.61 -7.5=2.92 -8.5=3.28 -9.5=3.45 -10.5=4 -11.5=4.5 -12.5=4.65 -13.5=5.2 -14.5=5.5 -15.5=6 -16.5=6.5 -17.5=7.5 -18.5=8 -19.5=8.5 -20.5=9.5
+NYK@PHO|sp|home|-20.5=9.5 -19.5=9.5 -18.5=8.5 -17.5=7.75 -16.5=7 -15.5=6.5 -14.5=6 -13.5=5.5 -12.5=5.2 -11.5=4.65 -10.5=4.25 -9.5=4 -8.5=3.69 -7.5=3.27 -6.5=2.92 -5.5=2.67 -4.5=2.45 -3.5=2.29 -2.5=2.16 -1.5=2.04 +1.5=1.89 +2.5=1.81 +3.5=1.71 +4.5=1.62 +5.5=1.53 +6.5=1.45 +7.5=1.37 +8.5=1.31 +9.5=1.28 +10.5=1.22 +11.5=1.17 +12.5=1.17 +13.5=1.14 +14.5=1.13 +15.5=1.1 +16.5=1.08 +17.5=1.06 +18.5=1.06 +19.5=1.05 +20.5=1.04 +21.5=1.03 +22.5=1.03 +23.5=1.02 +24.5=1.02
+NYK@PHO|tot|Over|183.5=1.01 184.5=1.01 185.5=1.02 186.5=1.02 187.5=1.02 188.5=1.02 189.5=1.03 190.5=1.04 191.5=1.04 192.5=1.05 193.5=1.07 194.5=1.08 195.5=1.1 196.5=1.12 197.5=1.14 198.5=1.17 199.5=1.18 200.5=1.22 201.5=1.25 202.5=1.27 203.5=1.31 204.5=1.34 205.5=1.38 206.5=1.41 207.5=1.47 208.5=1.51 209.5=1.56 210.5=1.6 211.5=1.65 212.5=1.71 213.5=1.78 214.5=1.86 215.5=1.94 216.5=2.04 217.5=2.14 218.5=2.24 219.5=2.32 220.5=2.42 221.5=2.56 222.5=2.64 223.5=2.82 224.5=3 225.5=3.15 226.5=3.3 227.5=3.6 228.5=3.8 229.5=4 230.5=4.4 231.5=4.8 232.5=5.2 233.5=5.5
+NYK@PHO|tot|Under|197.5=5.5 198.5=4.9 199.5=4.7 200.5=4.2 201.5=3.85 202.5=3.65 203.5=3.35 204.5=3.2 205.5=3 206.5=2.86 207.5=2.68 208.5=2.56 209.5=2.44 210.5=2.34 211.5=2.24 212.5=2.14 213.5=2.04 214.5=1.94 215.5=1.86 216.5=1.78 217.5=1.71 218.5=1.65 219.5=1.61 220.5=1.56 221.5=1.51 222.5=1.48 223.5=1.42 224.5=1.38 225.5=1.34 226.5=1.32 227.5=1.28 228.5=1.26 229.5=1.23 230.5=1.2 231.5=1.17 232.5=1.15 233.5=1.14 234.5=1.12 235.5=1.1 236.5=1.08 237.5=1.07 238.5=1.06 239.5=1.05 240.5=1.04 241.5=1.04 242.5=1.03 243.5=1.03 244.5=1.02 245.5=1.02 246.5=1.02 247.5=1.02 248.5=1.01 249.5=1.01
+###FB
+game|player|odds
+NYK@PHO|Jalen Brunson|6.25
+NYK@PHO|Pacome Dadiet|10.50
+NYK@PHO|Karl-Anthony Towns|7.00
+NYK@PHO|Mikal Bridges|9.50
+NYK@PHO|Josh Hart|12.50
+NYK@PHO|Devin Booker|6.00
+NYK@PHO|Collin Gillespie|8.75
+NYK@PHO|Miles Bridges|8.50
+NYK@PHO|Khaman Maluach|11.50
+NYK@PHO|Ryan Dunn|11.50
+###TT
+book|game|team|line|over|under
+Sportsbet|LAL@NOP|LAL|121.5|1.67|2.12
+Sportsbet|LAL@NOP|NOP|111.5|1.87|1.85
+Sportsbet|MIA@OKC|MIA|109.5|2.03|1.73
+Sportsbet|MIA@OKC|OKC|110.5|1.97|1.77
+Sportsbet|NYK@PHO|NYK|108.5|1.96|1.84
+Sportsbet|NYK@PHO|PHO|107.5|1.92|1.88
+###PAIRS
+game|player|stat|line|over|under
+LAL@NOP|Luka Doncic|P+A|47.5|1.92|1.79
+LAL@NOP|Austin Reaves|P+A|35.5|1.74|2.00
+LAL@NOP|Quentin Grimes|P+A|13.5|1.85|1.85
+LAL@NOP|Jalen Green|P+A|28.5|1.79|1.92
+LAL@NOP|Jeremiah Fears|P+A|27.5|1.92|1.79
+LAL@NOP|Luka Doncic|P+R|44.5|1.79|1.92
+LAL@NOP|Austin Reaves|P+R|32.5|1.92|1.79
+LAL@NOP|Quentin Grimes|P+R|13.5|2.00|1.74
+LAL@NOP|Jake Laravia|P+R|18.5|1.85|1.85
+LAL@NOP|Matisse Thybulle|P+R|6.5|1.79|1.92
+LAL@NOP|Jalen Green|P+R|29.5|1.79|1.92
+LAL@NOP|Jeremiah Fears|P+R|27.5|1.92|1.79
+LAL@NOP|Luka Doncic|R+A|19.5|1.85|1.85
+LAL@NOP|Austin Reaves|R+A|10.5|2.00|1.74
+LAL@NOP|Quentin Grimes|R+A|5.5|1.74|2.00
+LAL@NOP|Jalen Green|R+A|6.5|2.05|1.69
+LAL@NOP|Jeremiah Fears|R+A|7.5|1.74|2.00
+LAL@NOP|Saddiq Bey|P+R|15.5|2.00|1.74
+LAL@NOP|Saddiq Bey|P+A|11.5|1.92|1.85
+LAL@NOP|Saddiq Bey|R+A|6.5|2.00|1.74
+LAL@NOP|Ziaire Williams|P+R|5.5|1.85|1.85
+LAL@NOP|Bryce McGowens|P+R|9.5|1.92|1.79
+LAL@NOP|Trendon Watford|P+A|7.5|1.79|1.92
+LAL@NOP|Trendon Watford|P+R|12.5|1.92|1.79
+LAL@NOP|Trendon Watford|R+A|7.5|1.69|2.05
+LAL@NOP|Derik Queen|P+A|17.5|1.85|1.85
+LAL@NOP|Derik Queen|P+R|23.5|1.85|1.85
+LAL@NOP|Derik Queen|R+A|12.5|1.79|1.92
+MIA@OKC|Shai Gilgeous-Alexander|P+A|37.5|1.85|1.85
+MIA@OKC|Shai Gilgeous-Alexander|P+R|33.5|2.00|1.74
+MIA@OKC|Shai Gilgeous-Alexander|R+A|9.5|1.79|1.92
+MIA@OKC|Giannis Antetokounmpo|P+A|28.5|2.00|1.74
+MIA@OKC|Giannis Antetokounmpo|P+R|34.5|1.79|1.92
+MIA@OKC|Giannis Antetokounmpo|R+A|19.5|1.79|1.92
+MIA@OKC|Bam Adebayo|P+A|24.5|2.00|1.74
+MIA@OKC|Bam Adebayo|P+R|27.5|1.85|1.85
+MIA@OKC|Bam Adebayo|R+A|10.5|1.85|1.85
+MIA@OKC|Jared McCain|P+R|23.5|1.92|1.79
+MIA@OKC|Jared McCain|P+A|22.5|1.92|1.79
+MIA@OKC|Jared McCain|R+A|5.5|1.74|2.00
+MIA@OKC|Davion Mitchell|P+A|18.5|2.00|1.74
+MIA@OKC|Davion Mitchell|P+R|13.5|1.92|1.79
+MIA@OKC|Davion Mitchell|R+A|8.5|1.79|1.92
+MIA@OKC|Isaiah Hartenstein|P+A|10.5|2.00|1.74
+MIA@OKC|Isaiah Hartenstein|P+R|14.5|1.92|1.79
+MIA@OKC|Isaiah Hartenstein|R+A|11.5|2.05|1.69
+MIA@OKC|Alex Caruso|P+A|9.5|1.79|1.92
+MIA@OKC|Alex Caruso|P+R|10.5|1.92|1.79
+MIA@OKC|Alex Caruso|R+A|6.5|1.79|1.92
+MIA@OKC|Kenrich Williams|P+A|12.5|1.69|2.05
+MIA@OKC|Kenrich Williams|P+R|17.5|1.69|2.05
+MIA@OKC|Kenrich Williams|R+A|7.5|1.85|1.85
+MIA@OKC|Aday Mara|P+A|13.5|1.92|1.79
+MIA@OKC|Aday Mara|P+R|21.5|1.92|1.79
+MIA@OKC|Aday Mara|R+A|11.5|1.85|1.85
+MIA@OKC|Bennett Stirtz|P+R|17.5|1.92|1.79
+MIA@OKC|Bennett Stirtz|P+A|15.5|1.79|1.92
+MIA@OKC|Bennett Stirtz|R+A|3.5|1.74|2.00
+MIA@OKC|Myron Gardner|P+R|8.5|1.85|1.85
+NYK@PHO|Jalen Brunson|P+A|32.5|1.96|1.80
+NYK@PHO|Jalen Brunson|P+R|28.5|1.84|1.92
+NYK@PHO|Jalen Brunson|R+A|8.5|1.76|2.02
+NYK@PHO|Devin Booker|P+A|34.5|1.90|1.86
+NYK@PHO|Devin Booker|P+R|32.5|1.89|1.87
+NYK@PHO|Devin Booker|R+A|8.5|2.08|1.72
+NYK@PHO|Karl-Anthony Towns|P+A|23.5|1.80|1.96
+NYK@PHO|Karl-Anthony Towns|P+R|33.5|1.90|1.86
+NYK@PHO|Karl-Anthony Towns|R+A|16.5|1.80|1.96
+NYK@PHO|Miles Bridges|P+A|19.5|1.85|1.91
+NYK@PHO|Miles Bridges|P+R|23.5|1.90|1.86
+NYK@PHO|Miles Bridges|R+A|8.5|1.72|2.08
+NYK@PHO|Mikal Bridges|P+A|18.5|1.93|1.83
+NYK@PHO|Mikal Bridges|P+R|18.5|1.86|1.90
+NYK@PHO|Mikal Bridges|R+A|6.5|1.68|2.10
+NYK@PHO|Josh Hart|P+A|15.5|2.02|1.76
+NYK@PHO|Josh Hart|P+R|17.5|1.96|1.80
+NYK@PHO|Josh Hart|R+A|12.5|1.91|1.85
+NYK@PHO|Khaman Maluach|P+R|14.5|1.90|1.86
+NYK@PHO|Ryan Dunn|P+R|10.5|1.93|1.83
+NYK@PHO|Collin Gillespie|P+A|17.5|1.96|1.80
+NYK@PHO|Collin Gillespie|P+R|15.5|1.80|1.96
+NYK@PHO|Collin Gillespie|R+A|7.5|1.72|2.08
+###PAIRNAMES
+To Record 5+ Reb + Ast
+To Record 10+ Reb + Ast
+To Record 15+ Reb + Ast
+To Record 20+ Reb + Ast
+To Record 25+ Reb + Ast
+To Record 30+ Reb + Ast
+To Record 10+ Pts + Reb
+To Record 15+ Pts + Reb
+To Record 20+ Pts + Reb
+To Record 25+ Pts + Reb
+To Record 30+ Pts + Reb
+To Record 35+ Pts + Reb
+To Record 40+ Pts + Reb
+To Record 45+ Pts + Reb
+To Record 50+ Pts + Reb
+To Record 10+ Pts + Ast
+To Record 15+ Pts + Ast
+To Record 20+ Pts + Ast
+To Record 25+ Pts + Ast
+To Record 30+ Pts + Ast
+To Record 35+ Pts + Ast
+To Record 40+ Pts + Ast
+To Record 45+ Pts + Ast
+To Record 50+ Pts + Ast
+Alt Pts + Reb

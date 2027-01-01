@@ -91,10 +91,10 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-30,2026-12-29 19:26,propswatch,A,CHI@ATL,Onyeka Okongwu,,Rebounds,Over,8.5,TABtouch,2.4,1.6,7.7,beats US books,tier A;core;tracking agrees;pace agrees,loss,8.0
 2026-12-31,2026-12-30 16:25,propswatch,A,NOP@DET,Zion Williamson,,Rebounds,Over,5.5,Dabble,2.4,2.0,10.0,beats US books,tier A;core;tracking agrees,loss,5.0
 2026-12-31,2026-12-30 16:25,propswatch,A,NOP@DET,Jeremiah Fears,,Rebounds,Over,3.5,Dabble,1.88,2.0,9.0,beats US books,tier A;core;tracking agrees,loss,3.0
-2027-01-01,2026-12-31 17:25,propswatch,B,MIL@ATL,A.J. Green,,Threes,Under,3.5,Dabble,1.72,1.0,6.6,beats US books,tier B;core;late threes under,win,3.0
-2027-01-01,2027-01-01 08:33,morning,B,LAC@CLE,James Harden,,Assists,Under,8.5,Sportsbet,2.01,1.0,10.7,beats US books,tier B;core,win,6.0
-2027-01-01,2027-01-01 08:33,morning,B,DEN@MIN,Cody Williams,,Threes,Under,1.5,Sportsbet,1.72,1.0,4.9,beats US books,tier B;core,loss,3.0
-2027-01-01,2027-01-01 12:47,pretip,A,NYK@PHO,Jose Alvarado,,Rebounds,Under,2.5,Neds,1.78,2.0,6.3,beats US books,tier A;core;pace agrees,win,1.0
+2027-01-01,2026-12-31 17:25,propswatch,B,MIL@ATL,A.J. Green,,Threes,Under,3.5,Dabble,1.72,1.0,6.6,beats US books,tier B;core;late threes under,pending,
+2027-01-01,2027-01-01 08:33,morning,B,LAC@CLE,James Harden,,Assists,Under,8.5,Sportsbet,2.01,1.0,10.7,beats US books,tier B;core,pending,
+2027-01-01,2027-01-01 08:33,morning,B,DEN@MIN,Cody Williams,,Threes,Under,1.5,Sportsbet,1.72,1.0,4.9,beats US books,tier B;core,pending,
+2027-01-01,2027-01-01 12:47,pretip,A,NYK@PHO,Jose Alvarado,,Rebounds,Under,2.5,Neds,1.78,2.0,6.3,beats US books,tier A;core;pace agrees,pending,
 2026-12-08,2026-12-08 08:33,tabsgm,SGM,MIA@IND,Bam Adebayo,,8+ reb & 8+ ast,SGM,,TAB,15.0,0.5,37.3,,fair 10.93,loss,reb 1 ast 1
 2026-12-08,2026-12-08 08:33,tabsgm,SGM,CHO@TOR,Jakob Poeltl,,10+ pts & 10+ reb,SGM,,TAB,6.0,1.0,-2.9,,fair 6.18,win,pts 18 reb 10
 2026-12-08,2026-12-08 08:33,tabsgm,SGM,CHO@TOR,Moussa Diabate,,10+ pts & 10+ reb,SGM,,TAB,3.9,0.5,33.2,,fair 2.93,win,pts 19 reb 11
@@ -170,9 +170,9 @@ date,posted,trigger,tier,game,player,status,market,side,line,book,odds,stake_u,e
 2026-12-29,2026-12-29 11:21,tabsgm,SGM,GSW@PHO,Miles Bridges,,10+ pts & 10+ reb,SGM,,TAB,9.0,0.5,26.0,,fair 7.14,loss,pts 21 reb 8
 2026-12-29,2026-12-29 11:21,tabsgm,SGM,GSW@PHO,Khaman Maluach,,10+ pts & 10+ reb,SGM,,TAB,9.0,1.0,-15.5,,fair 10.65,loss,pts 2 reb 9
 2026-12-31,2026-12-31 12:43,tabsgm,SGM,PHI@PHO,Khaman Maluach,,10+ pts & 10+ reb,SGM,,TAB,6.5,1.0,-32.9,,fair 9.69,loss,pts 2 reb 8
-2027-01-01,2027-01-01 06:49,tabsgm,SGM,MIL@ATL,Tyler Herro,,8+ reb & 8+ ast,SGM,,TAB,41.0,0.5,42.1,,fair 28.85,loss,reb 3 ast 6
-2027-01-01,2027-01-01 06:49,tabsgm,SGM,ORL@IND,Wendell Carter Jr.,,10+ pts & 10+ reb,SGM,,TAB,4.9,0.5,24.6,,fair 3.93,loss,pts 16 reb 5
-2027-01-01,2027-01-01 06:49,tabsgm,SGM,ORL@IND,Nikola Vucevic,,10+ pts & 10+ reb,SGM,,TAB,5.0,1.0,-6.0,,fair 5.32,loss,pts 13 reb 9
-2027-01-01,2027-01-01 07:46,tabsgm,SGM,DEN@MIN,Trey Lyles,,10+ pts & 10+ reb,SGM,,TAB,19.0,1.0,-12.2,,fair 21.65,loss,pts 5 reb 3
-2027-01-01,2027-01-01 07:46,tabsgm,SGM,DEN@MIN,Nikola Jokic,,10+ reb & 10+ ast,SGM,,TAB,3.5,0.5,33.5,,fair 2.62,loss,reb 10 ast 3
-2027-01-01,2027-01-01 11:27,tabsgm,SGM,NYK@PHO,Josh Hart,,8+ reb & 8+ ast,SGM,,TAB,9.5,0.5,45.8,,fair 6.52,loss,reb 2 ast 3
+2027-01-01,2027-01-01 06:49,tabsgm,SGM,MIL@ATL,Tyler Herro,,8+ reb & 8+ ast,SGM,,TAB,41.0,0.5,42.1,,fair 28.85,pending,
+2027-01-01,2027-01-01 06:49,tabsgm,SGM,ORL@IND,Wendell Carter Jr.,,10+ pts & 10+ reb,SGM,,TAB,4.9,0.5,24.6,,fair 3.93,pending,
+2027-01-01,2027-01-01 06:49,tabsgm,SGM,ORL@IND,Nikola Vucevic,,10+ pts & 10+ reb,SGM,,TAB,5.0,1.0,-6.0,,fair 5.32,pending,
+2027-01-01,2027-01-01 07:46,tabsgm,SGM,DEN@MIN,Trey Lyles,,10+ pts & 10+ reb,SGM,,TAB,19.0,1.0,-12.2,,fair 21.65,pending,
+2027-01-01,2027-01-01 07:46,tabsgm,SGM,DEN@MIN,Nikola Jokic,,10+ reb & 10+ ast,SGM,,TAB,3.5,0.5,33.5,,fair 2.62,pending,
+2027-01-01,2027-01-01 11:27,tabsgm,SGM,NYK@PHO,Josh Hart,,8+ reb & 8+ ast,SGM,,TAB,9.5,0.5,45.8,,fair 6.52,pending,

@@ -1,16 +1,31 @@
 key,game,slot,away_player,away_pos,away_off,away_def,away_bpm,away_status,home_player,home_pos,home_off,home_def,home_bpm,home_status,away_edge,home_edge
-Lakers @ Pelicans #1,Lakers @ Pelicans,1,Luka Dončić,PG,119.6,113.6,7.4,Available,Jeremiah Fears,PG,104.7,117.9,-2.8,Available,5.2,-14.0
-Lakers @ Pelicans #2,Lakers @ Pelicans,2,Austin Reaves,SG,121.0,117.5,1.5,Available,Jalen Green,SG,106.0,117.1,-2.1,Available,5.8,-8.8
-Lakers @ Pelicans #3,Lakers @ Pelicans,3,Matisse Thybulle,SF,113.6,111.0,1.6,Available,Bryce McGowens,SG,113.0,116.9,-2.3,Available,-1.8,-8.2
-Lakers @ Pelicans #4,Lakers @ Pelicans,4,Jake LaRavia,PF,118.3,115.3,-1.0,Available,Trendon Watford,PF,116.1,116.9,-2.7,Available,2.9,-0.9
-Lakers @ Pelicans #5,Lakers @ Pelicans,5,Carson Cooper,PF,114.4,116.8,-2.5,Available,Derik Queen,C,108.6,113.0,-0.1,Available,-4.9,-6.9
-Heat @ Thunder #1,Heat @ Thunder,1,Davion Mitchell,PG,120.8,118.7,-0.7,Available,Shai Gilgeous-Alexander,PG,124.1,113.2,7.2,Available,1.7,10.5
-Heat @ Thunder #2,Heat @ Thunder,2,Klay Thompson,SF,113.0,118.5,-0.2,Available,Jared McCain,SG,113.8,116.6,-1.5,Available,-2.7,0.0
-Heat @ Thunder #3,Heat @ Thunder,3,Myron Gardner,SF,117.9,114.5,-1.0,Available,Alex Caruso,SG,116.8,110.6,1.7,Available,-3.7,-0.9
-Heat @ Thunder #4,Heat @ Thunder,4,Giannis Antetokounmpo,PF,121.1,112.7,6.0,Available,Aday Mara,C,117.9,114.1,-0.5,Available,3.0,-1.6
-Heat @ Thunder #5,Heat @ Thunder,5,Bam Adebayo,C,121.1,112.6,2.1,Available,Isaiah Hartenstein,C,121.8,108.3,1.8,Available,-2.9,2.1
-Knicks @ Suns #1,Knicks @ Suns,1,Jalen Brunson,PG,115.6,116.2,1.3,Available,Collin Gillespie,PG,118.1,115.9,1.2,Available,-0.7,2.0
-Knicks @ Suns #2,Knicks @ Suns,2,Pacôme Dadiet,SG,112.9,116.5,-2.7,Available,Devin Booker,SG,119.4,118.5,1.7,Available,-0.9,3.6
-Knicks @ Suns #3,Knicks @ Suns,3,Mikal Bridges,SF,114.6,113.5,0.4,Available,Ryan Dunn,SF,119.9,114.3,-0.3,Available,-3.4,1.2
-Knicks @ Suns #4,Knicks @ Suns,4,Josh Hart,SF,115.5,111.4,0.9,Available,Miles Bridges,PF,123.0,115.8,1.6,Available,-1.0,2.1
-Knicks @ Suns #5,Knicks @ Suns,5,Karl-Anthony Towns,C,124.5,108.4,4.8,Available,Khaman Maluach,C,119.6,113.8,-1.8,Available,6.1,-4.3
+Spurs @ Wizards #1,Spurs @ Wizards,1,Devin Vassell,SG,118.0,110.8,0.8,Available,Trae Young,PG,118.7,119.2,0.2,Available,3.8,-3.9
+Spurs @ Wizards #2,Spurs @ Wizards,2,Dylan Harper,SG,117.7,111.8,1.3,Available,AJ Dybantsa,SF,107.3,117.1,-3.2,Available,1.5,-14.2
+Spurs @ Wizards #3,Spurs @ Wizards,3,Harrison Barnes,PF,120.0,115.1,-1.4,Available,Bilal Coulibaly,SF,110.3,117.5,-2.4,Available,4.2,-8.1
+Spurs @ Wizards #4,Spurs @ Wizards,4,Victor Wembanyama,C,121.4,100.4,11.4,Available,Anthony Davis,PF,117.9,113.3,2.3,Available,1.3,-15.1
+Spurs @ Wizards #5,Spurs @ Wizards,5,Luke Kornet,C,141.8,111.3,1.0,Available,Alex Sarr,C,114.3,116.1,0.1,Available,24.6,-7.8
+Celtics @ Jazz #1,Celtics @ Jazz,1,Derrick White,PG,118.8,111.7,2.3,Available,Keyonte George,PG,113.9,120.4,-0.6,Available,5.7,-7.8
+Celtics @ Jazz #2,Celtics @ Jazz,2,Hugo González,SG,112.7,111.6,-1.5,Available,Brice Sensabaugh,SF,111.9,119.5,-1.1,Available,-1.2,-9.9
+Celtics @ Jazz #3,Celtics @ Jazz,3,Paul George,PF,113.4,109.7,1.8,Available,Lauri Markkanen,PF,119.4,119.1,1.3,Available,-0.9,-4.3
+Celtics @ Jazz #4,Celtics @ Jazz,4,Jordan Walsh,PF,125.5,111.1,-0.3,Available,Jaren Jackson Jr.,C,109.2,116.0,-1.5,Available,8.1,-13.1
+Celtics @ Jazz #5,Celtics @ Jazz,5,Neemias Queta,C,127.8,108.4,1.9,Available,Mo Bamba,C,120.1,116.2,-1.1,Available,10.7,-5.0
+Clippers @ Raptors #1,Clippers @ Raptors,1,Kobe Sanders,SG,110.6,118.2,-2.9,Available,Immanuel Quickley,PG,120.6,116.3,2.0,Questionable,-6.5,5.5
+Clippers @ Raptors #2,Clippers @ Raptors,2,Brandon Ingram,SF,108.1,117.9,-2.9,Available,Ja'Kobe Walter,SG,115.4,115.9,-1.8,Available,-9.3,-0.1
+Clippers @ Raptors #3,Clippers @ Raptors,3,Aaron Gordon,PF,116.8,116.8,-1.4,Available,RJ Barrett,SF,111.6,116.6,-0.7,Available,-0.1,-5.0
+Clippers @ Raptors #4,Clippers @ Raptors,4,Brook Lopez,C,116.5,115.5,0.2,Available,Collin Murray-Boyles,PF,118.3,111.0,0.9,Available,-5.9,0.5
+Clippers @ Raptors #5,Clippers @ Raptors,5,Isaiah Jackson,C,120.3,113.1,-0.3,Available,Jakob Poeltl,C,123.4,112.5,0.2,Questionable,-0.6,3.1
+76ers @ Bucks #1,76ers @ Bucks,1,Tyrese Maxey,PG,121.0,116.5,3.8,Available,Ryan Rollins,PG,108.4,118.6,-1.2,Questionable,6.2,-8.5
+76ers @ Bucks #2,76ers @ Bucks,2,VJ Edgecombe,SG,114.2,114.7,-0.3,Questionable,Tyler Herro,SG,114.0,120.3,0.1,Available,1.1,-4.6
+76ers @ Bucks #3,76ers @ Bucks,3,Jaylen Brown,SF,112.3,114.3,1.0,Available,Brayden Burries,SG,115.1,118.7,-1.4,Available,-2.4,-4.0
+76ers @ Bucks #4,76ers @ Bucks,4,LeBron James,PF,117.7,114.4,3.5,Available,Pete Nance,PF,114.4,119.7,-3.3,Available,4.0,-4.6
+76ers @ Bucks #5,76ers @ Bucks,5,Joel Embiid,C,114.0,113.9,1.3,Available,Kel'el Ware,C,118.6,113.7,0.2,Available,-5.6,-0.8
+Magic @ Pistons #1,Magic @ Pistons,1,Jalen Suggs,PG,106.7,111.4,-0.2,Available,Daniss Jenkins,PG,115.1,114.5,-0.4,Available,-12.1,-6.9
+Magic @ Pistons #2,Magic @ Pistons,2,Anthony Black,PG,110.2,112.1,-0.1,Available,Isaiah Joe,SG,122.3,112.4,1.8,Available,-10.8,1.0
+Magic @ Pistons #3,Magic @ Pistons,3,Desmond Bane,SG,120.4,115.7,1.2,Available,Duncan Robinson,SF,122.8,115.0,0.3,Available,2.0,5.1
+Magic @ Pistons #4,Magic @ Pistons,4,Tristan Da Silva,SF,116.3,116.1,-0.6,Available,Ausar Thompson,SF,117.7,107.2,3.4,Available,-9.9,0.4
+Magic @ Pistons #5,Magic @ Pistons,5,Wendell Carter Jr.,C,123.5,112.5,-0.7,Available,Jalen Duren,C,128.4,109.9,3.2,Available,-0.0,7.5
+Mavericks @ Rockets #1,Mavericks @ Rockets,1,Caleb Martin,SG,119.1,116.3,-1.3,Questionable,Fred VanVleet,PG,120.7,113.7,0.9,Available,-0.7,3.7
+Mavericks @ Rockets #2,Mavericks @ Rockets,2,Max Christie,SG,113.6,117.5,-1.5,Available,Kevin Durant,SF,122.8,115.0,2.6,Available,-4.7,6.9
+Mavericks @ Rockets #3,Mavericks @ Rockets,3,Cooper Flagg,SF,120.2,112.8,5.6,Questionable,Amen Thompson,SF,126.5,114.1,1.8,Available,0.9,5.9
+Mavericks @ Rockets #4,Mavericks @ Rockets,4,Zaccharie Risacher,SF,113.6,114.3,-1.6,Available,Jabari Smith Jr.,PF,124.8,114.1,0.3,Available,-5.6,5.7
+Mavericks @ Rockets #5,Mavericks @ Rockets,5,Daniel Gafford,C,126.5,112.8,1.0,Questionable,Alperen Şengün,C,123.6,112.7,5.3,Available,5.8,3.0

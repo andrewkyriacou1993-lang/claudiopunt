@@ -1,0 +1,870 @@
+###GAMES
+date,tip,away,home,ml_away,ml_home,spread_home,spread_home_odds,spread_away_odds,total,over_odds,under_odds
+2027-01-02,09:12,San Antonio Spurs,Washington Wizards,1.07,8.00,13.5,1.89,1.88,226.5,1.77,1.97
+2027-01-02,13:40,Boston Celtics,Utah Jazz,1.27,3.95,8.5,1.88,1.92,223.5,1.85,1.96
+2027-01-02,11:40,Los Angeles Clippers,Toronto Raptors,4.15,1.25,-9.5,1.85,1.95,218.5,1.91,1.89
+2027-01-02,12:10,Philadelphia 76ers,Milwaukee Bucks,1.17,5.35,11.5,1.94,1.86,229.5,1.86,1.94
+2027-01-02,11:40,Orlando Magic,Detroit Pistons,3.04,1.41,-6.5,1.90,1.90,211.5,1.89,1.91
+2027-01-02,12:40,Dallas Mavericks,Houston Rockets,6.15,1.14,-13.5,1.92,1.88,219.5,1.90,1.90
+###PROPS
+game|player|stat|line|over|under
+SAS@WAS|Victor Wembanyama|Points|30.5|1.73|1.96
+SAS@WAS|Victor Wembanyama|Rebounds|11.5|1.93|1.75
+SAS@WAS|Victor Wembanyama|Assists|3.5|2.15|1.60
+SAS@WAS|Victor Wembanyama|Threes|1.5|2.20|1.62
+SAS@WAS|Victor Wembanyama|PRA|45.5|1.81|1.93
+SAS@WAS|Dylan Harper|Points|22.5|1.84|1.83
+SAS@WAS|Dylan Harper|Rebounds|4.5|1.77|1.91
+SAS@WAS|Dylan Harper|Assists|9.5|1.95|1.73
+SAS@WAS|Dylan Harper|Threes|1.5|1.44|2.65
+SAS@WAS|Dylan Harper|PRA|37.5|2.00|1.75
+SAS@WAS|Trae Young|Points|13.5|1.93|1.75
+SAS@WAS|Trae Young|Rebounds|1.5|1.55|2.25
+SAS@WAS|Trae Young|Assists|10.5|1.95|1.73
+SAS@WAS|Trae Young|Threes|1.5|1.97|1.76
+SAS@WAS|Trae Young|PRA|26.5|2.00|1.72
+SAS@WAS|Alex Sarr|Points|9.5|1.92|1.80
+SAS@WAS|AJ Dybantsa|Points|21.5|2.03|1.67
+SAS@WAS|Alex Sarr|Rebounds|4.5|1.63|2.10
+SAS@WAS|AJ Dybantsa|Rebounds|5.5|1.80|1.87
+SAS@WAS|Alex Sarr|Assists|2.5|2.25|1.54
+SAS@WAS|AJ Dybantsa|Assists|2.5|2.35|1.50
+SAS@WAS|Alex Sarr|Threes|1.5|2.70|1.41
+SAS@WAS|Alex Sarr|PRA|17.5|1.98|1.74
+SAS@WAS|AJ Dybantsa|PRA|29.5|1.95|1.77
+SAS@WAS|Devin Vassell|Points|15.5|1.84|1.83
+SAS@WAS|Devin Vassell|Rebounds|2.5|1.60|2.15
+SAS@WAS|Devin Vassell|Assists|2.5|2.03|1.68
+SAS@WAS|Devin Vassell|Threes|1.5|2.15|1.62
+SAS@WAS|Devin Vassell|PRA|21.5|1.96|1.76
+SAS@WAS|Bilal Coulibaly|Points|15.5|1.80|1.87
+SAS@WAS|Bilal Coulibaly|Rebounds|4.5|1.63|2.10
+SAS@WAS|Tre Johnson|Points|11.5|1.80|1.87
+SAS@WAS|Tre Johnson|Threes|2.5|2.18|1.62
+SAS@WAS|Bub Carrington|Points|10.5|1.70|2.00
+SAS@WAS|Bub Carrington|Rebounds|4.5|1.59|2.17
+SAS@WAS|Bub Carrington|Assists|2.5|2.37|1.50
+SAS@WAS|Bub Carrington|Threes|3.5|2.75|1.39
+SAS@WAS|Bub Carrington|PRA|18.5|1.92|1.80
+SAS@WAS|Carter Bryant|Points|6.5|1.77|1.91
+SAS@WAS|Carter Bryant|Rebounds|5.5|1.72|1.97
+SAS@WAS|Carter Bryant|Threes|1.5|2.20|1.59
+SAS@WAS|Tobias Harris|Points|14.5|1.78|1.90
+SAS@WAS|Tobias Harris|Rebounds|5.5|1.83|1.83
+SAS@WAS|Tobias Harris|PRA|21.5|1.75|1.97
+BOS@UTA|Paul George|Points|22.5|1.96|1.80
+BOS@UTA|Paul George|Rebounds|5.5|1.96|1.80
+BOS@UTA|Paul George|Assists|4.5|2.02|1.76
+BOS@UTA|Paul George|Threes|3.5|2.10|1.68
+BOS@UTA|Paul George|PRA|32.5|1.96|1.80
+BOS@UTA|Derrick White|Points|16.5|1.78|2.00
+BOS@UTA|Derrick White|Rebounds|4.5|2.10|1.68
+BOS@UTA|Derrick White|Assists|5.5|1.74|2.05
+BOS@UTA|Derrick White|Threes|2.5|1.86|1.89
+BOS@UTA|Derrick White|PRA|27.5|1.91|1.85
+BOS@UTA|Neemias Queta|Points|12.5|1.96|1.80
+BOS@UTA|Neemias Queta|Rebounds|8.5|1.80|1.96
+BOS@UTA|Neemias Queta|PRA|23.5|1.80|1.96
+BOS@UTA|Payton Pritchard|Points|19.5|1.96|1.80
+BOS@UTA|Payton Pritchard|Rebounds|3.5|2.08|1.72
+BOS@UTA|Payton Pritchard|Assists|5.5|1.96|1.80
+BOS@UTA|Payton Pritchard|Threes|3.5|2.25|1.58
+BOS@UTA|Payton Pritchard|PRA|28.5|1.92|1.84
+BOS@UTA|Lauri Markkanen|Points|19.5|1.86|1.90
+BOS@UTA|Lauri Markkanen|Rebounds|6.5|1.90|1.86
+BOS@UTA|Lauri Markkanen|Threes|3.5|1.96|1.80
+BOS@UTA|Lauri Markkanen|PRA|28.5|1.96|1.80
+BOS@UTA|Keyonte George|Points|18.5|1.80|1.96
+BOS@UTA|Keyonte George|Rebounds|3.5|1.90|1.86
+BOS@UTA|Keyonte George|Assists|7.5|2.02|1.76
+BOS@UTA|Keyonte George|Threes|2.5|2.30|1.56
+BOS@UTA|Keyonte George|PRA|30.5|1.90|1.86
+BOS@UTA|Jaren Jackson Jr.|Points|11.5|1.88|1.87
+BOS@UTA|Jaren Jackson Jr.|Rebounds|4.5|2.08|1.72
+BOS@UTA|Jaren Jackson Jr.|PRA|17.5|1.80|1.96
+BOS@UTA|Svi Mykhailiuk|Points|8.5|1.93|1.83
+BOS@UTA|Svi Mykhailiuk|Rebounds|2.5|1.68|2.10
+BOS@UTA|Svi Mykhailiuk|Threes|2.5|2.45|1.50
+BOS@UTA|Svi Mykhailiuk|PRA|13.5|1.85|1.91
+BOS@UTA|Josh Okogie|Points|5.5|1.96|1.80
+BOS@UTA|Josh Okogie|Rebounds|3.5|2.05|1.74
+BOS@UTA|Josh Okogie|Threes|1.5|2.60|1.45
+BOS@UTA|Josh Okogie|PRA|10.5|1.96|1.80
+BOS@UTA|Brice Sensabaugh|Points|11.5|1.80|1.96
+BOS@UTA|Brice Sensabaugh|Rebounds|3.5|1.64|2.15
+BOS@UTA|Brice Sensabaugh|Threes|2.5|2.25|1.58
+BOS@UTA|Brice Sensabaugh|PRA|18.5|1.92|1.84
+BOS@UTA|Cam Thomas|Points|11.5|1.87|1.89
+BOS@UTA|Cam Thomas|Threes|1.5|2.05|1.74
+BOS@UTA|Cam Thomas|PRA|16.5|1.87|1.89
+BOS@UTA|Jordan Walsh|Points|5.5|1.80|1.96
+BOS@UTA|Baylor Scheierman|Points|8.5|1.76|2.02
+BOS@UTA|Sam Hauser|Points|9.5|1.92|1.84
+BOS@UTA|Jordan Walsh|Rebounds|3.5|1.88|1.88
+BOS@UTA|Baylor Scheierman|Rebounds|5.5|1.80|1.96
+BOS@UTA|Sam Hauser|Rebounds|3.5|1.80|1.96
+BOS@UTA|Baylor Scheierman|Threes|1.5|1.76|2.02
+BOS@UTA|Sam Hauser|Threes|2.5|2.00|1.78
+BOS@UTA|Baylor Scheierman|PRA|17.5|1.86|1.90
+LAC@TOR|RJ Barrett|Points|23.5|1.92|1.84
+LAC@TOR|RJ Barrett|Rebounds|5.5|1.86|1.90
+LAC@TOR|RJ Barrett|Assists|4.5|1.96|1.80
+LAC@TOR|RJ Barrett|Threes|1.5|1.72|2.08
+LAC@TOR|RJ Barrett|PRA|33.5|1.84|1.92
+LAC@TOR|Immanuel Quickley|Points|17.5|1.80|1.96
+LAC@TOR|Immanuel Quickley|Rebounds|3.5|1.89|1.87
+LAC@TOR|Immanuel Quickley|Assists|7.5|2.10|1.68
+LAC@TOR|Immanuel Quickley|Threes|2.5|1.85|1.91
+LAC@TOR|Immanuel Quickley|PRA|29.5|1.92|1.84
+LAC@TOR|Collin Murray-Boyles|Points|15.5|1.96|1.80
+LAC@TOR|Collin Murray-Boyles|Rebounds|7.5|2.08|1.72
+LAC@TOR|Collin Murray-Boyles|Assists|3.5|2.25|1.58
+LAC@TOR|Collin Murray-Boyles|PRA|25.5|1.80|1.96
+LAC@TOR|Ja'Kobe Walter|Points|12.5|1.88|1.88
+LAC@TOR|Ja'Kobe Walter|Rebounds|3.5|1.68|2.10
+LAC@TOR|Ja'Kobe Walter|Threes|2.5|2.05|1.74
+LAC@TOR|Ja'Kobe Walter|PRA|18.5|1.85|1.91
+LAC@TOR|Jakob Poeltl|Points|12.5|1.96|1.80
+LAC@TOR|Jakob Poeltl|Rebounds|8.5|2.08|1.72
+LAC@TOR|Jakob Poeltl|PRA|22.5|1.80|1.96
+LAC@TOR|Brandon Ingram|Points|17.5|1.83|1.93
+LAC@TOR|Brandon Ingram|Rebounds|4.5|1.96|1.80
+LAC@TOR|Brandon Ingram|Assists|3.5|1.87|1.89
+LAC@TOR|Brandon Ingram|Threes|1.5|2.40|1.52
+LAC@TOR|Brandon Ingram|PRA|26.5|1.96|1.80
+LAC@TOR|Aaron Gordon|Points|13.5|1.83|1.93
+LAC@TOR|Brook Lopez|Points|10.5|1.92|1.84
+LAC@TOR|Aaron Gordon|Rebounds|5.5|1.80|1.96
+LAC@TOR|Brook Lopez|Rebounds|4.5|1.96|1.80
+LAC@TOR|Aaron Gordon|Assists|2.5|1.68|2.10
+LAC@TOR|Aaron Gordon|Threes|1.5|2.90|1.36
+LAC@TOR|Brook Lopez|Threes|1.5|2.10|1.68
+LAC@TOR|Aaron Gordon|PRA|23.5|1.96|1.80
+LAC@TOR|Collin Murray-Boyles|Steals|1.5|1.68|2.10
+LAC@TOR|Jakob Poeltl|Steals|1.5|2.90|1.36
+LAC@TOR|Collin Murray-Boyles|Blocks|1.5|2.20|1.60
+LAC@TOR|Keaton Wagler|Points|15.5|1.88|1.88
+LAC@TOR|Keaton Wagler|Rebounds|4.5|2.15|1.64
+LAC@TOR|Keaton Wagler|Assists|2.5|1.64|2.15
+LAC@TOR|Keaton Wagler|Threes|1.5|1.87|1.89
+LAC@TOR|Keaton Wagler|PRA|22.5|1.80|1.96
+LAC@TOR|Kobe Sanders|Points|8.5|1.86|1.90
+LAC@TOR|Kobe Sanders|Rebounds|2.5|1.68|2.10
+LAC@TOR|Kobe Sanders|Threes|1.5|2.05|1.74
+LAC@TOR|Kobe Sanders|PRA|13.5|1.88|1.88
+LAC@TOR|Max Strus|Points|8.5|1.90|1.86
+LAC@TOR|Max Strus|Rebounds|4.5|1.91|1.85
+LAC@TOR|Max Strus|Assists|2.5|1.88|1.88
+LAC@TOR|Max Strus|Threes|1.5|1.68|2.10
+LAC@TOR|Max Strus|PRA|15.5|1.80|1.96
+LAC@TOR|Brook Lopez|PRA|16.5|1.86|1.90
+LAC@TOR|Gradey Dick|Points|6.5|1.84|1.92
+PHI@MIL|LeBron James|Points|16.5|1.92|1.84
+PHI@MIL|LeBron James|Rebounds|6.5|1.92|1.84
+PHI@MIL|LeBron James|Assists|6.5|1.89|1.87
+PHI@MIL|LeBron James|Threes|1.5|1.92|1.83
+PHI@MIL|LeBron James|PRA|29.5|1.80|1.96
+PHI@MIL|Joel Embiid|Points|21.5|1.92|1.84
+PHI@MIL|Joel Embiid|Rebounds|8.5|1.96|1.80
+PHI@MIL|Joel Embiid|Assists|3.5|1.96|1.80
+PHI@MIL|Joel Embiid|PRA|33.5|1.84|1.92
+PHI@MIL|Tyrese Maxey|Points|23.5|1.88|1.88
+PHI@MIL|Tyrese Maxey|Rebounds|3.5|2.15|1.64
+PHI@MIL|Tyrese Maxey|Assists|4.5|1.80|1.96
+PHI@MIL|Tyrese Maxey|Threes|2.5|2.00|1.78
+PHI@MIL|Tyrese Maxey|PRA|31.5|1.86|1.90
+PHI@MIL|VJ Edgecombe|Points|12.5|1.92|1.84
+PHI@MIL|VJ Edgecombe|Rebounds|5.5|2.10|1.68
+PHI@MIL|VJ Edgecombe|Assists|3.5|1.80|1.96
+PHI@MIL|VJ Edgecombe|Threes|1.5|2.05|1.74
+PHI@MIL|VJ Edgecombe|PRA|21.5|1.85|1.91
+PHI@MIL|Jaylen Brown|Points|20.5|1.92|1.84
+PHI@MIL|Jaylen Brown|Rebounds|5.5|1.90|1.86
+PHI@MIL|Jaylen Brown|Assists|3.5|1.88|1.88
+PHI@MIL|Jaylen Brown|Threes|1.5|2.00|1.78
+PHI@MIL|Jaylen Brown|PRA|29.5|1.84|1.92
+PHI@MIL|Anfernee Simons|Points|8.5|1.86|1.90
+PHI@MIL|Anfernee Simons|Threes|1.5|1.72|2.08
+PHI@MIL|Kentavious Caldwell-Pope|Points|5.5|1.96|1.80
+PHI@MIL|Tyler Herro|Points|20.5|1.86|1.90
+PHI@MIL|Tyler Herro|Rebounds|3.5|1.64|2.15
+PHI@MIL|Tyler Herro|Assists|4.5|1.91|1.85
+PHI@MIL|Tyler Herro|Threes|2.5|1.76|2.02
+PHI@MIL|Tyler Herro|PRA|29.5|1.88|1.88
+PHI@MIL|Kel'el Ware|Points|16.5|1.89|1.87
+PHI@MIL|Kel'el Ware|Rebounds|10.5|1.88|1.88
+PHI@MIL|Tyrese Maxey|Steals|1.5|2.45|1.50
+PHI@MIL|Jaylen Brown|Steals|1.5|2.60|1.44
+PHI@MIL|LeBron James|Steals|1.5|2.80|1.38
+PHI@MIL|Brayden Burries|Points|16.5|1.84|1.92
+PHI@MIL|Brayden Burries|Rebounds|6.5|2.08|1.72
+PHI@MIL|Brayden Burries|Assists|3.5|1.87|1.89
+PHI@MIL|Brayden Burries|Threes|1.5|1.80|1.96
+PHI@MIL|Brayden Burries|PRA|27.5|1.96|1.80
+PHI@MIL|Ryan Rollins|Points|13.5|1.86|1.90
+PHI@MIL|Ryan Rollins|Rebounds|3.5|1.74|2.05
+PHI@MIL|Ryan Rollins|Assists|4.5|2.05|1.74
+PHI@MIL|Ryan Rollins|Threes|1.5|1.64|2.15
+PHI@MIL|Ryan Rollins|PRA|22.5|1.96|1.80
+PHI@MIL|Kel'el Ware|Threes|1.5|2.15|1.64
+PHI@MIL|Kel'el Ware|PRA|29.5|1.96|1.80
+PHI@MIL|AJ Green|Points|9.5|1.88|1.87
+PHI@MIL|AJ Green|Rebounds|2.5|2.08|1.72
+PHI@MIL|AJ Green|Threes|2.5|1.72|2.08
+ORL@DET|Desmond Bane|Points|18.5|1.89|1.87
+ORL@DET|Desmond Bane|Rebounds|3.5|2.08|1.72
+ORL@DET|Desmond Bane|Assists|3.5|2.15|1.64
+ORL@DET|Desmond Bane|Threes|3.5|2.45|1.50
+ORL@DET|Desmond Bane|PRA|25.5|1.91|1.85
+ORL@DET|Jalen Suggs|Points|13.5|1.90|1.86
+ORL@DET|Jalen Suggs|Rebounds|4.5|1.96|1.80
+ORL@DET|Jalen Suggs|Assists|5.5|2.20|1.60
+ORL@DET|Jalen Suggs|Threes|1.5|1.80|1.96
+ORL@DET|Jalen Suggs|PRA|23.5|1.92|1.84
+ORL@DET|Daniss Jenkins|Points|13.5|1.83|1.93
+ORL@DET|Daniss Jenkins|Rebounds|3.5|2.30|1.56
+ORL@DET|Daniss Jenkins|Assists|4.5|1.68|2.10
+ORL@DET|Daniss Jenkins|Threes|1.5|1.64|2.15
+ORL@DET|Daniss Jenkins|PRA|22.5|1.96|1.80
+ORL@DET|Jalen Duren|Points|11.5|1.91|1.85
+ORL@DET|Jalen Duren|Rebounds|7.5|2.10|1.64
+ORL@DET|Jalen Duren|PRA|20.5|1.91|1.85
+ORL@DET|Tristan da Silva|Points|12.5|1.88|1.88
+ORL@DET|Tristan da Silva|Rebounds|3.5|1.80|1.96
+ORL@DET|Tristan da Silva|Threes|2.5|1.90|1.86
+ORL@DET|Wendell Carter Jr.|Points|10.5|2.00|1.78
+ORL@DET|Wendell Carter Jr.|Rebounds|7.5|2.00|1.78
+ORL@DET|Wendell Carter Jr.|PRA|19.5|1.91|1.85
+ORL@DET|Nikola Vucevic|Points|9.5|1.86|1.90
+ORL@DET|Nikola Vucevic|Rebounds|7.5|2.08|1.72
+ORL@DET|Nikola Vucevic|Assists|2.5|2.00|1.78
+ORL@DET|Nikola Vucevic|Threes|1.5|2.50|1.48
+ORL@DET|Nikola Vucevic|PRA|19.5|1.88|1.88
+ORL@DET|Anthony Black|Points|12.5|1.89|1.87
+ORL@DET|Anthony Black|Rebounds|4.5|2.15|1.64
+ORL@DET|Anthony Black|Assists|4.5|2.15|1.64
+ORL@DET|Anthony Black|Threes|1.5|2.25|1.58
+ORL@DET|Anthony Black|PRA|21.5|1.96|1.80
+ORL@DET|Isaiah Joe|Points|15.5|1.96|1.80
+ORL@DET|Isaiah Joe|Rebounds|2.5|1.68|2.10
+ORL@DET|Isaiah Joe|Assists|2.5|1.68|2.10
+ORL@DET|Isaiah Joe|Threes|2.5|1.64|2.15
+ORL@DET|Isaiah Joe|PRA|21.5|1.96|1.80
+ORL@DET|Duncan Robinson|Points|13.5|2.05|1.74
+ORL@DET|Duncan Robinson|Threes|2.5|1.64|2.15
+ORL@DET|Duncan Robinson|PRA|17.5|1.90|1.86
+ORL@DET|Ausar Thompson|Points|10.5|1.85|1.91
+ORL@DET|Ausar Thompson|Rebounds|7.5|2.08|1.72
+ORL@DET|Ausar Thompson|Assists|5.5|2.05|1.74
+ORL@DET|Ausar Thompson|PRA|23.5|1.85|1.91
+ORL@DET|Kevin Huerter|Points|9.5|1.96|1.80
+ORL@DET|Kevin Huerter|Rebounds|2.5|1.64|2.15
+ORL@DET|Kevin Huerter|Assists|3.5|2.40|1.52
+ORL@DET|Kevin Huerter|Threes|1.5|2.10|1.68
+ORL@DET|Kevin Huerter|PRA|15.5|1.90|1.86
+ORL@DET|Paul Reed|Points|9.5|1.96|1.80
+ORL@DET|Paul Reed|Rebounds|5.5|1.83|1.93
+ORL@DET|Kevin Porter Jr.|Points|11.5|1.92|1.84
+ORL@DET|Kevin Porter Jr.|Rebounds|2.5|1.68|2.10
+ORL@DET|Kevin Porter Jr.|Assists|2.5|1.60|2.20
+ORL@DET|Kevin Porter Jr.|PRA|17.5|1.87|1.89
+ORL@DET|Jalen Suggs|Steals|1.5|1.90|1.86
+ORL@DET|Anthony Black|Steals|1.5|2.25|1.58
+ORL@DET|Ausar Thompson|Steals|1.5|1.80|1.96
+DAL@HOU|Kevin Durant|Points|20.5|1.90|1.86
+DAL@HOU|Kevin Durant|Rebounds|4.5|2.08|1.72
+DAL@HOU|Kevin Durant|Assists|3.5|2.02|1.76
+DAL@HOU|Kevin Durant|Threes|1.5|1.86|1.90
+DAL@HOU|Kevin Durant|PRA|28.5|1.88|1.88
+DAL@HOU|Alperen Sengun|Points|22.5|1.96|1.80
+DAL@HOU|Alperen Sengun|Rebounds|8.5|1.80|1.96
+DAL@HOU|Alperen Sengun|Assists|6.5|1.80|1.96
+DAL@HOU|Alperen Sengun|PRA|37.5|1.80|1.96
+DAL@HOU|Amen Thompson|Points|15.5|1.91|1.85
+DAL@HOU|Amen Thompson|Rebounds|6.5|1.72|2.08
+DAL@HOU|Amen Thompson|Assists|3.5|1.80|1.96
+DAL@HOU|Amen Thompson|PRA|26.5|1.93|1.83
+DAL@HOU|Jabari Smith|Points|13.5|1.76|2.02
+DAL@HOU|Jabari Smith|Rebounds|5.5|1.78|2.00
+DAL@HOU|Jabari Smith|Threes|1.5|1.60|2.20
+DAL@HOU|Jabari Smith|PRA|21.5|1.86|1.90
+DAL@HOU|Fred VanVleet|Points|10.5|1.88|1.88
+DAL@HOU|Fred VanVleet|Rebounds|2.5|2.10|1.68
+DAL@HOU|Fred VanVleet|Assists|4.5|1.72|2.08
+DAL@HOU|Fred VanVleet|Threes|2.5|2.30|1.56
+DAL@HOU|Fred VanVleet|PRA|17.5|1.80|1.96
+DAL@HOU|Santi Aldama|Points|15.5|2.00|1.78
+DAL@HOU|Santi Aldama|Rebounds|5.5|1.80|1.96
+DAL@HOU|Santi Aldama|Assists|2.5|1.74|2.05
+DAL@HOU|Santi Aldama|Threes|1.5|1.78|2.00
+DAL@HOU|Santi Aldama|PRA|23.5|1.80|1.96
+DAL@HOU|Morez Johnson Jr.|Points|12.5|1.96|1.80
+DAL@HOU|Morez Johnson Jr.|Rebounds|7.5|1.76|2.02
+DAL@HOU|Morez Johnson Jr.|PRA|22.5|1.80|1.96
+DAL@HOU|Naji Marshall|Points|15.5|1.92|1.84
+DAL@HOU|Naji Marshall|Rebounds|3.5|1.93|1.83
+DAL@HOU|Naji Marshall|Assists|3.5|1.76|2.02
+DAL@HOU|Naji Marshall|Threes|1.5|2.25|1.58
+DAL@HOU|Naji Marshall|PRA|23.5|1.96|1.80
+DAL@HOU|Zaccharie Risacher|Points|12.5|1.85|1.91
+DAL@HOU|Zaccharie Risacher|Rebounds|4.5|1.80|1.96
+DAL@HOU|Zaccharie Risacher|Threes|1.5|2.02|1.76
+DAL@HOU|Zaccharie Risacher|PRA|19.5|1.96|1.80
+DAL@HOU|Max Christie|Points|10.5|1.78|2.00
+DAL@HOU|Max Christie|Rebounds|2.5|1.68|2.10
+DAL@HOU|Max Christie|Threes|2.5|1.96|1.80
+DAL@HOU|Max Christie|PRA|15.5|1.80|1.96
+DAL@HOU|Tari Eason|Points|9.5|1.96|1.80
+DAL@HOU|Tari Eason|Rebounds|5.5|2.10|1.68
+DAL@HOU|Tari Eason|Threes|1.5|2.75|1.40
+DAL@HOU|Tari Eason|PRA|16.5|1.96|1.80
+DAL@HOU|Sergio De Larrea|Points|7.5|1.96|1.80
+DAL@HOU|Sergio De Larrea|Rebounds|3.5|2.20|1.60
+DAL@HOU|Sergio De Larrea|Assists|2.5|1.78|2.00
+DAL@HOU|Sergio De Larrea|PRA|13.5|1.86|1.90
+DAL@HOU|Fred VanVleet|Steals|1.5|2.10|1.68
+###ALT
+game|player|stat|rungs
+SAS@WAS|Victor Wembanyama|Points|22.5=1.09 23.5=1.13 24.5=1.17 25.5=1.23 26.5=1.29 27.5=1.37 28.5=1.47 29.5=1.58 30.5=1.73 31.5=1.9 32.5=2.1 33.5=2.35 34.5=2.62 35.5=2.95 36.5=3.3 37.5=3.8 38.5=4.4 39.5=5 40.5=5.75 41.5=6.5 42.5=7.5
+SAS@WAS|Dylan Harper|Points|15.5=1.06 16.5=1.11 17.5=1.18 18.5=1.26 19.5=1.35 20.5=1.49 21.5=1.65 22.5=1.84 23.5=2.1 24.5=2.38 25.5=2.75 26.5=3.15 27.5=3.7 28.5=4.4 29.5=5 30.5=6 31.5=7
+SAS@WAS|Trae Young|Points|8.5=1.2 9.5=1.29 10.5=1.4 11.5=1.55 12.5=1.72 13.5=1.93 14.5=2.18 15.5=2.5 16.5=2.95 17.5=3.35 18.5=3.9 19.5=4.5 20.5=5.25 21.5=6 22.5=7.25
+SAS@WAS|Alex Sarr|Points|6.5=1.3 7.5=1.45 8.5=1.65 9.5=1.9 10.5=2.18 11.5=2.62 12.5=3.05 13.5=3.6 14.5=4.4 15.5=5.25 16.5=6.5
+SAS@WAS|AJ Dybantsa|Points|14.5=1.09 15.5=1.15 16.5=1.24 17.5=1.33 18.5=1.45 19.5=1.6 20.5=1.8 21.5=2.03 22.5=2.35 23.5=2.7 24.5=3.05 25.5=3.5 26.5=4.1 27.5=4.9 28.5=5.75
+SAS@WAS|Devin Vassell|Points|10.5=1.08 11.5=1.17 12.5=1.27 13.5=1.41 14.5=1.59 15.5=1.84 16.5=2.17 17.5=2.55 18.5=3.05 19.5=3.7 20.5=4.5 21.5=5.5 22.5=6.5
+SAS@WAS|Bilal Coulibaly|Points|11.5=1.13 12.5=1.22 13.5=1.36 14.5=1.59
+SAS@WAS|Tre Johnson|Points|6.5=1.11 7.5=1.18 8.5=1.3 9.5=1.42 10.5=1.58 11.5=1.8 12.5=2.03 13.5=2.3 14.5=2.65 15.5=3 16.5=3.45 17.5=4 18.5=4.5 19.5=5.25 20.5=6 21.5=7
+SAS@WAS|Bub Carrington|Points|6.5=1.11 7.5=1.12 8.5=1.24 9.5=1.58 10.5=1.7 11.5=2.05 12.5=2.65
+SAS@WAS|Carter Bryant|Points|3.5=1.22 4.5=1.3 5.5=1.52 6.5=1.77 7.5=2.01 8.5=2.5 9.5=3.05 10.5=3.7 11.5=4.5 12.5=5.5 13.5=6.5
+SAS@WAS|Victor Wembanyama|Rebounds|7.5=1.1 8.5=1.21 9.5=1.32 10.5=1.57 11.5=1.93 12.5=2.5 13.5=3.35 14.5=4.4 15.5=6
+SAS@WAS|Dylan Harper|Rebounds|2.5=1.07 3.5=1.3 4.5=1.77 5.5=2.6 6.5=4 7.5=6
+SAS@WAS|Trae Young|Rebounds|0.5=1.08 1.5=1.55 2.5=2.65 3.5=5.25
+SAS@WAS|Alex Sarr|Rebounds|2.5=1.1 3.5=1.29 4.5=1.63 5.5=2.2 6.5=3.25 7.5=4.9 8.5=7.25
+SAS@WAS|AJ Dybantsa|Rebounds|3.5=1.14 4.5=1.37 5.5=1.8 6.5=2.45 7.5=3.6 8.5=5.25 9.5=7
+SAS@WAS|Devin Vassell|Rebounds|1.5=1.18 2.5=1.6 3.5=2.45 4.5=4.1 5.5=7
+SAS@WAS|Bilal Coulibaly|Rebounds|3.5=1.23 4.5=1.63 5.5=2.44 6.5=3.8 7.5=6
+SAS@WAS|Bub Carrington|Rebounds|3.5=1.13 4.5=1.59 5.5=2.6 6.5=4.5 7.5=7.5
+SAS@WAS|Victor Wembanyama|Assists|2.5=1.36 3.5=2.15 4.5=4 5.5=7.5
+SAS@WAS|Dylan Harper|Assists|6.5=1.06 7.5=1.23 8.5=1.55 9.5=1.95 10.5=2.8 11.5=4.4 12.5=7
+SAS@WAS|Trae Young|Assists|7.5=1.11 8.5=1.29 9.5=1.5 10.5=1.95 11.5=2.7 12.5=3.9 13.5=5.75
+SAS@WAS|Alex Sarr|Assists|1.5=1.27 2.5=2.25 3.5=4.7
+SAS@WAS|AJ Dybantsa|Assists|0.5=1.07 1.5=1.44 2.5=2.35 3.5=4.25 4.5=7.5
+SAS@WAS|Devin Vassell|Assists|1.5=1.33 2.5=2.03 3.5=3.45 4.5=6
+SAS@WAS|Bub Carrington|Assists|0.5=1.09 1.5=1.49 2.5=2.37 3.5=4 4.5=7
+SAS@WAS|Victor Wembanyama|Threes|0.5=1.24 1.5=2.18 2.5=4.8
+SAS@WAS|Dylan Harper|Threes|1.5=1.44 2.5=3.15
+SAS@WAS|Trae Young|Threes|0.5=1.2 1.5=1.97 2.5=3.8
+SAS@WAS|Alex Sarr|Threes|0.5=1.37 1.5=2.7
+SAS@WAS|Devin Vassell|Threes|0.5=1.21 1.5=2.15 2.5=4.7
+SAS@WAS|Tobias Harris|Points|9.5=1.06 10.5=1.12 11.5=1.23 12.5=1.36 13.5=1.54 14.5=1.78 15.5=2.07 16.5=2.5 17.5=3 18.5=3.5 19.5=4.25 20.5=5.25 21.5=6 22.5=7.5
+SAS@WAS|Carter Bryant|Threes|0.5=1.22 1.5=2.2 2.5=4.6 3.5=9.25 4.5=18
+SAS@WAS|Devin Vassell|Threes|0.5=1.2 1.5=2.15 2.5=4.6 3.5=9.75 4.5=21
+SAS@WAS|Harrison Barnes|Threes|0.5=1.62 1.5=3.7 3.5=16
+SAS@WAS|Victor Wembanyama|Threes|0.5=1.23 1.5=2.15 2.5=4.7 3.5=10 4.5=23
+SAS@WAS|AJ Dybantsa|Threes|0.5=1.65 1.5=4.1
+SAS@WAS|Alex Sarr|Threes|0.5=1.35 1.5=2.7 2.5=5.9 3.5=13
+SAS@WAS|Trae Young|Threes|0.5=1.19 1.5=1.95 2.5=3.75 3.5=7.5 4.5=14
+SAS@WAS|Dylan Harper|Threes|1.5=1.42 2.5=3.1 3.5=7.75 4.5=16
+SAS@WAS|Tobias Harris|Threes|1.5=1.59 2.5=3.8 3.5=9.5 4.5=21
+SAS@WAS|Tre Johnson|Threes|1.5=1.24 2.5=2.15 3.5=4.25 4.5=8.25 5.5=15
+SAS@WAS|Bub Carrington|Threes|2.5=1.37 3.5=2.75 4.5=6 5.5=11
+BOS@UTA|Paul George|Points|13.5=1.08 14.5=1.11 15.5=1.14 16.5=1.2 17.5=1.3 18.5=1.36 19.5=1.48 20.5=1.64 21.5=1.8 22.5=1.96 23.5=2.15 24.5=2.45 25.5=2.75 26.5=3.2 27.5=3.6 28.5=4.4 29.5=5.2 30.5=5.5 31.5=6.5 32.5=7.5
+BOS@UTA|Derrick White|Points|9.5=1.08 10.5=1.12 11.5=1.16 12.5=1.25 13.5=1.32 14.5=1.44 15.5=1.58 16.5=1.78 17.5=2 18.5=2.25 19.5=2.6 20.5=2.9 21.5=3.4 22.5=4.1 23.5=5 24.5=5.5 25.5=6.5 26.5=7.5
+BOS@UTA|Neemias Queta|Points|5.5=1.06 6.5=1.1 7.5=1.16 8.5=1.25 9.5=1.36 10.5=1.52 11.5=1.72 12.5=1.96 13.5=2.25 14.5=2.6 15.5=3.2 16.5=3.8 17.5=4.6 18.5=5.5 19.5=6.5
+BOS@UTA|Payton Pritchard|Points|10.5=1.06 11.5=1.1 12.5=1.13 13.5=1.2 14.5=1.27 15.5=1.36 16.5=1.45 17.5=1.6 18.5=1.76 19.5=1.96 20.5=2.15 21.5=2.45 22.5=2.75 23.5=3.2 24.5=3.6 25.5=4.6 26.5=5.2 27.5=5.8 28.5=6.5
+BOS@UTA|Lauri Markkanen|Points|10.5=1.06 11.5=1.08 12.5=1.12 13.5=1.16 14.5=1.24 15.5=1.3 16.5=1.4 17.5=1.52 18.5=1.68 19.5=1.86 20.5=2.08 21.5=2.25 22.5=2.6 23.5=2.9 24.5=3.2 25.5=3.8 26.5=4.6 27.5=5.2 28.5=5.8 29.5=6.5 30.5=7.5
+BOS@UTA|Keyonte George|Points|10.5=1.06 11.5=1.1 12.5=1.13 13.5=1.2 14.5=1.27 15.5=1.36 16.5=1.48 17.5=1.64 18.5=1.8 19.5=1.96 20.5=2.15 21.5=2.45 22.5=2.8 23.5=3.2 24.5=3.6 25.5=4.4 26.5=5.2 27.5=5.8 28.5=6.5
+BOS@UTA|Jaren Jackson Jr.|Points|5.5=1.08 6.5=1.13 7.5=1.22 8.5=1.32 9.5=1.45 10.5=1.64 11.5=1.88 12.5=2.15 13.5=2.5 14.5=2.9 15.5=3.4 16.5=4.1 17.5=5.2 18.5=5.8 19.5=7
+BOS@UTA|Svi Mykhailiuk|Points|3.5=1.13 4.5=1.18 5.5=1.3 6.5=1.52 7.5=1.64 8.5=1.93 9.5=2.3 10.5=2.6 11.5=3.2 12.5=4.1 13.5=4.6 14.5=5.5 15.5=6.5
+BOS@UTA|Brice Sensabaugh|Points|5.5=1.1 6.5=1.13 7.5=1.22 8.5=1.32 9.5=1.44 10.5=1.6 11.5=1.8 12.5=2.05 13.5=2.25 14.5=2.6 15.5=2.9 16.5=3.4 17.5=3.8 18.5=4.6 19.5=5.2 20.5=5.8 21.5=6.5 22.5=7.5
+BOS@UTA|Cam Thomas|Points|5.5=1.1 6.5=1.16 7.5=1.25 8.5=1.36 9.5=1.48 10.5=1.68 11.5=1.87 12.5=2.1 13.5=2.45 14.5=2.9 15.5=3.2 16.5=3.8 17.5=4.6 18.5=5.4 19.5=6.5 20.5=7.5
+BOS@UTA|Baylor Scheierman|Points|3.5=1.11 4.5=1.16 5.5=1.27 6.5=1.4 7.5=1.52 8.5=1.76 9.5=1.96 10.5=2.2 11.5=2.6 12.5=3.1 13.5=3.6 14.5=4.1 15.5=4.6 16.5=5.5
+BOS@UTA|Sam Hauser|Points|3.5=1.08 4.5=1.1 5.5=1.16 6.5=1.32 7.5=1.4 8.5=1.64 9.5=1.92 10.5=2.1 11.5=2.5 12.5=3.1 13.5=3.4 14.5=4.4 15.5=5.2 16.5=5.8 17.5=7.5
+BOS@UTA|Paul George|Rebounds|3.5=1.18 4.5=1.45 5.5=1.96 6.5=2.8 7.5=4.4 8.5=6.5
+BOS@UTA|Derrick White|Rebounds|2.5=1.18 3.5=1.5 4.5=2.1 5.5=3.2 6.5=5.4
+BOS@UTA|Neemias Queta|Rebounds|5.5=1.11 6.5=1.25 7.5=1.45 8.5=1.8 9.5=2.1 10.5=2.75 11.5=3.6 12.5=5.2 13.5=7
+BOS@UTA|Payton Pritchard|Rebounds|1.5=1.11 2.5=1.4 3.5=2.08 4.5=3.4 5.5=5.8
+BOS@UTA|Lauri Markkanen|Rebounds|3.5=1.08 4.5=1.22 5.5=1.45 6.5=1.9 7.5=2.6 8.5=3.6 9.5=5.2 10.5=7
+BOS@UTA|Keyonte George|Rebounds|1.5=1.1 2.5=1.32 3.5=1.9 4.5=2.9 5.5=5.2
+BOS@UTA|Jaren Jackson Jr.|Rebounds|2.5=1.2 3.5=1.5 4.5=2.08 5.5=3.1 6.5=4.6 7.5=7
+BOS@UTA|Svi Mykhailiuk|Rebounds|1.5=1.2 2.5=1.68 3.5=2.6 4.5=4.6
+BOS@UTA|Brice Sensabaugh|Rebounds|1.5=1.06 2.5=1.25 3.5=1.64 4.5=2.3 5.5=3.6 6.5=5.8
+BOS@UTA|Paul George|Assists|2.5=1.14 3.5=1.44 4.5=2.02 5.5=3.1 6.5=5.2
+BOS@UTA|Derrick White|Assists|3.5=1.13 4.5=1.36 5.5=1.74 6.5=2.45 7.5=3.6 8.5=5.8
+BOS@UTA|Payton Pritchard|Assists|2.5=1.06 3.5=1.2 4.5=1.45 5.5=1.96 6.5=2.75 7.5=4.1 8.5=6.5
+BOS@UTA|Lauri Markkanen|Assists|0.5=1.13 1.5=1.8 2.5=3.2 3.5=6.5
+BOS@UTA|Keyonte George|Assists|4.5=1.11 5.5=1.27 6.5=1.52 7.5=2.02 8.5=2.75 9.5=3.6 10.5=5.2 11.5=7.5
+BOS@UTA|Jaren Jackson Jr.|Assists|0.5=1.16 1.5=1.83 2.5=3.2 3.5=6.5
+BOS@UTA|Josh Okogie|Assists|0.5=1.22 1.5=2.15 2.5=4.6
+BOS@UTA|Paul George|Threes|2.5=1.4 3.5=2.1 4.5=3.4 5.5=5.8
+BOS@UTA|Derrick White|Threes|1.5=1.25 2.5=1.86 3.5=3.2 4.5=5.8
+BOS@UTA|Payton Pritchard|Threes|1.5=1.13 2.5=1.48 3.5=2.25 4.5=3.8
+BOS@UTA|Lauri Markkanen|Threes|2.5=1.36 3.5=1.96 4.5=3.1 5.5=5.4
+BOS@UTA|Keyonte George|Threes|1.5=1.4 2.5=2.3 3.5=4.6
+BOS@UTA|Jaren Jackson Jr.|Threes|0.5=1.4 1.5=3.1
+BOS@UTA|Svi Mykhailiuk|Threes|1.5=1.5 2.5=2.45 3.5=4.6
+BOS@UTA|Josh Okogie|Threes|0.5=1.3 1.5=2.6 2.5=5.8
+BOS@UTA|Brice Sensabaugh|Threes|1.5=1.4 2.5=2.25 3.5=4.4
+BOS@UTA|Paul George|PRA|22.5=1.08 23.5=1.11 24.5=1.14 25.5=1.2 26.5=1.25 27.5=1.32 28.5=1.4 29.5=1.5 30.5=1.64 31.5=1.78 32.5=1.96 33.5=2.1 34.5=2.3 35.5=2.6 36.5=2.9 37.5=3.2 38.5=3.6 39.5=4.1 40.5=4.6 41.5=5.4 42.5=5.8
+BOS@UTA|Derrick White|PRA|18.5=1.08 19.5=1.11 20.5=1.16 21.5=1.2 22.5=1.27 23.5=1.36 24.5=1.45 25.5=1.58 26.5=1.72 27.5=1.91 28.5=2.1 29.5=2.3 30.5=2.6 31.5=2.9 32.5=3.4 33.5=3.8 34.5=4.6 35.5=5.2 36.5=5.8
+BOS@UTA|Neemias Queta|PRA|15.5=1.1 16.5=1.13 17.5=1.18 18.5=1.25 19.5=1.32 20.5=1.4 21.5=1.52 22.5=1.68 23.5=1.8 24.5=2.02 25.5=2.2 26.5=2.5 27.5=2.9 28.5=3.2 29.5=3.6 30.5=4.4 31.5=5.2 32.5=5.5
+BOS@UTA|Payton Pritchard|PRA|18.5=1.08 19.5=1.1 20.5=1.13 21.5=1.18 22.5=1.25 23.5=1.3 24.5=1.4 25.5=1.5 26.5=1.6 27.5=1.76 28.5=1.92 29.5=2.1 30.5=2.25 31.5=2.6 32.5=2.9 33.5=3.2 34.5=3.6 35.5=4.4 36.5=5.2 37.5=5.5
+BOS@UTA|Lauri Markkanen|PRA|18.5=1.08 19.5=1.12 20.5=1.16 21.5=1.2 22.5=1.25 23.5=1.32 24.5=1.4 25.5=1.5 26.5=1.64 27.5=1.76 28.5=1.96 29.5=2.1 30.5=2.25 31.5=2.5 32.5=2.8 33.5=3.1 34.5=3.6 35.5=4.1 36.5=4.6 37.5=5.2 38.5=5.8
+BOS@UTA|Keyonte George|PRA|20.5=1.08 21.5=1.11 22.5=1.14 23.5=1.2 24.5=1.25 25.5=1.32 26.5=1.4 27.5=1.5 28.5=1.64 29.5=1.74 30.5=1.9 31.5=2.08 32.5=2.25 33.5=2.5 34.5=2.9 35.5=3.2 36.5=3.6 37.5=4.1 38.5=4.6 39.5=5.4 40.5=5.8
+BOS@UTA|J Jackson Jr.|PRA|9.5=1.07 10.5=1.1 11.5=1.14 12.5=1.22 13.5=1.3 14.5=1.36 15.5=1.5 16.5=1.64 17.5=1.8 18.5=2.05 19.5=2.25 20.5=2.6 21.5=2.9 22.5=3.4 23.5=4.1 24.5=4.6 25.5=5.2 26.5=5.8
+BOS@UTA|Svi Mykhailiuk|PRA|7.5=1.1 8.5=1.16 9.5=1.24 10.5=1.32 11.5=1.45 12.5=1.64 13.5=1.85 14.5=2.1 15.5=2.45 16.5=2.75 17.5=3.2 18.5=3.8 19.5=4.6 20.5=5.4
+BOS@UTA|Baylor Scheierman|Threes|0.5=1.15 1.5=1.77 2.5=3.3 3.5=6.5 4.5=14 5.5=26
+BOS@UTA|Derrick White|Threes|0.5=1.04 1.5=1.29 2.5=1.87 3.5=3.2 4.5=6 5.5=13 6.5=26
+BOS@UTA|Jordan Walsh|Threes|0.5=1.38 1.5=2.8 2.5=6.25 3.5=14
+BOS@UTA|Paul George|Threes|0.5=1.01 1.5=1.11 2.5=1.41 3.5=2.08 4.5=3.4 5.5=6 6.5=13 7.5=26
+BOS@UTA|Payton Pritchard|Threes|0.5=1.02 1.5=1.14 2.5=1.51 3.5=2.25 4.5=3.8 5.5=7 6.5=14 7.5=26
+BOS@UTA|Sam Hauser|Threes|0.5=1.05 1.5=1.31 2.5=2 3.5=3.45 4.5=6.75 5.5=13 6.5=26
+BOS@UTA|Brice Sensabaugh|Threes|0.5=1.06 1.5=1.43 2.5=2.3 3.5=4.3 4.5=8.25 5.5=17
+BOS@UTA|Cam Thomas|Threes|0.5=1.21 1.5=2.03 2.5=4.2 3.5=9.25 4.5=19
+BOS@UTA|Jaren Jackson Jr.|Threes|0.5=1.44 1.5=3.1
+BOS@UTA|Josh Okogie|Threes|0.5=1.33 1.5=2.55 2.5=6.25 3.5=15
+BOS@UTA|Keyonte George|Threes|0.5=1.08 1.5=1.44 2.5=2.35 3.5=4.5 4.5=9.25 5.5=20
+BOS@UTA|Lauri Markkanen|Threes|0.5=1.02 1.5=1.11 2.5=1.38 3.5=1.98 4.5=3.15 5.5=5.5 6.5=10 7.5=20 8.5=46
+BOS@UTA|Svi Mykhailiuk|Threes|0.5=1.09 1.5=1.51 2.5=2.45 3.5=4.8 4.5=9.25 5.5=20
+BOS@UTA|Derrick White|Steals|0.5=1.4 1.5=2.95 2.5=7.5
+BOS@UTA|Paul George|Steals|0.5=1.16 1.5=1.89 2.5=3.75 3.5=8.75
+BOS@UTA|Josh Okogie|Steals|0.5=1.4 1.5=2.9 2.5=7.5
+BOS@UTA|Keyonte George|Steals|0.5=1.53 1.5=3.5
+BOS@UTA|Derrick White|Blocks|0.5=1.44 1.5=3.1 2.5=8.25
+BOS@UTA|Neemias Queta|Blocks|0.5=1.33 1.5=2.5 2.5=5.6
+BOS@UTA|Jaren Jackson Jr.|Blocks|0.5=1.46 1.5=3.15 2.5=8
+LAC@TOR|Aaron Gordon|Threes|0.5=1.42 1.5=2.95 2.5=6.75 3.5=15
+LAC@TOR|Brandon Ingram|Threes|0.5=1.28 1.5=2.4 2.5=5.7 3.5=14
+LAC@TOR|Brook Lopez|Threes|0.5=1.24 1.5=2.12 2.5=4.3 3.5=9.5 4.5=21
+LAC@TOR|Gradey Dick|Threes|0.5=1.71 1.5=4.4
+LAC@TOR|Keaton Wagler|Threes|0.5=1.18 1.5=1.87 2.5=3.6 3.5=8.25 4.5=19
+LAC@TOR|Kobe Sanders|Threes|0.5=1.2 1.5=2.05 2.5=4.3 3.5=10.5 4.5=26
+LAC@TOR|Max Strus|Threes|0.5=1.14 1.5=1.71 2.5=3.1 3.5=6.25 4.5=14 5.5=31
+LAC@TOR|Collin Murray-Boyles|Threes|0.5=1.99 1.5=6.25
+LAC@TOR|Immanuel Quickley|Threes|0.5=1.04 1.5=1.29 2.5=1.86 3.5=3.2 4.5=6.25 5.5=13 6.5=26
+LAC@TOR|Ja'Kobe Walter|Threes|0.5=1.05 1.5=1.33 2.5=2.03 3.5=3.6 4.5=7.5 5.5=15 6.5=36
+LAC@TOR|RJ Barrett|Threes|0.5=1.13 1.5=1.73 2.5=3.45 3.5=7.5 4.5=18
+LAC@TOR|Kobe Sanders|Steals|0.5=1.69 1.5=4.6
+LAC@TOR|Collin Murray-Boyles|Steals|0.5=1.12 1.5=1.69 2.5=3.2 3.5=6.75
+LAC@TOR|Immanuel Quickley|Steals|0.5=1.45 1.5=3.05 2.5=8
+LAC@TOR|Ja'Kobe Walter|Steals|0.5=1.39 1.5=2.9 2.5=7.5
+LAC@TOR|Jakob Poeltl|Steals|0.5=1.39 1.5=2.9 2.5=7.5
+LAC@TOR|RJ Barrett|Steals|0.5=1.69 1.5=4.5
+LAC@TOR|Brook Lopez|Blocks|0.5=1.39 1.5=2.8 2.5=7
+LAC@TOR|Collin Murray-Boyles|Blocks|0.5=1.24 1.5=2.2 2.5=5.1
+LAC@TOR|Jakob Poeltl|Blocks|0.5=1.38 1.5=2.75 2.5=6.75
+PHI@MIL|Anfernee Simons|Threes|0.5=1.15 1.5=1.73 2.5=3.05 3.5=5.8 4.5=12 5.5=21
+PHI@MIL|Jaylen Brown|Threes|0.5=1.19 1.5=2 2.5=4.25 3.5=10.5 4.5=26
+PHI@MIL|LeBron James|Threes|0.5=1.17 1.5=1.92 2.5=3.9 3.5=9 4.5=23
+PHI@MIL|Tyrese Maxey|Threes|0.5=1.04 1.5=1.32 2.5=2 3.5=3.6 4.5=7 5.5=14
+PHI@MIL|VJ Edgecombe|Threes|0.5=1.19 1.5=2.03 2.5=4.3 3.5=10.5 4.5=26
+PHI@MIL|AJ Green|Threes|0.5=1.03 1.5=1.22 2.5=1.73 3.5=2.7 4.5=4.8 5.5=8.5 6.5=15 7.5=31
+PHI@MIL|Brayden Burries|Threes|0.5=1.15 1.5=1.81 2.5=3.45 3.5=7.5 4.5=19
+PHI@MIL|Kel'el Ware|Threes|0.5=1.25 1.5=2.2 2.5=5.1 3.5=13
+PHI@MIL|Ryan Rollins|Threes|0.5=1.12 1.5=1.63 2.5=2.8 3.5=5.8 4.5=12 5.5=26
+PHI@MIL|Tyler Herro|Threes|0.5=1.04 1.5=1.23 2.5=1.77 3.5=2.85 4.5=5.25 5.5=10 6.5=21
+PHI@MIL|Jaylen Brown|Steals|0.5=1.33 1.5=2.6 2.5=6.25
+PHI@MIL|LeBron James|Steals|0.5=1.37 1.5=2.8 2.5=7
+PHI@MIL|Tyrese Maxey|Steals|0.5=1.33 1.5=2.4 2.5=5.7
+ORL@DET|Desmond Bane|Points|10.5=1.08 11.5=1.12 12.5=1.16 13.5=1.24 14.5=1.3 15.5=1.4 16.5=1.52 17.5=1.68 18.5=1.89 19.5=2.1 20.5=2.4 21.5=2.75 22.5=3.1 23.5=3.6 24.5=4.4 25.5=5.2 26.5=5.5 27.5=6.5 28.5=7.5
+ORL@DET|Jalen Suggs|Points|6.5=1.07 7.5=1.11 8.5=1.16 9.5=1.25 10.5=1.36 11.5=1.5 12.5=1.68 13.5=1.9 14.5=2.1 15.5=2.5 16.5=2.9 17.5=3.4 18.5=4.1 19.5=5.2 20.5=5.8 21.5=7
+ORL@DET|Daniss Jenkins|Points|6.5=1.06 7.5=1.1 8.5=1.14 9.5=1.24 10.5=1.32 11.5=1.45 12.5=1.64 13.5=1.83 14.5=2.1 15.5=2.45 16.5=2.75 17.5=3.2 18.5=3.8 19.5=4.6 20.5=5.5 21.5=6.5
+ORL@DET|Jalen Duren|Points|5.5=1.08 6.5=1.16 7.5=1.22 8.5=1.36 9.5=1.48 10.5=1.68 11.5=1.91 12.5=2.15 13.5=2.45 14.5=2.9 15.5=3.2 16.5=3.8 17.5=4.6 18.5=5.4 19.5=6.5 20.5=7.5
+ORL@DET|Tristan da Silva|Points|5.5=1.06 6.5=1.1 7.5=1.16 8.5=1.25 9.5=1.36 10.5=1.48 11.5=1.68 12.5=1.88 13.5=2.1 14.5=2.45 15.5=2.9 16.5=3.2 17.5=4.1 18.5=5 19.5=5.8 20.5=6.5
+ORL@DET|Wendell Carter Jr.|Points|4.5=1.08 5.5=1.13 6.5=1.22 7.5=1.36 8.5=1.5 9.5=1.74 10.5=2 11.5=2.4 12.5=2.8 13.5=3.4 14.5=4.1 15.5=5.2 16.5=5.8
+ORL@DET|Nikola Vucevic|Points|4.5=1.1 5.5=1.18 6.5=1.3 7.5=1.44 8.5=1.64 9.5=1.86 10.5=2.15 11.5=2.6 12.5=3.1 13.5=3.6 14.5=4.6 15.5=5.5 16.5=6.5
+ORL@DET|Anthony Black|Points|6.5=1.1 7.5=1.14 8.5=1.22 9.5=1.32 10.5=1.48 11.5=1.64 12.5=1.89 13.5=2.15 14.5=2.5 15.5=2.9 16.5=3.4 17.5=4.1 18.5=5.2 19.5=5.8 20.5=7
+ORL@DET|Isaiah Joe|Points|7.5=1.06 8.5=1.1 9.5=1.16 10.5=1.22 11.5=1.32 12.5=1.44 13.5=1.58 14.5=1.76 15.5=1.96 16.5=2.15 17.5=2.6 18.5=2.9 19.5=3.2 20.5=4.1 21.5=4.6 22.5=5.5 23.5=6.5 24.5=7.5
+ORL@DET|Duncan Robinson|Points|6.5=1.1 7.5=1.13 8.5=1.22 9.5=1.32 10.5=1.44 11.5=1.6 12.5=1.8 13.5=2.05 14.5=2.4 15.5=2.75 16.5=3.2 17.5=3.8 18.5=4.6 19.5=5.4 20.5=6.5 21.5=7.5
+ORL@DET|Ausar Thompson|Points|5.5=1.08 6.5=1.16 7.5=1.25 8.5=1.4 9.5=1.58 10.5=1.85 11.5=2.15 12.5=2.6 13.5=3.1 14.5=3.8 15.5=4.6 16.5=5.8 17.5=7
+ORL@DET|Kevin Huerter|Points|3.5=1.08 4.5=1.13 5.5=1.24 6.5=1.32 7.5=1.5 8.5=1.72 9.5=1.96 10.5=2.25 11.5=2.75 12.5=3.2 13.5=4.1 14.5=5.2 15.5=5.8 16.5=7
+ORL@DET|Paul Reed|Points|4.5=1.13 5.5=1.18 6.5=1.32 7.5=1.45 8.5=1.72 9.5=1.96 10.5=2.25 11.5=2.6 12.5=3.2 13.5=3.6 14.5=4.4 15.5=5.2 16.5=5.5 17.5=6.5 18.5=7
+ORL@DET|Kevin Porter Jr.|Points|5.5=1.1 6.5=1.16 7.5=1.24 8.5=1.36 9.5=1.5 10.5=1.68 11.5=1.92 12.5=2.15 13.5=2.6 14.5=2.9 15.5=3.4 16.5=4.1 17.5=5.2 18.5=5.8 19.5=7
+ORL@DET|Desmond Bane|Rebounds|1.5=1.12 2.5=1.44 3.5=2.08 4.5=3.2 5.5=5.4
+ORL@DET|Jalen Suggs|Rebounds|2.5=1.13 3.5=1.4 4.5=1.96 5.5=2.9 6.5=4.6 7.5=7
+ORL@DET|Daniss Jenkins|Rebounds|1.5=1.13 2.5=1.5 3.5=2.3 4.5=3.8 5.5=6.5
+ORL@DET|Jalen Duren|Rebounds|3.5=1.1 4.5=1.22 5.5=1.4 6.5=1.72 7.5=2.1 8.5=2.75 9.5=3.4 10.5=4.6 11.5=6.5
+ORL@DET|Tristan da Silva|Rebounds|1.5=1.08 2.5=1.3 3.5=1.8 4.5=2.6 5.5=4.6 6.5=7.5
+ORL@DET|Wendell Carter Jr.|Rebounds|4.5=1.13 5.5=1.3 6.5=1.56 7.5=2 8.5=2.6 9.5=3.2 10.5=5 11.5=6.5
+ORL@DET|Nikola Vucevic|Rebounds|3.5=1.06 4.5=1.14 5.5=1.32 6.5=1.64 7.5=2.08 8.5=2.75 9.5=3.2 10.5=4.6 11.5=6.5
+ORL@DET|Anthony Black|Rebounds|2.5=1.2 3.5=1.52 4.5=2.15 5.5=3.4 6.5=5.5
+ORL@DET|Isaiah Joe|Rebounds|1.5=1.2 2.5=1.68 3.5=2.75 4.5=5
+ORL@DET|Ausar Thompson|Rebounds|4.5=1.13 5.5=1.3 6.5=1.58 7.5=2.08 8.5=2.75 9.5=3.4 10.5=5.2 11.5=7.5
+ORL@DET|Kevin Huerter|Rebounds|1.5=1.2 2.5=1.64 3.5=2.5 4.5=4.4 5.5=7.5
+ORL@DET|Desmond Bane|Assists|1.5=1.13 2.5=1.48 3.5=2.15 4.5=3.6 5.5=6.5
+ORL@DET|Jalen Suggs|Assists|2.5=1.08 3.5=1.25 4.5=1.64 5.5=2.2 6.5=3.2 7.5=5.4
+ORL@DET|Daniss Jenkins|Assists|2.5=1.1 3.5=1.3 4.5=1.68 5.5=2.25 6.5=3.4 7.5=5.4
+ORL@DET|Nikola Vucevic|Assists|1.5=1.3 2.5=2 3.5=3.4 4.5=5.8
+ORL@DET|Anthony Black|Assists|2.5=1.18 3.5=1.52 4.5=2.15 5.5=3.2 6.5=5.4
+ORL@DET|Isaiah Joe|Assists|1.5=1.2 2.5=1.68 3.5=2.6 4.5=4.6
+ORL@DET|Ausar Thompson|Assists|2.5=1.06 3.5=1.2 4.5=1.48 5.5=2.05 6.5=2.9 7.5=4.6 8.5=7
+ORL@DET|Kevin Huerter|Assists|1.5=1.16 2.5=1.58 3.5=2.4 4.5=3.8 5.5=6.5
+ORL@DET|Desmond Bane|Threes|1.5=1.16 2.5=1.58 3.5=2.45 4.5=4.4
+ORL@DET|Jalen Suggs|Threes|0.5=1.13 1.5=1.8 2.5=3.4
+ORL@DET|Daniss Jenkins|Threes|0.5=1.11 1.5=1.64 2.5=2.9 3.5=5.8
+ORL@DET|Tristan da Silva|Threes|1.5=1.3 2.5=1.9 3.5=3.2 4.5=5.8
+ORL@DET|Nikola Vucevic|Threes|0.5=1.3 1.5=2.5 2.5=5.8
+ORL@DET|Anthony Black|Threes|0.5=1.25 1.5=2.25 2.5=5.2
+ORL@DET|Isaiah Joe|Threes|1.5=1.16 2.5=1.64 3.5=2.5 4.5=4.4
+ORL@DET|Duncan Robinson|Threes|1.5=1.18 2.5=1.64 3.5=2.6 4.5=4.6
+ORL@DET|Kevin Huerter|Threes|0.5=1.24 1.5=2.1 2.5=4.6
+ORL@DET|Desmond Bane|PRA|16.5=1.08 17.5=1.12 18.5=1.16 19.5=1.22 20.5=1.3 21.5=1.36 22.5=1.45 23.5=1.58 24.5=1.72 25.5=1.91 26.5=2.1 27.5=2.4 28.5=2.6 29.5=2.9 30.5=3.4 31.5=3.8 32.5=4.6 33.5=5.2 34.5=5.8
+ORL@DET|Jalen Suggs|PRA|14.5=1.07 15.5=1.1 16.5=1.13 17.5=1.2 18.5=1.27 19.5=1.36 20.5=1.45 21.5=1.58 22.5=1.74 23.5=1.92 24.5=2.1 25.5=2.4 26.5=2.75 27.5=3.1 28.5=3.6 29.5=4.1 30.5=5 31.5=5.5
+ORL@DET|Daniss Jenkins|PRA|14.5=1.1 15.5=1.13 16.5=1.18 17.5=1.27 18.5=1.36 19.5=1.45 20.5=1.6 21.5=1.78 22.5=1.96 23.5=2.15 24.5=2.45 25.5=2.75 26.5=3.2 27.5=3.6 28.5=4.6 29.5=5.2 30.5=5.8
+ORL@DET|Jalen Duren|PRA|11.5=1.08 12.5=1.11 13.5=1.16 14.5=1.22 15.5=1.3 16.5=1.36 17.5=1.48 18.5=1.6 19.5=1.72 20.5=1.91 21.5=2.1 22.5=2.25 23.5=2.6 24.5=2.9 25.5=3.2 26.5=3.6 27.5=3.8 28.5=4.6 29.5=5.2 30.5=5.5
+ORL@DET|W Carter Jr.|PRA|11.5=1.07 12.5=1.1 13.5=1.16 14.5=1.22 15.5=1.3 16.5=1.4 17.5=1.52 18.5=1.72 19.5=1.91 20.5=2.1 21.5=2.4 22.5=2.75 23.5=3.1 24.5=3.6 25.5=4.4 26.5=5.2 27.5=5.8
+ORL@DET|Nikola Vucevic|PRA|11.5=1.08 12.5=1.12 13.5=1.16 14.5=1.24 15.5=1.32 16.5=1.4 17.5=1.52 18.5=1.68 19.5=1.88 20.5=2.1 21.5=2.25 22.5=2.6 23.5=2.9 24.5=3.2 25.5=3.8 26.5=4.6 27.5=5.2 28.5=5.8
+ORL@DET|Anthony Black|PRA|13.5=1.08 14.5=1.13 15.5=1.18 16.5=1.25 17.5=1.32 18.5=1.44 19.5=1.58 20.5=1.76 21.5=1.96 22.5=2.15 23.5=2.5 24.5=2.9 25.5=3.2 26.5=3.8 27.5=4.6 28.5=5.2 29.5=5.8
+ORL@DET|Isaiah Joe|PRA|12.5=1.07 13.5=1.1 14.5=1.14 15.5=1.2 16.5=1.27 17.5=1.36 18.5=1.48 19.5=1.64 20.5=1.78 21.5=1.96 22.5=2.15 23.5=2.45 24.5=2.75 25.5=3.2 26.5=3.6 27.5=4.4 28.5=5.2 29.5=5.8
+ORL@DET|Duncan Robinson|PRA|10.5=1.1 11.5=1.13 12.5=1.22 13.5=1.3 14.5=1.4 15.5=1.52 16.5=1.68 17.5=1.9 18.5=2.1 19.5=2.4 20.5=2.75 21.5=3.2 22.5=3.6 23.5=4.6 24.5=5.2 25.5=5.8
+ORL@DET|Ausar Thompson|PRA|15.5=1.08 16.5=1.11 17.5=1.16 18.5=1.22 19.5=1.3 20.5=1.4 21.5=1.52 22.5=1.68 23.5=1.85 24.5=2.08 25.5=2.25 26.5=2.6 27.5=3.1 28.5=3.4 29.5=4.1 30.5=5 31.5=5.5
+ORL@DET|Anthony Black|Threes|0.5=1.26 1.5=2.25 2.5=5.25 3.5=14
+ORL@DET|Desmond Bane|Threes|0.5=1.02 1.5=1.17 2.5=1.59 3.5=2.5 4.5=4.4 5.5=8 6.5=15 7.5=31
+ORL@DET|Jalen Suggs|Threes|0.5=1.14 1.5=1.79 2.5=3.45 3.5=7.5 4.5=18
+ORL@DET|Nikola Vucevic|Threes|0.5=1.32 1.5=2.5 2.5=6 3.5=15
+ORL@DET|Tristan da Silva|Threes|0.5=1.05 1.5=1.29 2.5=1.9 3.5=3.2 4.5=6 5.5=14 6.5=26
+ORL@DET|Wendell Carter Jr.|Threes|0.5=1.51 1.5=3.4
+ORL@DET|Daniss Jenkins|Threes|0.5=1.11 1.5=1.66 2.5=2.95 3.5=6 4.5=13 5.5=26
+ORL@DET|Duncan Robinson|Threes|0.5=1.03 1.5=1.19 2.5=1.65 3.5=2.55 4.5=4.6 5.5=9 6.5=19
+ORL@DET|Isaiah Joe|Threes|0.5=1.03 1.5=1.18 2.5=1.62 3.5=2.5 4.5=4.4 5.5=8.5 6.5=17 7.5=41
+ORL@DET|Kevin Huerter|Threes|0.5=1.24 1.5=2.12 2.5=4.6 3.5=10.5 4.5=23
+ORL@DET|Anthony Black|Steals|0.5=1.29 1.5=2.25 2.5=4.9
+ORL@DET|Jalen Suggs|Steals|0.5=1.16 1.5=1.88 2.5=3.6 3.5=8.25
+ORL@DET|Ausar Thompson|Steals|0.5=1.17 1.5=1.79 2.5=3.5 3.5=7.75
+ORL@DET|Isaiah Joe|Steals|0.5=1.35 1.5=2.65 2.5=6.25
+ORL@DET|Ausar Thompson|Blocks|0.5=1.38 1.5=2.85 2.5=7.25
+DAL@HOU|Kevin Durant|Points|12.5=1.07 13.5=1.11 14.5=1.16 15.5=1.22 16.5=1.3 17.5=1.4 18.5=1.52 19.5=1.72 20.5=1.9 21.5=2.1 22.5=2.4 23.5=2.75 24.5=3.1 25.5=3.6 26.5=4.1 27.5=5 28.5=5.5 29.5=6.5 30.5=7.5
+DAL@HOU|Alperen Sengun|Points|13.5=1.07 14.5=1.1 15.5=1.13 16.5=1.2 17.5=1.27 18.5=1.36 19.5=1.48 20.5=1.64 21.5=1.8 22.5=1.96 23.5=2.2 24.5=2.5 25.5=2.9 26.5=3.2 27.5=3.8 28.5=4.6 29.5=5.4 30.5=5.8 31.5=7
+DAL@HOU|Amen Thompson|Points|8.5=1.07 9.5=1.1 10.5=1.16 11.5=1.25 12.5=1.36 13.5=1.48 14.5=1.68 15.5=1.91 16.5=2.15 17.5=2.5 18.5=2.9 19.5=3.6 20.5=4.4 21.5=5.2 22.5=5.8 23.5=7.5
+DAL@HOU|Jabari Smith|Points|7.5=1.08 8.5=1.13 9.5=1.2 10.5=1.3 11.5=1.4 12.5=1.58 13.5=1.76 14.5=2.02 15.5=2.25 16.5=2.75 17.5=3.2 18.5=3.8 19.5=4.6 20.5=5.4 21.5=6.5 22.5=7.5
+DAL@HOU|Fred VanVleet|Points|4.5=1.06 5.5=1.13 6.5=1.22 7.5=1.3 8.5=1.45 9.5=1.64 10.5=1.88 11.5=2.15 12.5=2.6 13.5=3.1 14.5=3.6 15.5=4.6 16.5=5.4 17.5=6.5
+DAL@HOU|Santi Aldama|Points|7.5=1.07 8.5=1.11 9.5=1.16 10.5=1.25 11.5=1.36 12.5=1.45 13.5=1.6 14.5=1.8 15.5=2 16.5=2.25 17.5=2.6 18.5=2.9 19.5=3.4 20.5=3.8 21.5=4.6 22.5=5.4 23.5=6.5 24.5=7
+DAL@HOU|Morez Johnson Jr.|Points|6.5=1.1 7.5=1.16 8.5=1.25 9.5=1.36 10.5=1.52 11.5=1.74 12.5=1.96 13.5=2.25 14.5=2.6 15.5=3.1 16.5=3.6 17.5=4.6 18.5=5.4 19.5=5.8 20.5=7.5
+DAL@HOU|Naji Marshall|Points|8.5=1.1 9.5=1.13 10.5=1.22 11.5=1.3 12.5=1.4 13.5=1.56 14.5=1.74 15.5=1.92 16.5=2.1 17.5=2.45 18.5=2.75 19.5=3.1 20.5=3.6 21.5=4.1 22.5=5 23.5=5.5 24.5=6.5 25.5=7.5
+DAL@HOU|Zaccharie Risacher|Points|6.5=1.1 7.5=1.16 8.5=1.25 9.5=1.36 10.5=1.48 11.5=1.64 12.5=1.85 13.5=2.08 14.5=2.4 15.5=2.75 16.5=3.2 17.5=3.6 18.5=4.4 19.5=5.2 20.5=5.8 21.5=7
+DAL@HOU|Max Christie|Points|4.5=1.07 5.5=1.13 6.5=1.22 7.5=1.3 8.5=1.44 9.5=1.6 10.5=1.78 11.5=2.05 12.5=2.3 13.5=2.6 14.5=3.2 15.5=3.6 16.5=4.4 17.5=5.2 18.5=5.8 19.5=7
+DAL@HOU|Tari Eason|Points|3.5=1.07 4.5=1.13 5.5=1.22 6.5=1.32 7.5=1.5 8.5=1.68 9.5=1.96 10.5=2.25 11.5=2.75 12.5=3.2 13.5=4.1 14.5=5.2 15.5=5.8 16.5=7.5
+DAL@HOU|Sergio De Larrea|Points|2.5=1.1 3.5=1.13 4.5=1.3 5.5=1.44 6.5=1.68 7.5=1.96 8.5=2.3 9.5=2.75 10.5=3.2 11.5=3.8 12.5=4.6 13.5=5.5 14.5=6.5
+DAL@HOU|Kevin Durant|Rebounds|2.5=1.16 3.5=1.45 4.5=2.08 5.5=3.1 6.5=5.2
+DAL@HOU|Alperen Sengun|Rebounds|5.5=1.1 6.5=1.25 7.5=1.48 8.5=1.8 9.5=2.1 10.5=2.9 11.5=4.1 12.5=5.5
+DAL@HOU|Amen Thompson|Rebounds|4.5=1.16 5.5=1.36 6.5=1.72 7.5=2.25 8.5=3.2 9.5=4.1 10.5=6.5
+DAL@HOU|Jabari Smith|Rebounds|3.5=1.14 4.5=1.36 5.5=1.78 6.5=2.4 7.5=3.4 8.5=5.2 9.5=6.5
+DAL@HOU|Fred VanVleet|Rebounds|1.5=1.36 2.5=2.1 3.5=3.8 4.5=7.5
+DAL@HOU|Santi Aldama|Rebounds|3.5=1.14 4.5=1.36 5.5=1.8 6.5=2.45 7.5=3.6 8.5=5.5 9.5=7.5
+DAL@HOU|Morez Johnson Jr.|Rebounds|4.5=1.08 5.5=1.22 6.5=1.4 7.5=1.76 8.5=2.3 9.5=2.8 10.5=3.8 11.5=5.5
+DAL@HOU|Naji Marshall|Rebounds|1.5=1.1 2.5=1.36 3.5=1.93 4.5=3.1 5.5=5.2
+DAL@HOU|Zaccharie Risacher|Rebounds|2.5=1.12 3.5=1.36 4.5=1.8 5.5=2.6 6.5=4.1 7.5=6.5
+DAL@HOU|Max Christie|Rebounds|1.5=1.18 2.5=1.68 3.5=2.6 4.5=4.6 5.5=7.5
+DAL@HOU|Tari Eason|Rebounds|2.5=1.1 3.5=1.25 4.5=1.58 5.5=2.1 6.5=3.1 7.5=4.6 8.5=6.5
+DAL@HOU|Sergio De Larrea|Rebounds|1.5=1.2 2.5=1.58 3.5=2.2 4.5=3.4 5.5=5.4
+DAL@HOU|Kevin Durant|Assists|1.5=1.1 2.5=1.36 3.5=2.02 4.5=3.2 5.5=5.8
+DAL@HOU|Alperen Sengun|Assists|3.5=1.06 4.5=1.16 5.5=1.4 6.5=1.8 7.5=2.5 8.5=3.6 9.5=5.2 10.5=7.5
+DAL@HOU|Amen Thompson|Assists|1.5=1.08 2.5=1.3 3.5=1.8 4.5=2.75 5.5=4.6
+DAL@HOU|Fred VanVleet|Assists|2.5=1.1 3.5=1.3 4.5=1.72 5.5=2.4 6.5=3.6 7.5=5.8
+DAL@HOU|Santi Aldama|Assists|1.5=1.22 2.5=1.74 3.5=2.75 4.5=5
+DAL@HOU|Naji Marshall|Assists|1.5=1.07 2.5=1.3 3.5=1.76 4.5=2.6 5.5=4.1 6.5=6.5
+DAL@HOU|Max Christie|Assists|0.5=1.13 1.5=1.76 2.5=3.2 3.5=6.5
+DAL@HOU|Kevin Durant|Threes|0.5=1.16 1.5=1.86 2.5=3.6
+DAL@HOU|Alperen Sengun|Threes|0.5=1.9 1.5=5.8
+DAL@HOU|Amen Thompson|Threes|0.5=2.5
+DAL@HOU|Jabari Smith|Threes|1.5=1.6 2.5=2.9 3.5=5.8
+DAL@HOU|Fred VanVleet|Threes|1.5=1.4 2.5=2.3 3.5=4.6
+DAL@HOU|Santi Aldama|Threes|0.5=1.13 1.5=1.78 2.5=3.2
+DAL@HOU|Naji Marshall|Threes|0.5=1.25 1.5=2.25 2.5=5.2
+DAL@HOU|Zaccharie Risacher|Threes|0.5=1.2 1.5=2.02 2.5=4.1
+DAL@HOU|Max Christie|Threes|1.5=1.3 2.5=1.96 3.5=3.2 4.5=5.8
+DAL@HOU|Kevin Durant|PRA|19.5=1.08 20.5=1.11 21.5=1.14 22.5=1.22 23.5=1.27 24.5=1.36 25.5=1.45 26.5=1.58 27.5=1.72 28.5=1.88 29.5=2.08 30.5=2.25 31.5=2.6 32.5=2.9 33.5=3.2 34.5=3.6 35.5=4.4 36.5=5.2 37.5=5.5
+DAL@HOU|Alperen Sengun|PRA|27.5=1.08 28.5=1.11 29.5=1.13 30.5=1.18 31.5=1.25 32.5=1.3 33.5=1.36 34.5=1.45 35.5=1.56 36.5=1.68 37.5=1.8 38.5=1.96 39.5=2.15 40.5=2.4 41.5=2.6 42.5=2.9 43.5=3.2 44.5=3.6 45.5=4.1 46.5=5 47.5=5.4 48.5=5.8
+DAL@HOU|Amen Thompson|PRA|17.5=1.07 18.5=1.1 19.5=1.14 20.5=1.2 21.5=1.27 22.5=1.36 23.5=1.45 24.5=1.58 25.5=1.72 26.5=1.93 27.5=2.1 28.5=2.4 29.5=2.75 30.5=3.1 31.5=3.6 32.5=4.1 33.5=5 34.5=5.5
+DAL@HOU|Jabari Smith|PRA|13.5=1.07 14.5=1.11 15.5=1.14 16.5=1.22 17.5=1.3 18.5=1.4 19.5=1.5 20.5=1.68 21.5=1.86 22.5=2.08 23.5=2.3 24.5=2.6 25.5=3.1 26.5=3.4 27.5=3.8 28.5=4.6 29.5=5.4 30.5=5.8
+DAL@HOU|Fred VanVleet|PRA|11.5=1.1 12.5=1.16 13.5=1.22 14.5=1.32 15.5=1.44 16.5=1.58 17.5=1.8 18.5=2.02 19.5=2.25 20.5=2.6 21.5=3.1 22.5=3.6 23.5=4.4 24.5=5.2 25.5=5.8
+DAL@HOU|Santi Aldama|PRA|14.5=1.07 15.5=1.1 16.5=1.13 17.5=1.2 18.5=1.25 19.5=1.32 20.5=1.4 21.5=1.52 22.5=1.68 23.5=1.8 24.5=2 25.5=2.15 26.5=2.45 27.5=2.75 28.5=3.1 29.5=3.4 30.5=3.8 31.5=4.6 32.5=5.2 33.5=5.8
+DAL@HOU|M Johnson Jr.|PRA|14.5=1.08 15.5=1.12 16.5=1.16 17.5=1.22 18.5=1.3 19.5=1.4 20.5=1.5 21.5=1.64 22.5=1.8 23.5=2.02 24.5=2.15 25.5=2.5 26.5=2.75 27.5=3.2 28.5=3.6 29.5=4.4 30.5=5.2 31.5=5.5
+DAL@HOU|Naji Marshall|PRA|14.5=1.08 15.5=1.12 16.5=1.16 17.5=1.24 18.5=1.3 19.5=1.38 20.5=1.5 21.5=1.64 22.5=1.8 23.5=1.96 24.5=2.15 25.5=2.4 26.5=2.75 27.5=3.1 28.5=3.4 29.5=3.8 30.5=4.6 31.5=5.2 32.5=5.8
+DAL@HOU|Z Risacher|PRA|11.5=1.08 12.5=1.13 13.5=1.18 14.5=1.27 15.5=1.36 16.5=1.45 17.5=1.58 18.5=1.76 19.5=1.96 20.5=2.15 21.5=2.4 22.5=2.75 23.5=3.1 24.5=3.6 25.5=4.1 26.5=4.6 27.5=5.4 28.5=5.8
+DAL@HOU|Max Christie|PRA|8.5=1.08 9.5=1.13 10.5=1.18 11.5=1.27 12.5=1.36 13.5=1.48 14.5=1.64 15.5=1.8 16.5=2.05 17.5=2.25 18.5=2.6 19.5=2.9 20.5=3.4 21.5=3.8 22.5=4.6 23.5=5.4 24.5=5.8
+DAL@HOU|Max Christie|Threes|0.5=1.05 1.5=1.32 2.5=1.98 3.5=3.3 4.5=6 5.5=12 6.5=23
+DAL@HOU|Naji Marshall|Threes|0.5=1.26 1.5=2.25 2.5=5 3.5=11.5 4.5=26
+DAL@HOU|Santi Aldama|Threes|0.5=1.14 1.5=1.77 2.5=3.3 3.5=7 4.5=14
+DAL@HOU|Zaccharie Risacher|Threes|0.5=1.21 1.5=2.02 2.5=4.1 3.5=8.75 4.5=19
+DAL@HOU|Alperen Sengun|Threes|0.5=1.9 1.5=6
+DAL@HOU|Fred VanVleet|Threes|0.5=1.07 1.5=1.42 2.5=2.3 3.5=4.6 4.5=9.75 5.5=21
+DAL@HOU|Jabari Smith|Threes|0.5=1.1 1.5=1.61 2.5=2.9 3.5=6 4.5=14
+DAL@HOU|Kevin Durant|Threes|0.5=1.16 1.5=1.87 2.5=3.7 3.5=8.25 4.5=19
+DAL@HOU|Tari Eason|Threes|0.5=1.4 1.5=2.8 3.5=19
+DAL@HOU|Amen Thompson|Threes|0.5=2.5 1.5=9.5
+DAL@HOU|Naji Marshall|Steals|0.5=1.27 1.5=2.3 2.5=5.4
+DAL@HOU|Alperen Sengun|Steals|0.5=1.35 1.5=2.7 2.5=6.75
+DAL@HOU|Amen Thompson|Steals|0.5=1.31 1.5=2.55 2.5=6
+DAL@HOU|Fred VanVleet|Steals|0.5=1.22 1.5=2.12 2.5=4.6
+###GALT
+game|kind|side|rungs
+SAS@WAS|sp|away|+4.5=1.02 +3.5=1.03 +2.5=1.04 +1.5=1.05 -1.5=1.07 -2.5=1.09 -3.5=1.11 -4.5=1.14 -5.5=1.17 -6.5=1.22 -7.5=1.28 -8.5=1.35 -9.5=1.42 -10.5=1.5 -11.5=1.62 -12.5=1.73 -13.5=1.85 -14.5=1.98 -15.5=2.1 -16.5=2.25 -17.5=2.4 -18.5=2.65 -19.5=2.85 -20.5=3.15 -21.5=3.4 -22.5=3.75 -23.5=4 -24.5=4.4 -25.5=4.9 -26.5=5.3 -27.5=5.8 -28.5=6.5 -29.5=7 -30.5=7.75 -31.5=8.75 -32.5=9.5
+SAS@WAS|sp|home|-3.5=9.25 -2.5=8.5 -1.5=7.75 +1.5=6.75 +2.5=6 +3.5=5.4 +4.5=4.9 +5.5=4.3 +6.5=3.8 +7.5=3.35 +8.5=2.95 +9.5=2.65 +10.5=2.4 +11.5=2.15 +12.5=2 +13.5=1.86 +14.5=1.75 +15.5=1.65 +16.5=1.57 +17.5=1.5 +18.5=1.43 +19.5=1.37 +20.5=1.31 +21.5=1.27 +22.5=1.23 +23.5=1.2 +24.5=1.17 +25.5=1.14 +26.5=1.12 +27.5=1.1 +28.5=1.08 +29.5=1.07 +30.5=1.05 +31.5=1.04 +32.5=1.03 +33.5=1.02
+SAS@WAS|tot|Over|205.5=1.02 206.5=1.03 207.5=1.04 208.5=1.06 209.5=1.07 210.5=1.08 211.5=1.1 212.5=1.12 213.5=1.14 214.5=1.16 215.5=1.19 216.5=1.22 217.5=1.26 218.5=1.29 219.5=1.34 220.5=1.38 221.5=1.43 222.5=1.49 223.5=1.55 224.5=1.62 225.5=1.7 226.5=1.77 227.5=1.89 228.5=2 229.5=2.12 230.5=2.25 231.5=2.37 232.5=2.55 233.5=2.75 234.5=2.98 235.5=3.2 236.5=3.45 237.5=3.7 238.5=4 239.5=4.35 240.5=4.6 241.5=5.2 242.5=5.6
+SAS@WAS|tot|Under|212.5=5.6 213.5=5.2 214.5=4.75 215.5=4.35 216.5=4 217.5=3.6 218.5=3.4 219.5=3.1 220.5=2.88 221.5=2.68 222.5=2.5 223.5=2.35 224.5=2.2 225.5=2.07 226.5=1.97 227.5=1.85 228.5=1.75 229.5=1.67 230.5=1.6 231.5=1.54 232.5=1.47 233.5=1.41 234.5=1.36 235.5=1.32 236.5=1.28 237.5=1.25 238.5=1.22 239.5=1.19 240.5=1.17 241.5=1.14 242.5=1.12 243.5=1.11 244.5=1.09 245.5=1.07 246.5=1.06 247.5=1.05 248.5=1.04 249.5=1.03 250.5=1.02
+BOS@UTA|sp|away|+15.5=1.02 +14.5=1.02 +13.5=1.02 +12.5=1.03 +11.5=1.04 +10.5=1.04 +9.5=1.05 +8.5=1.06 +7.5=1.09 +6.5=1.11 +5.5=1.13 +4.5=1.16 +3.5=1.17 +2.5=1.2 +1.5=1.25 -1.5=1.3 -2.5=1.33 -3.5=1.38 -4.5=1.44 -5.5=1.53 -6.5=1.63 -7.5=1.75 -8.5=1.89 -9.5=2.01 -10.5=2.17 -11.5=2.4 -12.5=2.61 -13.5=2.84 -14.5=3.1 -15.5=3.32 -16.5=3.7 -17.5=4 -18.5=4.25 -19.5=4.65 -20.5=5.2 -21.5=5.4 -22.5=5.9 -23.5=6 -24.5=6.5 -25.5=7.5 -26.5=8 -27.5=8.5 -28.5=9.5
+BOS@UTA|sp|home|-11.5=9.5 -10.5=9.5 -9.5=8.5 -8.5=7.5 -7.5=6.5 -6.5=6 -5.5=5.4 -4.5=4.8 -3.5=4.6 -2.5=4.2 -1.5=3.8 +1.5=3.32 +2.5=3.14 +3.5=2.9 +4.5=2.65 +5.5=2.4 +6.5=2.19 +7.5=1.99 +8.5=1.84 +9.5=1.74 +10.5=1.64 +11.5=1.53 +12.5=1.45 +13.5=1.39 +14.5=1.34 +15.5=1.3 +16.5=1.25 +17.5=1.22 +18.5=1.2 +19.5=1.17 +20.5=1.14 +21.5=1.13 +22.5=1.11 +23.5=1.1 +24.5=1.08 +25.5=1.06 +26.5=1.05 +27.5=1.05 +28.5=1.04 +29.5=1.03 +30.5=1.03 +31.5=1.02 +32.5=1.02 +33.5=1.02
+BOS@UTA|tot|Over|190.5=1.01 191.5=1.01 192.5=1.02 193.5=1.02 194.5=1.02 195.5=1.02 196.5=1.03 197.5=1.04 198.5=1.04 199.5=1.05 200.5=1.06 201.5=1.07 202.5=1.08 203.5=1.1 204.5=1.12 205.5=1.14 206.5=1.15 207.5=1.18 208.5=1.2 209.5=1.24 210.5=1.26 211.5=1.29 212.5=1.32 213.5=1.36 214.5=1.38 215.5=1.43 216.5=1.49 217.5=1.52 218.5=1.57 219.5=1.61 220.5=1.65 221.5=1.71 222.5=1.78 223.5=1.85 224.5=1.93 225.5=2.02 226.5=2.1 227.5=2.18 228.5=2.3 229.5=2.38 230.5=2.48 231.5=2.58 232.5=2.68 233.5=2.82 234.5=3 235.5=3.1 236.5=3.3 237.5=3.55 238.5=3.75 239.5=4 240.5=4.3 241.5=4.7 242.5=4.9 243.5=5.4 244.5=5.8
+BOS@UTA|tot|Under|205.5=5.5 206.5=5.2 207.5=4.7 208.5=4.4 209.5=3.9 210.5=3.75 211.5=3.45 212.5=3.3 213.5=3.1 214.5=2.96 215.5=2.78 216.5=2.62 217.5=2.54 218.5=2.42 219.5=2.32 220.5=2.24 221.5=2.14 222.5=2.04 223.5=1.96 224.5=1.88 225.5=1.79 226.5=1.73 227.5=1.68 228.5=1.63 229.5=1.57 230.5=1.54 231.5=1.5 232.5=1.47 233.5=1.42 234.5=1.38 235.5=1.36 236.5=1.32 237.5=1.28 238.5=1.26 239.5=1.23 240.5=1.21 241.5=1.18 242.5=1.17 243.5=1.14 244.5=1.13 245.5=1.11 246.5=1.09 247.5=1.08 248.5=1.07 249.5=1.06 250.5=1.05 251.5=1.04 252.5=1.04 253.5=1.03 254.5=1.03 255.5=1.02 256.5=1.02 257.5=1.02 258.5=1.02 259.5=1.01 260.5=1.01 261.5=1.01
+LAC@TOR|sp|away|+33.5=1.02 +32.5=1.02 +31.5=1.03 +30.5=1.03 +29.5=1.04 +28.5=1.05 +27.5=1.06 +26.5=1.07 +25.5=1.08 +24.5=1.1 +23.5=1.13 +22.5=1.14 +21.5=1.14 +20.5=1.17 +19.5=1.2 +18.5=1.23 +17.5=1.28 +16.5=1.31 +15.5=1.36 +14.5=1.42 +13.5=1.49 +12.5=1.57 +11.5=1.65 +10.5=1.78 +9.5=1.91 +8.5=2.05 +7.5=2.26 +6.5=2.47 +5.5=2.75 +4.5=3.06 +3.5=3.32 +2.5=3.7 +1.5=4 -1.5=4.65 -2.5=5.2 -3.5=5.4 -4.5=5.9 -5.5=6 -6.5=7 -7.5=8.5 -8.5=9.5 -9.5=9.5
+LAC@TOR|sp|home|-29.5=9.5 -28.5=8.5 -27.5=8 -26.5=7 -25.5=6.5 -24.5=6 -23.5=5.5 -22.5=5.2 -21.5=5 -20.5=4.6 -19.5=4.25 -18.5=3.92 -17.5=3.45 -16.5=3.26 -15.5=2.98 -14.5=2.73 -13.5=2.49 -12.5=2.31 -11.5=2.15 -10.5=1.96 -9.5=1.82 -8.5=1.71 -7.5=1.59 -6.5=1.5 -5.5=1.41 -4.5=1.34 -3.5=1.3 -2.5=1.25 -1.5=1.22 +1.5=1.17 +2.5=1.14 +3.5=1.13 +4.5=1.11 +5.5=1.1 +6.5=1.07 +7.5=1.05 +8.5=1.04 +9.5=1.04 +10.5=1.02 +11.5=1.02
+LAC@TOR|tot|Over|187.5=1.01 188.5=1.02 189.5=1.02 190.5=1.02 191.5=1.02 192.5=1.03 193.5=1.04 194.5=1.04 195.5=1.05 196.5=1.07 197.5=1.08 198.5=1.09 199.5=1.11 200.5=1.13 201.5=1.15 202.5=1.17 203.5=1.2 204.5=1.23 205.5=1.26 206.5=1.28 207.5=1.33 208.5=1.36 209.5=1.4 210.5=1.43 211.5=1.5 212.5=1.53 213.5=1.58 214.5=1.63 215.5=1.68 216.5=1.76 217.5=1.83 218.5=1.91 219.5=2 220.5=2.1 221.5=2.2 222.5=2.32 223.5=2.42 224.5=2.52 225.5=2.62 226.5=2.78 227.5=2.96 228.5=3.1 229.5=3.3 230.5=3.6 231.5=3.8 232.5=4 233.5=4.5 234.5=4.8 235.5=5.2 236.5=5.5
+LAC@TOR|tot|Under|200.5=5.6 201.5=5.2 202.5=4.8 203.5=4.4 204.5=4 205.5=3.75 206.5=3.55 207.5=3.25 208.5=3.05 209.5=2.9 210.5=2.76 211.5=2.6 212.5=2.5 213.5=2.38 214.5=2.3 215.5=2.18 216.5=2.08 217.5=1.98 218.5=1.91 219.5=1.82 220.5=1.73 221.5=1.68 222.5=1.61 223.5=1.57 224.5=1.53 225.5=1.49 226.5=1.43 227.5=1.38 228.5=1.36 229.5=1.32 230.5=1.28 231.5=1.26 232.5=1.23 233.5=1.19 234.5=1.17 235.5=1.15 236.5=1.14 237.5=1.11 238.5=1.09 239.5=1.08 240.5=1.07 241.5=1.06 242.5=1.05 243.5=1.04 244.5=1.04 245.5=1.03 246.5=1.02 247.5=1.02 248.5=1.02 249.5=1.02 250.5=1.02 251.5=1.02 252.5=1.01 253.5=1.01
+PHI@MIL|sp|away|+10.5=1.02 +9.5=1.02 +8.5=1.03 +7.5=1.04 +6.5=1.05 +5.5=1.06 +4.5=1.08 +3.5=1.1 +2.5=1.12 +1.5=1.13 -1.5=1.17 -2.5=1.17 -3.5=1.22 -4.5=1.25 -5.5=1.3 -6.5=1.36 -7.5=1.43 -8.5=1.51 -9.5=1.59 -10.5=1.69 -11.5=1.83 -12.5=1.95 -13.5=2.08 -14.5=2.21 -15.5=2.37 -16.5=2.55 -17.5=2.75 -18.5=2.95 -19.5=3.2 -20.5=3.45 -21.5=3.7 -22.5=4 -23.5=4.5 -24.5=4.65 -25.5=5.2 -26.5=5.4 -27.5=5.9 -28.5=6 -29.5=6.5 -30.5=7.75 -31.5=8.5 -32.5=9.5 -33.5=9.5
+PHI@MIL|sp|home|-7.5=9.5 -6.5=8.5 -5.5=7.75 -4.5=6.5 -3.5=6 -2.5=5.7 -1.5=5.4 +1.5=4.65 +2.5=4.6 +3.5=4 +4.5=3.7 +5.5=3.33 +6.5=2.99 +7.5=2.71 +8.5=2.44 +9.5=2.26 +10.5=2.08 +11.5=1.9 +12.5=1.79 +13.5=1.69 +14.5=1.61 +15.5=1.54 +16.5=1.47 +17.5=1.41 +18.5=1.37 +19.5=1.33 +20.5=1.28 +21.5=1.25 +22.5=1.22 +23.5=1.17 +24.5=1.17 +25.5=1.14 +26.5=1.13 +27.5=1.11 +28.5=1.1 +29.5=1.08 +30.5=1.06 +31.5=1.05 +32.5=1.04 +33.5=1.04 +34.5=1.04 +35.5=1.03 +36.5=1.02 +37.5=1.02 +38.5=1.02
+PHI@MIL|tot|Over|198.5=1.01 199.5=1.02 200.5=1.02 201.5=1.02 202.5=1.02 203.5=1.03 204.5=1.04 205.5=1.04 206.5=1.05 207.5=1.07 208.5=1.08 209.5=1.09 210.5=1.11 211.5=1.13 212.5=1.15 213.5=1.17 214.5=1.2 215.5=1.23 216.5=1.26 217.5=1.28 218.5=1.31 219.5=1.34 220.5=1.38 221.5=1.42 222.5=1.49 223.5=1.51 224.5=1.56 225.5=1.6 226.5=1.67 227.5=1.72 228.5=1.78 229.5=1.85 230.5=1.93 231.5=2.02 232.5=2.1 233.5=2.2 234.5=2.32 235.5=2.42 236.5=2.52 237.5=2.62 238.5=2.78 239.5=2.96 240.5=3.1 241.5=3.25 242.5=3.45 243.5=3.7 244.5=3.9 245.5=4.2 246.5=4.7 247.5=4.9 248.5=5.4 249.5=5.8
+PHI@MIL|tot|Under|211.5=5.6 212.5=5.2 213.5=4.8 214.5=4.4 215.5=4 216.5=3.8 217.5=3.6 218.5=3.35 219.5=3.15 220.5=3 221.5=2.82 222.5=2.64 223.5=2.56 224.5=2.44 225.5=2.34 226.5=2.22 227.5=2.12 228.5=2.04 229.5=1.96 230.5=1.88 231.5=1.79 232.5=1.73 233.5=1.68 234.5=1.61 235.5=1.57 236.5=1.52 237.5=1.49 238.5=1.43 239.5=1.38 240.5=1.36 241.5=1.33 242.5=1.29 243.5=1.26 244.5=1.24 245.5=1.22 246.5=1.18 247.5=1.17 248.5=1.14 249.5=1.13 250.5=1.11 251.5=1.09 252.5=1.08 253.5=1.07 254.5=1.06 255.5=1.05 256.5=1.04 257.5=1.04 258.5=1.03 259.5=1.02 260.5=1.02 261.5=1.02 262.5=1.02 263.5=1.02 264.5=1.01 265.5=1.01
+ORL@DET|sp|away|+29.5=1.02 +28.5=1.02 +27.5=1.03 +26.5=1.03 +25.5=1.04 +24.5=1.04 +23.5=1.05 +22.5=1.06 +21.5=1.08 +20.5=1.1 +19.5=1.11 +18.5=1.13 +17.5=1.14 +16.5=1.17 +15.5=1.2 +14.5=1.22 +13.5=1.28 +12.5=1.31 +11.5=1.36 +10.5=1.44 +9.5=1.53 +8.5=1.62 +7.5=1.74 +6.5=1.89 +5.5=2.04 +4.5=2.21 +3.5=2.41 +2.5=2.61 +1.5=2.84 -1.5=3.2 -2.5=3.45 -3.5=3.7 -4.5=4.05 -5.5=4.6 -6.5=5.2 -7.5=5.5 -8.5=6 -9.5=7 -10.5=8 -11.5=9.5 -12.5=9.5
+ORL@DET|sp|home|-25.5=9.5 -24.5=9.5 -23.5=8.5 -22.5=7.75 -21.5=6.5 -20.5=6 -19.5=6 -18.5=5.4 -17.5=5.2 -16.5=4.6 -15.5=4.25 -14.5=3.96 -13.5=3.45 -12.5=3.27 -11.5=2.98 -10.5=2.65 -9.5=2.37 -8.5=2.2 -7.5=2.01 -6.5=1.84 -5.5=1.72 -4.5=1.62 -3.5=1.52 -2.5=1.45 -1.5=1.39 +1.5=1.33 +2.5=1.28 +3.5=1.25 +4.5=1.22 +5.5=1.17 +6.5=1.14 +7.5=1.13 +8.5=1.1 +9.5=1.07 +10.5=1.06 +11.5=1.04 +12.5=1.04 +13.5=1.03 +14.5=1.02 +15.5=1.02 +16.5=1.02
+ORL@DET|tot|Over|180.5=1.01 181.5=1.01 182.5=1.02 183.5=1.02 184.5=1.02 185.5=1.02 186.5=1.03 187.5=1.04 188.5=1.04 189.5=1.05 190.5=1.07 191.5=1.08 192.5=1.09 193.5=1.11 194.5=1.14 195.5=1.17 196.5=1.18 197.5=1.22 198.5=1.24 199.5=1.27 200.5=1.3 201.5=1.34 202.5=1.36 203.5=1.41 204.5=1.45 205.5=1.5 206.5=1.55 207.5=1.6 208.5=1.64 209.5=1.71 210.5=1.78 211.5=1.88 212.5=1.94 213.5=2.04 214.5=2.14 215.5=2.26 216.5=2.36 217.5=2.48 218.5=2.58 219.5=2.7 220.5=2.86 221.5=3 222.5=3.15 223.5=3.35 224.5=3.6 225.5=3.8 226.5=4.1 227.5=4.5 228.5=4.8 229.5=5.4 230.5=5.8
+ORL@DET|tot|Under|194.5=5.5 195.5=4.9 196.5=4.7 197.5=4.2 198.5=3.9 199.5=3.65 200.5=3.4 201.5=3.2 202.5=3.05 203.5=2.86 204.5=2.7 205.5=2.58 206.5=2.46 207.5=2.34 208.5=2.26 209.5=2.14 210.5=2.04 211.5=1.93 212.5=1.86 213.5=1.78 214.5=1.71 215.5=1.65 216.5=1.59 217.5=1.54 218.5=1.5 219.5=1.45 220.5=1.41 221.5=1.38 222.5=1.34 223.5=1.31 224.5=1.28 225.5=1.26 226.5=1.23 227.5=1.19 228.5=1.17 229.5=1.14 230.5=1.13 231.5=1.1 232.5=1.09 233.5=1.08 234.5=1.07 235.5=1.06 236.5=1.05 237.5=1.04 238.5=1.04 239.5=1.03 240.5=1.02 241.5=1.02 242.5=1.02 243.5=1.02 244.5=1.02 245.5=1.01 246.5=1.01
+DAL@HOU|sp|away|+37.5=1.02 +36.5=1.02 +35.5=1.03 +34.5=1.03 +33.5=1.04 +32.5=1.05 +31.5=1.06 +30.5=1.07 +29.5=1.08 +28.5=1.1 +27.5=1.13 +26.5=1.14 +25.5=1.16 +24.5=1.17 +23.5=1.22 +22.5=1.25 +21.5=1.28 +20.5=1.33 +19.5=1.37 +18.5=1.42 +17.5=1.49 +16.5=1.56 +15.5=1.64 +14.5=1.73 +13.5=1.85 +12.5=1.98 +11.5=2.14 +10.5=2.35 +9.5=2.61 +8.5=2.84 +7.5=3.2 +6.5=3.5 +5.5=4 +4.5=4.6 +3.5=5.2 +2.5=5.4 +1.5=6 -1.5=6.5 -2.5=7.5 -3.5=8 -4.5=8.5 -5.5=9.5
+DAL@HOU|sp|home|-33.5=9.5 -32.5=8.5 -31.5=8 -30.5=7.5 -29.5=6.5 -28.5=6 -27.5=5.5 -26.5=5.2 -25.5=4.65 -24.5=4.6 -23.5=4.1 -22.5=3.78 -21.5=3.45 -20.5=3.18 -19.5=2.95 -18.5=2.72 -17.5=2.49 -16.5=2.33 -15.5=2.17 -14.5=2.03 -13.5=1.88 -12.5=1.76 -11.5=1.66 -10.5=1.55 -9.5=1.45 -8.5=1.39 -7.5=1.31 -6.5=1.28 -5.5=1.22 -4.5=1.17 -3.5=1.14 -2.5=1.13 -1.5=1.11 +1.5=1.08 +2.5=1.07 +3.5=1.06 +4.5=1.05 +5.5=1.04 +6.5=1.03 +7.5=1.02
+DAL@HOU|tot|Over|188.5=1.01 189.5=1.01 190.5=1.02 191.5=1.02 192.5=1.02 193.5=1.03 194.5=1.03 195.5=1.04 196.5=1.05 197.5=1.06 198.5=1.07 199.5=1.08 200.5=1.09 201.5=1.11 202.5=1.13 203.5=1.15 204.5=1.18 205.5=1.21 206.5=1.24 207.5=1.26 208.5=1.31 209.5=1.34 210.5=1.38 211.5=1.42 212.5=1.49 213.5=1.52 214.5=1.57 215.5=1.61 216.5=1.68 217.5=1.73 218.5=1.82 219.5=1.91 220.5=1.98 221.5=2.08 222.5=2.18 223.5=2.3 224.5=2.4 225.5=2.5 226.5=2.58 227.5=2.74 228.5=2.86 229.5=3.05 230.5=3.2 231.5=3.4 232.5=3.65 233.5=3.85 234.5=4.2 235.5=4.7 236.5=4.9 237.5=5.4 238.5=5.8
+DAL@HOU|tot|Under|202.5=5.6 203.5=5.2 204.5=4.7 205.5=4.3 206.5=3.9 207.5=3.7 208.5=3.35 209.5=3.2 210.5=3 211.5=2.82 212.5=2.62 213.5=2.54 214.5=2.42 215.5=2.32 216.5=2.2 217.5=2.1 218.5=1.98 219.5=1.91 220.5=1.83 221.5=1.76 222.5=1.68 223.5=1.63 224.5=1.57 225.5=1.53 226.5=1.5 227.5=1.44 228.5=1.41 229.5=1.36 230.5=1.34 231.5=1.3 232.5=1.27 233.5=1.25 234.5=1.22 235.5=1.18 236.5=1.17 237.5=1.14 238.5=1.13 239.5=1.1 240.5=1.09 241.5=1.08 242.5=1.07 243.5=1.05 244.5=1.04 245.5=1.04 246.5=1.03 247.5=1.03 248.5=1.02 249.5=1.02 250.5=1.02 251.5=1.02 252.5=1.01 253.5=1.01
+###FB
+game|player|odds
+BOS@UTA|Paul George|6.75
+BOS@UTA|Sam Hauser|10.00
+BOS@UTA|Neemias Queta|8.25
+BOS@UTA|Derrick White|10.50
+BOS@UTA|Jordan Walsh|13.00
+BOS@UTA|Lauri Markkanen|5.80
+BOS@UTA|Keyonte George|7.25
+BOS@UTA|Jaren Jackson Jr.|7.75
+BOS@UTA|Svi Mykhailiuk|10.50
+BOS@UTA|Josh Okogie|13.00
+LAC@TOR|Brandon Ingram|7.25
+LAC@TOR|Keaton Wagler|8.75
+LAC@TOR|Brook Lopez|8.75
+LAC@TOR|Aaron Gordon|9.25
+LAC@TOR|Kobe Sanders|11.50
+LAC@TOR|Collin Murray-Boyles|7.00
+LAC@TOR|RJ Barrett|7.50
+LAC@TOR|Jakob Poeltl|8.75
+LAC@TOR|Immanuel Quickley|9.50
+LAC@TOR|Ja'Kobe Walter|10.50
+PHI@MIL|Jaylen Brown|6.75
+PHI@MIL|Joel Embiid|7.00
+PHI@MIL|LeBron James|7.50
+PHI@MIL|Tyrese Maxey|8.50
+PHI@MIL|VJ Edgecombe|10.50
+PHI@MIL|Tyler Herro|8.00
+PHI@MIL|Kel'el Ware|9.00
+ORL@DET|Desmond Bane|6.00
+ORL@DET|Wendell Carter Jr.|8.75
+ORL@DET|Tristan da Silva|9.00
+ORL@DET|Jalen Suggs|10.00
+ORL@DET|Nikola Vucevic|11.00
+ORL@DET|Jalen Duren|7.00
+ORL@DET|Daniss Jenkins|8.75
+ORL@DET|Isaiah Joe|8.50
+ORL@DET|Ausar Thompson|9.25
+ORL@DET|Duncan Robinson|11.00
+DAL@HOU|Zaccharie Risacher|9.25
+DAL@HOU|Santi Aldama|9.50
+DAL@HOU|Morez Johnson Jr.|9.75
+DAL@HOU|Max Christie|10.50
+DAL@HOU|Naji Marshall|12.00
+DAL@HOU|Alperen Sengun|5.40
+DAL@HOU|Kevin Durant|7.00
+DAL@HOU|Amen Thompson|7.75
+DAL@HOU|Jabari Smith|9.00
+DAL@HOU|Fred VanVleet|12.00
+###TT
+book|game|team|line|over|under
+Sportsbet|SAS@WAS|SAS|120.5|1.80|1.94
+Sportsbet|SAS@WAS|WAS|105.5|1.73|2.03
+Sportsbet|BOS@UTA|BOS|116.5|1.90|1.90
+Sportsbet|BOS@UTA|UTA|107.5|1.85|1.95
+Sportsbet|LAC@TOR|LAC|104.5|1.95|1.85
+Sportsbet|LAC@TOR|TOR|114.5|1.90|1.90
+Sportsbet|PHI@MIL|PHI|121.5|1.90|1.90
+Sportsbet|PHI@MIL|MIL|108.5|1.90|1.90
+Sportsbet|ORL@DET|ORL|102.5|1.84|1.96
+Sportsbet|ORL@DET|DET|109.5|1.95|1.85
+Sportsbet|DAL@HOU|DAL|102.5|1.88|1.92
+Sportsbet|DAL@HOU|HOU|116.5|1.84|1.96
+###PAIRS
+game|player|stat|line|over|under
+SAS@WAS|Victor Wembanyama|P+A|34.5|1.85|1.85
+SAS@WAS|Victor Wembanyama|P+R|42.5|1.85|1.85
+SAS@WAS|Victor Wembanyama|R+A|14.5|1.79|1.92
+SAS@WAS|Dylan Harper|P+A|32.5|2.00|1.74
+SAS@WAS|Dylan Harper|P+R|27.5|1.85|1.85
+SAS@WAS|Dylan Harper|R+A|14.5|2.05|1.69
+SAS@WAS|Trae Young|P+A|24.5|2.00|1.74
+SAS@WAS|Trae Young|P+R|15.5|1.92|1.79
+SAS@WAS|Trae Young|R+A|12.5|1.92|1.79
+SAS@WAS|Alex Sarr|P+A|12.5|2.05|1.69
+SAS@WAS|AJ Dybantsa|P+A|23.5|1.92|1.79
+SAS@WAS|Alex Sarr|P+R|14.5|1.85|1.85
+SAS@WAS|AJ Dybantsa|P+R|27.5|2.05|1.69
+SAS@WAS|Alex Sarr|R+A|7.5|2.00|1.74
+SAS@WAS|AJ Dybantsa|R+A|7.5|1.74|2.00
+SAS@WAS|Devin Vassell|P+A|18.5|2.00|1.74
+SAS@WAS|Devin Vassell|P+R|18.5|1.85|1.85
+SAS@WAS|Devin Vassell|R+A|5.5|1.92|1.79
+SAS@WAS|Bilal Coulibaly|P+R|20.5|1.79|1.92
+SAS@WAS|Bub Carrington|P+A|13.5|1.92|1.79
+SAS@WAS|Bub Carrington|P+R|16.5|2.00|1.74
+SAS@WAS|Bub Carrington|R+A|7.5|2.15|1.64
+SAS@WAS|Carter Bryant|P+R|12.5|1.79|1.92
+SAS@WAS|Tobias Harris|P+R|20.5|1.85|1.85
+BOS@UTA|Paul George|P+A|26.5|1.86|1.90
+BOS@UTA|Paul George|P+R|27.5|1.84|1.92
+BOS@UTA|Paul George|R+A|9.5|1.74|2.05
+BOS@UTA|Derrick White|P+A|22.5|1.80|1.96
+BOS@UTA|Derrick White|P+R|21.5|1.90|1.86
+BOS@UTA|Derrick White|R+A|10.5|2.08|1.72
+BOS@UTA|Neemias Queta|P+R|21.5|1.92|1.84
+BOS@UTA|Payton Pritchard|P+A|24.5|1.83|1.93
+BOS@UTA|Payton Pritchard|P+R|22.5|1.86|1.90
+BOS@UTA|Payton Pritchard|R+A|8.5|1.76|2.02
+BOS@UTA|Lauri Markkanen|P+R|26.5|1.90|1.86
+BOS@UTA|Keyonte George|P+A|26.5|1.85|1.91
+BOS@UTA|Keyonte George|P+R|22.5|1.84|1.92
+BOS@UTA|Keyonte George|R+A|10.5|1.72|2.08
+BOS@UTA|Jaren Jackson Jr.|P+A|13.5|1.92|1.84
+BOS@UTA|Jaren Jackson Jr.|P+R|15.5|1.80|1.96
+BOS@UTA|Brice Sensabaugh|P+R|16.5|1.96|1.80
+BOS@UTA|Jordan Walsh|P+R|9.5|1.89|1.87
+BOS@UTA|Baylor Scheierman|P+R|15.5|1.96|1.80
+BOS@UTA|Sam Hauser|P+R|13.5|1.90|1.86
+LAC@TOR|RJ Barrett|P+A|27.5|1.80|1.96
+LAC@TOR|RJ Barrett|P+R|29.5|1.96|1.80
+LAC@TOR|RJ Barrett|R+A|10.5|2.08|1.72
+LAC@TOR|Immanuel Quickley|P+A|25.5|1.88|1.88
+LAC@TOR|Immanuel Quickley|P+R|21.5|1.80|1.96
+LAC@TOR|Immanuel Quickley|R+A|10.5|1.80|1.96
+LAC@TOR|Collin Murray-Boyles|P+A|18.5|1.90|1.86
+LAC@TOR|Collin Murray-Boyles|P+R|22.5|1.87|1.89
+LAC@TOR|Collin Murray-Boyles|R+A|10.5|1.91|1.85
+LAC@TOR|Ja'Kobe Walter|P+R|16.5|1.85|1.91
+LAC@TOR|Jakob Poeltl|P+R|20.5|1.84|1.92
+LAC@TOR|Brandon Ingram|P+A|21.5|1.87|1.89
+LAC@TOR|Brandon Ingram|P+R|22.5|1.90|1.86
+LAC@TOR|Brandon Ingram|R+A|8.5|2.10|1.68
+LAC@TOR|Aaron Gordon|P+A|17.5|1.96|1.80
+LAC@TOR|Aaron Gordon|P+R|19.5|1.80|1.96
+LAC@TOR|Brook Lopez|P+R|15.5|1.96|1.80
+LAC@TOR|Aaron Gordon|R+A|8.5|1.80|1.96
+LAC@TOR|Keaton Wagler|P+A|18.5|1.87|1.88
+LAC@TOR|Keaton Wagler|P+R|19.5|1.83|1.93
+LAC@TOR|Keaton Wagler|R+A|7.5|2.10|1.68
+LAC@TOR|Kobe Sanders|P+R|11.5|1.88|1.88
+LAC@TOR|Max Strus|P+A|11.5|1.96|1.80
+LAC@TOR|Max Strus|P+R|13.5|1.96|1.80
+LAC@TOR|Max Strus|R+A|7.5|2.08|1.72
+PHI@MIL|LeBron James|P+A|23.5|1.96|1.80
+PHI@MIL|LeBron James|P+R|23.5|1.96|1.80
+PHI@MIL|LeBron James|R+A|13.5|2.02|1.76
+PHI@MIL|Joel Embiid|P+A|24.5|1.80|1.96
+PHI@MIL|Joel Embiid|P+R|30.5|1.96|1.80
+PHI@MIL|Joel Embiid|R+A|12.5|2.05|1.74
+PHI@MIL|Tyrese Maxey|P+A|28.5|1.91|1.85
+PHI@MIL|Tyrese Maxey|P+R|26.5|1.80|1.96
+PHI@MIL|Tyrese Maxey|R+A|7.5|1.68|2.10
+PHI@MIL|VJ Edgecombe|P+A|16.5|1.96|1.80
+PHI@MIL|VJ Edgecombe|P+R|17.5|1.80|1.96
+PHI@MIL|VJ Edgecombe|R+A|8.5|1.68|2.10
+PHI@MIL|Jaylen Brown|P+A|24.5|1.96|1.80
+PHI@MIL|Jaylen Brown|P+R|25.5|1.80|1.96
+PHI@MIL|Jaylen Brown|R+A|9.5|2.08|1.72
+PHI@MIL|Tyler Herro|P+A|25.5|1.91|1.85
+PHI@MIL|Tyler Herro|P+R|24.5|1.84|1.92
+PHI@MIL|Tyler Herro|R+A|8.5|1.85|1.91
+PHI@MIL|Kel'el Ware|P+R|27.5|1.96|1.80
+PHI@MIL|Brayden Burries|P+A|20.5|1.87|1.89
+PHI@MIL|Brayden Burries|P+R|23.5|1.93|1.83
+PHI@MIL|Brayden Burries|R+A|9.5|1.74|2.05
+PHI@MIL|Ryan Rollins|P+A|18.5|1.96|1.80
+PHI@MIL|Ryan Rollins|P+R|17.5|1.89|1.87
+PHI@MIL|Ryan Rollins|R+A|8.5|2.02|1.76
+PHI@MIL|Kel'el Ware|P+A|18.5|1.90|1.86
+PHI@MIL|Kel'el Ware|R+A|12.5|1.92|1.84
+PHI@MIL|AJ Green|P+R|12.5|1.90|1.86
+ORL@DET|Desmond Bane|P+A|21.5|1.80|1.96
+ORL@DET|Desmond Bane|P+R|21.5|1.80|1.96
+ORL@DET|Desmond Bane|R+A|6.5|1.80|1.96
+ORL@DET|Jalen Suggs|P+A|18.5|1.85|1.91
+ORL@DET|Jalen Suggs|P+R|18.5|1.96|1.80
+ORL@DET|Jalen Suggs|R+A|9.5|1.85|1.91
+ORL@DET|Daniss Jenkins|P+A|18.5|1.80|1.96
+ORL@DET|Daniss Jenkins|P+R|16.5|1.80|1.96
+ORL@DET|Daniss Jenkins|R+A|8.5|2.08|1.72
+ORL@DET|Jalen Duren|P+A|13.5|1.96|1.80
+ORL@DET|Jalen Duren|P+R|18.5|1.85|1.91
+ORL@DET|Tristan da Silva|P+R|16.5|1.96|1.80
+ORL@DET|Wendell Carter Jr.|P+R|17.5|1.86|1.90
+ORL@DET|Nikola Vucevic|P+A|12.5|1.96|1.80
+ORL@DET|Nikola Vucevic|P+R|16.5|1.80|1.96
+ORL@DET|Nikola Vucevic|R+A|9.5|1.80|1.96
+ORL@DET|Anthony Black|P+A|16.5|1.80|1.96
+ORL@DET|Anthony Black|P+R|16.5|1.80|1.96
+ORL@DET|Anthony Black|R+A|8.5|1.96|1.80
+ORL@DET|Isaiah Joe|P+A|18.5|1.96|1.80
+ORL@DET|Isaiah Joe|P+R|18.5|1.96|1.80
+ORL@DET|Isaiah Joe|R+A|5.5|1.78|2.00
+ORL@DET|Ausar Thompson|P+A|16.5|1.96|1.80
+ORL@DET|Ausar Thompson|P+R|18.5|1.96|1.80
+ORL@DET|Ausar Thompson|R+A|12.5|1.80|1.96
+ORL@DET|Kevin Huerter|P+A|12.5|1.91|1.85
+ORL@DET|Kevin Huerter|P+R|12.5|1.96|1.80
+ORL@DET|Kevin Huerter|R+A|5.5|1.68|2.10
+ORL@DET|Paul Reed|P+R|15.5|1.96|1.80
+ORL@DET|Kevin Porter Jr.|P+A|14.5|1.88|1.88
+ORL@DET|Kevin Porter Jr.|P+R|14.5|1.92|1.84
+ORL@DET|Kevin Porter Jr.|R+A|5.5|1.68|2.10
+DAL@HOU|Kevin Durant|P+A|24.5|1.96|1.80
+DAL@HOU|Kevin Durant|P+R|24.5|1.80|1.96
+DAL@HOU|Kevin Durant|R+A|7.5|1.76|2.02
+DAL@HOU|Alperen Sengun|P+A|28.5|1.80|1.96
+DAL@HOU|Alperen Sengun|P+R|31.5|1.96|1.80
+DAL@HOU|Alperen Sengun|R+A|15.5|1.86|1.90
+DAL@HOU|Amen Thompson|P+A|19.5|1.96|1.80
+DAL@HOU|Amen Thompson|P+R|22.5|1.88|1.87
+DAL@HOU|Amen Thompson|R+A|10.5|1.85|1.91
+DAL@HOU|Jabari Smith|P+R|19.5|1.80|1.96
+DAL@HOU|Fred VanVleet|P+A|15.5|1.88|1.88
+DAL@HOU|Fred VanVleet|P+R|12.5|1.80|1.96
+DAL@HOU|Fred VanVleet|R+A|7.5|2.05|1.74
+DAL@HOU|Santi Aldama|P+A|17.5|1.80|1.96
+DAL@HOU|Santi Aldama|P+R|20.5|1.80|1.96
+DAL@HOU|Santi Aldama|R+A|8.5|1.87|1.89
+DAL@HOU|Morez Johnson Jr.|P+R|20.5|1.96|1.80
+DAL@HOU|Naji Marshall|P+A|19.5|1.90|1.86
+DAL@HOU|Naji Marshall|P+R|18.5|1.80|1.96
+DAL@HOU|Naji Marshall|R+A|7.5|1.96|1.80
+DAL@HOU|Zaccharie Risacher|P+R|17.5|1.90|1.86
+DAL@HOU|Max Christie|P+R|13.5|1.80|1.96
+DAL@HOU|Tari Eason|P+R|14.5|1.86|1.90
+DAL@HOU|Sergio De Larrea|P+A|10.5|1.96|1.80
+DAL@HOU|Sergio De Larrea|P+R|10.5|1.86|1.90
+DAL@HOU|Sergio De Larrea|R+A|5.5|1.68|2.10
+###PAIRNAMES
+To Record 5+ Reb + Ast
+To Record 10+ Reb + Ast
+To Record 15+ Reb + Ast
+To Record 20+ Reb + Ast
+To Record 10+ Pts + Reb
+To Record 15+ Pts + Reb
+To Record 20+ Pts + Reb
+To Record 25+ Pts + Reb
+To Record 30+ Pts + Reb
+To Record 35+ Pts + Reb
+To Record 40+ Pts + Reb
+To Record 45+ Pts + Reb
+To Record 50+ Pts + Reb
+To Record 10+ Pts + Ast
+To Record 15+ Pts + Ast
+To Record 20+ Pts + Ast
+To Record 25+ Pts + Ast
+To Record 30+ Pts + Ast
+To Record 35+ Pts + Ast
+To Record 40+ Pts + Ast
+To Record 45+ Pts + Ast
+Alt Pts + Reb
+Alt Pts + Ast
+Alt Reb + Ast
+To Record 25+ Reb + Ast
